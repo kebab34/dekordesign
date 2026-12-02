@@ -326,7 +326,7 @@ export const collectionImages = {
   'Sealong': 'tiles/sealong/sealong-render',
   'Sempre': 'tiles/sempre/sempre-render',
   'Serpantin': 'tiles/serpantin/serpantin-render',
-  'Shell': '/collection/SLANA 60X120.jpg',
+  'Shell': 'tiles/shell/7bantseet-shell-beige-60x120x2-eng1504-bas3001-gs4binary-ssb3-rgb-p1',
   'Side': 'tiles/side/side-render',
   'Silyon': 'tiles/silyon/silyon-render',
   'Simirna': 'tiles/simirna/simirna-render',

@@ -12205,7 +12205,7 @@ export const collectionsData = {
   'Sativa': {
     slug: 'sativa',
     categories: ['Salle de Bain', 'Intérieur', 'Cuisine'],
-    mainImage: '/collection/SATIVA 61X61-2.jpg',
+    mainImage: 'tiles/sativa/sativa-render',
     products: [
       {
         id: 0,
@@ -12510,7 +12510,7 @@ export const collectionsData = {
   'Side': {
     slug: 'side',
     categories: ['Salle de Bain', 'Intérieur', 'Cuisine'],
-    mainImage: '/collection/STACY 50X50-2.jpg',
+    mainImage: 'tiles/side/side-render',
     products: [
       {
         id: 0,
@@ -13044,7 +13044,7 @@ export const collectionsData = {
   'Swan': {
     slug: 'swan',
     categories: ['Salle de Bain', 'Intérieur', 'Cuisine'],
-    mainImage: '/collection/SWAN 60x120 R1.jpg',
+    mainImage: 'tiles/swan/swan-render',
     products: [
       {
         id: 0,
@@ -13976,7 +13976,7 @@ export const collectionsData = {
   'Venis': {
     slug: 'venis',
     categories: ['Jardin'],
-    mainImage: '/collection/VERONA 30X60.jpg',
+    mainImage: 'tiles/venis/venis-render',
     products: [
       {
         id: 0,
@@ -14065,7 +14065,7 @@ export const collectionsData = {
   'Verona': {
     slug: 'verona',
     categories: ['Salle de Bain', 'Intérieur', 'Cuisine'],
-    mainImage: '/collection/VERONA 30X60.jpg',
+    mainImage: 'tiles/verona/verona-render',
     products: [
       {
         id: 0,
