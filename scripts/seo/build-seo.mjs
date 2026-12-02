@@ -39,6 +39,8 @@ const { realisations } = await load('data/realisations.js');
 const { cannesStats } = await load('data/cannesStats.js');
 const { tileThemes } = await load('data/tileThemes.js');
 const { guides } = await load('data/guides.js');
+const { rangeGuides } = await load('data/rangeGuides.js');
+const rangeVars = Object.fromEntries(await Promise.all(Object.entries(rangeGuides).map(async ([p, g]) => [p, await g.vars()])));
 const { default: fr } = await load('i18n/fr.js');
 const catalogs = await Promise.all(['sanitaire', 'dus', 'armaturler', 'aksesuar', 'tamamlayici']
   .map(n => load(`components/BienCatalog/catalogs/${n}.js`).then(m => m.default)));
@@ -146,6 +148,15 @@ const EXTRA = {
       + `<h2>${esc(fill(fr.themes.gridTitle, { count }))}</h2>`
       + `<ul>${theme.collections.map(p => `<li><a href="/collection/${encodeURIComponent(p.name)}">Carrelage ${esc(p.name)}</a></li>`).join('')}</ul>`
       + `<h2>${esc(fr.themes.faqTitle)}</h2>${c.faq.map(f => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}`;
+  }])),
+  // Pages de gammes : description, puis conseils et questions fréquentes (mêmes textes que le bloc affiché)
+  ...Object.fromEntries(Object.entries(rangeGuides).map(([pagePath, guide]) => [pagePath, () => {
+    const c = fr.ranges[guide.key];
+    const vars = { ...rangeVars[pagePath], address: fullAddress };
+    const page = byPath.get(pagePath);
+    return `<p>${esc(page?.description || '')}</p>`
+      + `<h2>${esc(c.title)}</h2><p>${esc(fill(c.intro, vars))}</p>${c.tips.map(tip => `<p>${esc(tip)}</p>`).join('')}`
+      + `<h2>${esc(fr.themes.faqTitle)}</h2>${c.faq.map(f => `<h3>${esc(f.q)}</h3><p>${esc(fill(f.a, vars))}</p>`).join('')}`;
   }])),
   // Guides : texte complet de l'article
   ...Object.fromEntries(guides.map(guide => [`/conseils/${guide.slug}`, () => `<p>${esc(guide.intro)}</p>`

@@ -7,6 +7,7 @@ import PageWipe from './motion/PageWipe';
 import ScrollProgress from './motion/ScrollProgress';
 import Header from './components/Header/Header';
 import Footer from './components/Footer/Footer';
+import RangeGuide from './components/RangeGuide/RangeGuide';
 import HomePage from './pages/HomePage';
 import { tileThemes } from './data/tileThemes';
 import './App.css';
@@ -142,6 +143,8 @@ const App = () => {
           <Route path="*" element={<NotFoundPage />} />
         </Routes>
         </PageTransition>
+        {/* Conseils sous les produits des pages de gammes (cuisines, sanitaires, menuiserie…) */}
+        <RangeGuide />
         {/* Dans le Suspense : le pied de page arrive avec la page, sans être repoussé (pas de décalage de mise en page) */}
         <Footer />
         </Suspense>

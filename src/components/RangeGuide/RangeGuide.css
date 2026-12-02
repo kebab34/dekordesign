@@ -1,0 +1,22 @@
+/* Bloc de conseils sous les produits : séparé de la grille par un filet doré */
+.range-guide {
+  padding-top: 70px;
+  border-top: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.range-guide .theme-tips p.range-guide-intro {
+  padding-left: 0;
+  border-left: 0;
+  text-align: center;
+  font-size: 17px;
+}
+
+.range-guide-links {
+  margin-top: 30px;
+}
+
+@media (max-width: 900px) {
+  .range-guide {
+    padding-top: 50px;
+  }
+}

@@ -533,6 +533,160 @@ const en = {
     "others": "More advice",
     "frenchOnly": "These guides are written in French."
   },
+  ranges: {
+    "cuisines": {
+      "title": "Made-to-measure kitchens in Cannes",
+      "intro": "{{total}} made-to-measure kitchen models, from modern lines to classic and natural kitchens: {{atelier}} Atölye Mutfak models and {{soprano}} Soprano models are presented at the Dekor & Design showroom in Cannes.",
+      "tips": [
+        "Start from how you use it: number of people, time spent cooking, storage needs. The layout and the sink – hob – fridge path come before choosing fronts.",
+        "Fronts: lacquers and matt finishes give a clean look; wood and natural effects warm up a kitchen open to the living room.",
+        "Think of the whole: splashback, floor and worktop are chosen together. Our tiles help you match them."
+      ],
+      "faq": [
+        {
+          "q": "Where can I see made-to-measure kitchens in Cannes?",
+          "a": "At the Dekor & Design showroom, {{address}}. Bring your room dimensions and a few photos: we help you choose the model and finishes."
+        },
+        {
+          "q": "How do I get a kitchen quote?",
+          "a": "Through the contact form, by phone or directly at the showroom, with the room dimensions and the position of water and electrical points."
+        }
+      ]
+    },
+    "meubles": {
+      "title": "Bathroom furniture in Cannes",
+      "intro": "{{count}} Kobos bathroom furniture models in many finishes and sizes, on display at the Dekor & Design showroom in Cannes.",
+      "tips": [
+        "Measure first: available width, height under the window, door swing and position of the water supply.",
+        "Wall-hung or floor-standing: wall-hung frees the floor and makes cleaning easier; floor-standing usually offers more storage.",
+        "Match the furniture to the tiles: warm wood with a stone-look floor, light lacquer with a marble look."
+      ],
+      "faq": [
+        {
+          "q": "Which vanity width should I choose?",
+          "a": "Keep at least 60 cm of clearance in front of the unit and check that doors and drawers open freely. In a small bathroom, a 60 cm wall-hung unit keeps the room airy."
+        },
+        {
+          "q": "Single or double basin?",
+          "a": "A double basin usually needs at least 120 cm of width; it lets two people get ready at the same time."
+        }
+      ]
+    },
+    "sanitaire": {
+      "title": "Sanitaryware and basins in Cannes",
+      "intro": "{{count}} Bien sanitaryware items: {{lavabos}} basins, {{wc}} wall-hung and close-coupled toilets, as well as bidets and urinals.",
+      "tips": [
+        "Wall-hung or floor-standing toilet: wall-hung, fixed on a concealed frame, frees the floor and is easier to clean; floor-standing is simpler to replace in a renovation.",
+        "Countertop or inset basin: a countertop basin is a design statement; an inset basin or vanity top is easier to clean every day.",
+        "Don't forget the extras: seats, flush plates and concealed cisterns are chosen with the toilet."
+      ],
+      "faq": [
+        {
+          "q": "Does a wall-hung toilet need a frame?",
+          "a": "Yes: the cistern and fixings are hidden in a frame built into the wall or behind a boxing. Concealed cisterns and flush plates are in our complementary products."
+        },
+        {
+          "q": "Which basin for a small bathroom?",
+          "a": "A shallow basin or a hand basin, ideally on a wall-hung unit: the room looks larger and the floor stays clear."
+        }
+      ]
+    },
+    "douche": {
+      "title": "Shower systems in Cannes",
+      "intro": "{{count}} Bien shower systems and parts: {{complets}} complete systems, {{colonnes}} shower columns, as well as sets, panels, shower heads and arms.",
+      "tips": [
+        "Column or concealed system: a column fits the existing water supply, handy in a renovation; a concealed system hides the valves in the wall for a clean look.",
+        "Shower head: a large overhead shower gives a rain effect; pair it with a hand shower for everyday use.",
+        "Thermostatic: it keeps the water at the chosen temperature, more comfortable and safer for children."
+      ],
+      "faq": [
+        {
+          "q": "Thermostatic or manual mixer?",
+          "a": "A thermostatic mixer sets the temperature precisely and holds it even when pressure varies; a manual mixer is simpler and cheaper."
+        },
+        {
+          "q": "Which shower for a walk-in shower?",
+          "a": "A concealed system or a column with a large overhead shower, and a non-slip shower floor: our bathroom tile guide covers what to plan."
+        }
+      ]
+    },
+    "robinetterie": {
+      "title": "Taps and mixers in Cannes",
+      "intro": "{{count}} Bien taps and mixers: basin, bath and shower, kitchen sink, bidet, sensor taps and concealed valves, in chrome, matt black or brushed gold.",
+      "tips": [
+        "Finish: chrome remains the easiest to maintain; matt black and brushed gold add character, to match with bathroom accessories.",
+        "Height: a tall mixer suits a countertop basin; a standard mixer suits an inset basin.",
+        "Sensor tap: touch-free, it limits water waste and stays clean, ideal in busy places."
+      ],
+      "faq": [
+        {
+          "q": "Single-lever mixer or two-handle tap?",
+          "a": "A single-lever mixer sets flow and temperature with one handle; a two-handle tap has a more classic style."
+        },
+        {
+          "q": "How do I match my taps?",
+          "a": "Keep the same finish for basin, shower and accessories: towel rails, hooks, toilet roll holder. The whole room looks more polished."
+        }
+      ]
+    },
+    "menuiserie": {
+      "title": "Windows, doors and shutters in Cannes",
+      "intro": "{{count}} joinery products: PVC and aluminium windows and French doors, {{entree}} entrance doors, roller shutters, garage doors, guillotine systems and glass solutions.",
+      "tips": [
+        "PVC or aluminium: PVC insulates very well on a controlled budget; aluminium allows slimmer frames and large glazed openings.",
+        "Insulation: compare the Uw value (the lower, the better the window insulates) and the sound reduction in decibels, especially near a busy road.",
+        "Entrance door: security (multi-point lock) and insulation matter as much as style."
+      ],
+      "faq": [
+        {
+          "q": "PVC or aluminium on the Côte d'Azur?",
+          "a": "Both work: aluminium copes well with sun and allows large openings onto the outside; PVC offers excellent insulation on a tighter budget."
+        },
+        {
+          "q": "Where can I see the models?",
+          "a": "At the Dekor & Design showroom, {{address}}, and in our 2026 Joinery and Entrance Doors catalogues, available as PDFs."
+        }
+      ]
+    },
+    "exterieur": {
+      "title": "Pergolas and sun protection in Cannes",
+      "intro": "Bioclimatic and retractable pergolas and sun protection: {{pergolas}} pergola models to enjoy the terrace in every season.",
+      "tips": [
+        "Bioclimatic: adjustable louvres control shade and ventilation, and close against the rain.",
+        "Retractable: the fabric folds away to bring back full sun whenever you want.",
+        "Think of the whole terrace: outdoor tiles, lighting and side closures are chosen together."
+      ],
+      "faq": [
+        {
+          "q": "Bioclimatic or retractable?",
+          "a": "A bioclimatic pergola manages shade and rain all year round with its adjustable louvres; a retractable one lets all the sun back in once the fabric is folded."
+        },
+        {
+          "q": "Do I need permission to install a pergola?",
+          "a": "Depending on its size and the town, a prior declaration may be required: check with your town hall before the works."
+        }
+      ]
+    },
+    "portesPivot": {
+      "title": "Aderka pivot doors in Cannes",
+      "intro": "Aderka aluminium pivot doors: {{count}} models across {{series}} series (Elegance, Exclusive, Stoneline, Woodline), made to measure for outstanding entrances.",
+      "tips": [
+        "Large format: the pivot axis set within the door leaf allows very wide and tall doors, impossible with standard hinges.",
+        "Style: contemporary lines (Elegance, Exclusive), stone look (Stoneline) or wood look (Woodline).",
+        "Security and insulation: as with any entrance door, check the multi-point lock and the leaf insulation."
+      ],
+      "faq": [
+        {
+          "q": "What is a pivot door?",
+          "a": "A door that turns on an axis at the top and bottom of the leaf rather than on side hinges: it allows very large sizes and a smooth movement."
+        },
+        {
+          "q": "Where can I see the pivot doors?",
+          "a": "At the Dekor & Design showroom, {{address}}, and on each model's page."
+        }
+      ]
+    }
+  },
   featured: {
     "title": "SIGNATURE COLLECTIONS",
     "subtitle": "Our most iconic creations"

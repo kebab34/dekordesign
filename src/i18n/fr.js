@@ -533,6 +533,160 @@ const fr = {
     "others": "Nos autres conseils",
     "frenchOnly": ""
   },
+  ranges: {
+    "cuisines": {
+      "title": "Cuisine sur mesure à Cannes",
+      "intro": "{{total}} modèles de cuisines sur mesure, des lignes modernes aux cuisines classiques et naturelles : {{atelier}} modèles Atölye Mutfak et {{soprano}} modèles Soprano sont présentés au showroom Dekor & Design de Cannes.",
+      "tips": [
+        "Partez de l'usage : nombre de personnes, temps passé à cuisiner, besoin de rangement. L'implantation et le trajet évier – plaque – réfrigérateur se dessinent avant le choix des façades.",
+        "Façades : les laques et les finitions mates donnent un style épuré ; le bois et les effets naturels réchauffent une cuisine ouverte sur le séjour.",
+        "Pensez à l'ensemble : crédence, sol et plan de travail se choisissent ensemble. Nos carrelages vous aident à les accorder."
+      ],
+      "faq": [
+        {
+          "q": "Où voir des cuisines sur mesure à Cannes ?",
+          "a": "Au showroom Dekor & Design, {{address}}. Apportez les dimensions de votre pièce et quelques photos : nous vous aidons à choisir le modèle et les finitions."
+        },
+        {
+          "q": "Comment obtenir un devis de cuisine ?",
+          "a": "Par le formulaire de contact, par téléphone ou directement au showroom, avec les dimensions de la pièce et l'emplacement des arrivées d'eau et d'électricité."
+        }
+      ]
+    },
+    "meubles": {
+      "title": "Meubles de salle de bain à Cannes",
+      "intro": "{{count}} modèles de meubles de salle de bain Kobos, dans de nombreuses finitions et dimensions, à découvrir au showroom Dekor & Design de Cannes.",
+      "tips": [
+        "Mesurez avant tout : largeur disponible, hauteur sous fenêtre, ouverture des portes et emplacement des arrivées d'eau.",
+        "Suspendu ou posé : le meuble suspendu dégage le sol et facilite le ménage ; le meuble posé offre en général plus de rangement.",
+        "Accordez le meuble au carrelage : un bois chaleureux avec un sol effet pierre, une laque claire avec un effet marbre."
+      ],
+      "faq": [
+        {
+          "q": "Quelle largeur de meuble choisir ?",
+          "a": "Gardez au moins 60 cm de passage devant le meuble et vérifiez l'ouverture des portes et des tiroirs. Dans une petite salle de bain, un meuble suspendu de 60 cm garde la pièce aérée."
+        },
+        {
+          "q": "Simple ou double vasque ?",
+          "a": "Une double vasque demande en général au moins 120 cm de largeur ; c'est le confort de pouvoir se préparer à deux."
+        }
+      ]
+    },
+    "sanitaire": {
+      "title": "Sanitaires et lavabos à Cannes",
+      "intro": "{{count}} appareils sanitaires Bien : {{lavabos}} lavabos et vasques, {{wc}} WC suspendus et compacts, ainsi que des bidets et des urinoirs.",
+      "tips": [
+        "WC suspendu ou au sol : le suspendu, fixé sur un bâti-support encastré, libère le sol et facilite le nettoyage ; le WC au sol se remplace plus simplement en rénovation.",
+        "Vasque à poser ou encastrée : la vasque à poser fait figure d'objet design ; le lavabo encastré ou le plan-vasque est plus simple à nettoyer au quotidien.",
+        "Pensez aux compléments : abattants, plaques de commande et réservoirs encastrés se choisissent avec le WC."
+      ],
+      "faq": [
+        {
+          "q": "Faut-il un bâti-support pour un WC suspendu ?",
+          "a": "Oui : le réservoir et la fixation sont cachés dans un bâti-support, encastré dans le mur ou derrière un coffrage. Les réservoirs encastrés et les plaques de commande sont présentés dans nos produits complémentaires."
+        },
+        {
+          "q": "Quel lavabo pour une petite salle de bain ?",
+          "a": "Un lavabo peu profond ou un lave-mains, de préférence sur un meuble suspendu : la pièce paraît plus grande et le sol reste dégagé."
+        }
+      ]
+    },
+    "douche": {
+      "title": "Systèmes de douche à Cannes",
+      "intro": "{{count}} systèmes et éléments de douche Bien : {{complets}} systèmes complets, {{colonnes}} colonnes de douche, ainsi que des ensembles, des panneaux, des pommeaux et des bras de douche.",
+      "tips": [
+        "Colonne ou système encastré : la colonne se fixe sur l'arrivée d'eau existante, pratique en rénovation ; le système encastré cache la robinetterie dans le mur pour un rendu épuré.",
+        "Pommeau : un grand pommeau de tête donne l'effet « pluie » ; associez-le à une douchette pour l'usage quotidien.",
+        "Thermostatique : il garde l'eau à la température choisie, plus confortable et plus sûr pour les enfants."
+      ],
+      "faq": [
+        {
+          "q": "Mitigeur thermostatique ou mécanique ?",
+          "a": "Le thermostatique règle la température au degré près et la maintient même si la pression varie ; le mécanique est plus simple et plus économique."
+        },
+        {
+          "q": "Quelle douche pour une douche à l'italienne ?",
+          "a": "Un système encastré ou une colonne avec un grand pommeau, et un sol de douche peu glissant : notre guide sur le carrelage de salle de bain détaille les points à prévoir."
+        }
+      ]
+    },
+    "robinetterie": {
+      "title": "Robinetterie à Cannes",
+      "intro": "{{count}} robinets et mitigeurs Bien : lavabo, baignoire et douche, évier, bidet, robinets à capteur et vannes encastrées, en chrome, noir mat ou or brossé.",
+      "tips": [
+        "Finition : le chrome reste le plus simple à entretenir ; le noir mat et l'or brossé apportent du caractère, à assortir aux accessoires de salle de bain.",
+        "Hauteur : un mitigeur rehaussé accompagne une vasque à poser ; un mitigeur classique convient à un lavabo encastré.",
+        "Robinet à capteur : sans contact, il limite le gaspillage d'eau et reste propre, idéal dans les lieux de passage."
+      ],
+      "faq": [
+        {
+          "q": "Mitigeur ou mélangeur ?",
+          "a": "Le mitigeur règle le débit et la température avec une seule manette ; le mélangeur à deux robinets a un style plus classique."
+        },
+        {
+          "q": "Comment assortir sa robinetterie ?",
+          "a": "Gardez la même finition pour le lavabo, la douche et les accessoires : porte-serviettes, patères, dérouleur. L'ensemble paraît plus soigné."
+        }
+      ]
+    },
+    "menuiserie": {
+      "title": "Menuiserie à Cannes : fenêtres, portes et volets",
+      "intro": "{{count}} produits de menuiserie : fenêtres et portes-fenêtres PVC et aluminium, {{entree}} portes d'entrée, volets roulants, portes de garage, systèmes guillotine et solutions verre.",
+      "tips": [
+        "PVC ou aluminium : le PVC isole très bien à budget maîtrisé ; l'aluminium permet des profils plus fins et de grandes baies vitrées.",
+        "Isolation : comparez le coefficient Uw (plus il est bas, mieux la fenêtre isole) et l'affaiblissement acoustique en décibels, surtout près d'une route passante.",
+        "Porte d'entrée : la sécurité (serrure multipoints) et l'isolation comptent autant que le style."
+      ],
+      "faq": [
+        {
+          "q": "PVC ou aluminium sur la Côte d'Azur ?",
+          "a": "Les deux conviennent : l'aluminium supporte bien le soleil et permet de grandes ouvertures vers l'extérieur ; le PVC offre une très bonne isolation pour un budget plus serré."
+        },
+        {
+          "q": "Où voir les modèles ?",
+          "a": "Au showroom Dekor & Design, {{address}}, et dans nos catalogues Menuiserie et Portes d'entrée 2026, téléchargeables en PDF."
+        }
+      ]
+    },
+    "exterieur": {
+      "title": "Pergolas et protection solaire à Cannes",
+      "intro": "Pergolas bioclimatiques, rétractables et protections solaires : {{pergolas}} modèles de pergolas pour profiter de la terrasse en toute saison.",
+      "tips": [
+        "Bioclimatique : les lames orientables règlent l'ombre et la ventilation, et se ferment contre la pluie.",
+        "Rétractable : la toile se replie pour retrouver le plein soleil quand on le souhaite.",
+        "Pensez à toute la terrasse : carrelage extérieur, éclairage et fermetures latérales se choisissent ensemble."
+      ],
+      "faq": [
+        {
+          "q": "Bioclimatique ou rétractable ?",
+          "a": "La bioclimatique gère l'ombre et la pluie toute l'année grâce à ses lames orientables ; la rétractable laisse revenir tout le soleil une fois la toile repliée."
+        },
+        {
+          "q": "Faut-il une autorisation pour installer une pergola ?",
+          "a": "Selon la surface et la commune, une déclaration préalable peut être nécessaire : renseignez-vous auprès de votre mairie avant les travaux."
+        }
+      ]
+    },
+    "portesPivot": {
+      "title": "Portes pivot Aderka à Cannes",
+      "intro": "Les portes pivot en aluminium Aderka : {{count}} modèles répartis en {{series}} séries (Elegance, Exclusive, Stoneline, Woodline), fabriqués sur mesure pour des entrées d'exception.",
+      "tips": [
+        "Grand format : l'axe de rotation placé dans le vantail permet des portes très larges et très hautes, impossibles avec des gonds classiques.",
+        "Style : lignes contemporaines (Elegance, Exclusive), aspect pierre (Stoneline) ou bois (Woodline).",
+        "Sécurité et isolation : comme pour toute porte d'entrée, vérifiez la serrure multipoints et l'isolation du vantail."
+      ],
+      "faq": [
+        {
+          "q": "Qu'est-ce qu'une porte pivot ?",
+          "a": "Une porte qui tourne sur un axe placé en haut et en bas du vantail, plutôt que sur des gonds latéraux : elle permet de très grands formats et un mouvement fluide."
+        },
+        {
+          "q": "Où voir les portes pivot ?",
+          "a": "Au showroom Dekor & Design, {{address}}, et sur la fiche de chaque modèle."
+        }
+      ]
+    }
+  },
   featured: {
     "title": "COLLECTIONS SIGNATURE",
     "subtitle": "Nos créations les plus emblématiques"
