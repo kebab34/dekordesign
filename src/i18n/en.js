@@ -84,6 +84,7 @@ const en = {
 
   // ── Collection detail page ───────────────────────────────────────────────────
   collectionDetail: {
+    themesLabel: 'See also',
     notFound: "Collection not found",
     zoomAlt: "Enlarged view",
     back: 'Back to collections',

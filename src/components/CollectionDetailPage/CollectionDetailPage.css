@@ -681,6 +681,32 @@
 
 .cdp-sim-card:hover .cdp-sim-name { color: #d4af37; }
 
+.cdp-themes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 auto 36px;
+  max-width: 900px;
+}
+
+.cdp-theme-chip {
+  padding: 9px 18px;
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 999px;
+  color: #d8d8d8;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+  transition: border-color 0.3s, color 0.3s;
+}
+
+.cdp-theme-chip:hover,
+.cdp-theme-chip:focus-visible {
+  border-color: #d4af37;
+  color: #d4af37;
+}
+
 .cdp-similar-cta {
   text-align: center;
 }

@@ -84,6 +84,7 @@ const fr = {
 
   // ── Collection detail page ───────────────────────────────────────────────────
   collectionDetail: {
+    themesLabel: 'Voir aussi',
     notFound: "Collection non trouvée",
     zoomAlt: "Vue agrandie",
     back: 'Retour aux collections',

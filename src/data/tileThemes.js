@@ -42,3 +42,21 @@ export const tileThemes = THEMES.map(theme => {
 });
 
 export const themeByKey = Object.fromEntries(tileThemes.map(t => [t.key, t]));
+
+// Pages thématiques auxquelles appartient une collection (liens depuis sa fiche)
+export const themesOf = product => tileThemes.filter(theme => theme.match(product));
+
+// Collections proches : même aspect (marbre, bois, pierre) en priorité, puis catégories communes.
+// À score égal, les voisines suivantes dans la liste : chaque fiche renvoie vers des collections différentes.
+export const similarCollections = (product, n = 4) => {
+  const look = tileLooks[product.name];
+  const shared = p => p.categories?.some(cat => product.categories?.includes(cat));
+  const score = p => (look && tileLooks[p.name] === look ? 2 : 0) + (shared(p) ? 1 : 0);
+  const total = productsData.length;
+  const from = productsData.findIndex(p => p.name === product.name);
+  const distance = p => (productsData.indexOf(p) - from + total) % total;
+  return productsData
+    .filter(p => p.name !== product.name && score(p) > 0)
+    .sort((a, b) => score(b) - score(a) || distance(a) - distance(b))
+    .slice(0, n);
+};

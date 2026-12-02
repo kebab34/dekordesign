@@ -37,7 +37,7 @@ const { exterieurProducts, exterieurCategories } = await load('data/exterieurDat
 const { aderkaData } = await load('data/aderkaData.js');
 const { realisations } = await load('data/realisations.js');
 const { cannesStats } = await load('data/cannesStats.js');
-const { tileThemes } = await load('data/tileThemes.js');
+const { tileThemes, themesOf, similarCollections } = await load('data/tileThemes.js');
 const { guides } = await load('data/guides.js');
 const { rangeGuides } = await load('data/rangeGuides.js');
 const rangeVars = Object.fromEntries(await Promise.all(Object.entries(rangeGuides).map(async ([p, g]) => [p, await g.vars()])));
@@ -188,7 +188,15 @@ const breadcrumbFor = page => {
 const bodyFor = page => {
   const trail = trailOf(page);
   const kids = children.get(page.canonical) || [];
-  const siblings = kids.length ? [] : (children.get(parentOf(page.canonical)) || []).filter(p => p !== page).slice(0, 12);
+  // Fiche collection : collections proches (même aspect) et pages thématiques, comme la page affichée
+  const product = page.canonical.startsWith('/collection/')
+    && productsData.find(p => `/collection/${encodeURIComponent(p.name)}` === page.canonical);
+  const siblings = kids.length ? [] : product
+    ? similarCollections(product, 8).map(p => byPath.get(`/collection/${encodeURIComponent(p.name)}`)).filter(Boolean)
+    : (children.get(parentOf(page.canonical)) || []).filter(p => p !== page).slice(0, 12);
+  const themeLinks = product
+    ? [...themesOf(product).map(t => `<a href="${t.path}">${esc(fr.themes[t.key].title)}</a>`), '<a href="/carrelage-cannes">Carrelage à Cannes</a>'].join(' · ')
+    : '';
   const h1 = page.canonical === '/' ? seo.DEFAULT_TITLE : page.title;
   return '<div class="ssr">'
     + `<header><a href="/"><strong>${esc(company.brand)}</strong></a><nav>${MAIN_NAV.map(([c, label]) => `<a href="${c}">${esc(label)}</a>`).join(' · ')}</nav></header>`
@@ -199,6 +207,7 @@ const bodyFor = page => {
     + (page.image ? `<img src="${esc(page.image)}" alt="${esc(page.title)}" width="600" loading="lazy">` : '')
     + (kids.length ? list(kids) : '')
     + (siblings.length ? `<h2>Voir aussi</h2>${list(siblings)}` : '')
+    + (themeLinks ? `<p>${themeLinks}</p>` : '')
     + '</main>'
     + `<footer><p>${esc(company.brand)} — showroom carrelage, salle de bain, cuisine et menuiserie · ${esc(fullAddress)} · `
     + `<a href="tel:${esc(company.phoneHref)}">${esc(company.phone)}</a> · <a href="mailto:${esc(company.email)}">${esc(company.email)}</a></p></footer>`

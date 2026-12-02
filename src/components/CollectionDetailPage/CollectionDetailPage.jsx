@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { productsData } from '../../data/collectionsIndex';
 import { collectionsData } from '../../data/collectionsData';
 import { fichesTechniques } from '../../data/fichesTechniques';
+import { themesOf, similarCollections } from '../../data/tileThemes';
 import { tileUrl, assetUrl } from '../../config/assets';
 import { quoteUrl } from '../../config/company';
 import SEO from '../SEO/SEO';
@@ -67,9 +68,8 @@ const CollectionDetailPage = () => {
     );
   }
 
-  const similarProducts = productsData
-    .filter(p => p.name !== product.name && p.categories.some(cat => product.categories.includes(cat)))
-    .slice(0, 4);
+  const similarProducts = similarCollections(product);
+  const themes = themesOf(product);
 
   const goHero = (idx) => {
     setHeroIndex(idx);
@@ -345,6 +345,14 @@ const CollectionDetailPage = () => {
               </Link>
             ))}
           </div>
+          {themes.length > 0 && (
+            <nav className="cdp-themes" aria-label={t('collectionDetail.themesLabel')}>
+              {themes.map(theme => (
+                <Link key={theme.key} to={theme.path} className="cdp-theme-chip">{t(`themes.${theme.key}.title`)}</Link>
+              ))}
+              <Link to="/carrelage-cannes" className="cdp-theme-chip">{t('themes.cannes')}</Link>
+            </nav>
+          )}
           <div className="cdp-similar-cta">
             <Link to="/collections" className="cdp-view-all">{t('collectionDetail.viewAll')}</Link>
           </div>
