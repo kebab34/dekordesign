@@ -42,18 +42,38 @@ if (!urls.length) {
   process.exit(0);
 }
 
-for (let i = 0; !dryRun && i < urls.length; i += BATCH) {
-  const urlList = urls.slice(i, i + BATCH);
-  const res = await fetch(ENDPOINT, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json; charset=utf-8' },
-    body: JSON.stringify({ host: HOST, key, keyLocation: `https://${HOST}/${keyFile}`, urlList }),
-  });
-  // 200 : reçu ; 202 : reçu, clé en cours de vérification
-  if (res.status !== 200 && res.status !== 202) {
-    throw new Error(`IndexNow a refusé l'envoi : HTTP ${res.status} ${await res.text()}`);
+const keyLocation = `https://${HOST}/${keyFile}`;
+const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+// Juste après un déploiement, la clé peut ne pas être encore servie partout : on attend qu'elle soit en ligne
+// (sans bloquer si la page reste inaccessible depuis ici, par exemple derrière la protection anti-robots)
+if (!dryRun) {
+  for (let attempt = 1; attempt <= 12; attempt++) {
+    const body = await fetch(keyLocation).then(r => (r.ok ? r.text() : ''), () => '');
+    if (body.trim() === key) break;
+    if (attempt === 12) console.warn(`Clé non lue sur ${keyLocation} : envoi tenté quand même`);
+    else await sleep(15000);
   }
 }
+
+// Envoi avec nouvelles tentatives en cas de refus temporaire (clé pas encore vérifiée, surcharge, réseau)
+const submit = async urlList => {
+  for (let attempt = 1; ; attempt++) {
+    const res = await fetch(ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      body: JSON.stringify({ host: HOST, key, keyLocation, urlList }),
+    }).catch(err => ({ status: 0, text: async () => err.message }));
+    // 200 : reçu ; 202 : reçu, clé en cours de vérification
+    if (res.status === 200 || res.status === 202) return;
+    const detail = `HTTP ${res.status} ${await res.text()}`;
+    if (attempt === 5 || res.status === 400 || res.status === 422) throw new Error(`IndexNow a refusé l'envoi : ${detail}`);
+    console.warn(`Tentative ${attempt} refusée (${detail.trim()}), nouvel essai dans 30 s`);
+    await sleep(30000);
+  }
+};
+
+for (let i = 0; !dryRun && i < urls.length; i += BATCH) await submit(urls.slice(i, i + BATCH));
 
 console.log(`IndexNow${dryRun ? ' (essai, rien envoyé)' : ''} : ${urls.length} page(s) signalée(s) — ${changed.length} nouvelle(s) ou modifiée(s), ${removed.length} supprimée(s)`
   + (previous ? '' : ' (premier envoi : toutes les pages)'));
