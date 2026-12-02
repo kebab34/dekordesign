@@ -42,6 +42,7 @@ const fr = {
     legal: 'Mentions légales',
     privacy: 'Confidentialité',
     directions: 'Itinéraire',
+    cannes: 'Carrelage à Cannes',
   },
 
   // ── HomePage ─────────────────────────────────────────────────────────────────
@@ -334,6 +335,73 @@ const fr = {
       "bain": "Catalogue Salle de Bain",
       "mural": "Catalogue Mural"
     }
+  },
+  cannes: {
+    "kicker": "Showroom Dekor & Design · Cannes",
+    "title": "Carrelage à Cannes",
+    "intro1": "Vous cherchez du carrelage à Cannes ? Notre showroom, {{address}}, présente {{collections}} collections et {{references}} références : effet marbre, effet bois, effet pierre, béton, grands formats et carrelage extérieur.",
+    "intro2": "Venez voir les matières en vrai, comparer les finitions sous une lumière naturelle et échanger avec nous sur votre projet : salle de bain, cuisine, séjour ou terrasse.",
+    "stats": {
+      "collections": "collections",
+      "references": "références",
+      "large": "collections en 60×120",
+      "outdoor": "collections pour l'extérieur"
+    },
+    "sections": {
+      "bathroom": {
+        "title": "Carrelage salle de bain",
+        "text": "Sols, murs, douche à l'italienne : {{count}} collections conviennent à la salle de bain. Les grands formats limitent les joints et facilitent l'entretien ; les finitions mates sont plus discrètes et moins glissantes sous les pieds."
+      },
+      "kitchen": {
+        "title": "Carrelage cuisine",
+        "text": "Sol, crédence ou mur : {{count}} collections sont adaptées à la cuisine. Le grès cérame résiste aux taches et aux chocs du quotidien ; les finitions brillantes et lappato apportent de la lumière."
+      },
+      "outdoor": {
+        "title": "Carrelage extérieur et terrasse",
+        "text": "{{count}} collections sont prévues pour l'extérieur : terrasses, plages de piscine, allées et jardins. Nous vous conseillons sur le format et l'adhérence selon l'usage. Pierres naturelles, galets et produits paysagers sont aussi présentés dans nos catalogues."
+      },
+      "large": {
+        "title": "Grands formats",
+        "text": "Le 60×120 est notre format le plus représenté ({{count}} collections), et les dalles montent jusqu'au 120×120 : moins de joints, un rendu continu, idéal pour agrandir visuellement une pièce ou prolonger le sol de l'intérieur vers la terrasse."
+      },
+      "finishes": {
+        "title": "Mat, lappato ou brillant ?",
+        "text": "Le mat ({{mat}} collections) est sobre et facile à vivre. Le lappato ({{lappato}} collections) est semi-poli : un reflet satiné, plus doux que le brillant. Le brillant ({{brillant}} collections) reflète la lumière et sublime les effets marbre."
+      }
+    },
+    "seeCollections": "Voir les collections",
+    "showroom": {
+      "title": "Notre showroom à Cannes",
+      "text": "Retrouvez-nous au {{address}}. Nous accueillons les projets de Cannes et de ses environs : Le Cannet, Mandelieu-la-Napoule, Mougins, Antibes, Vallauris, Grasse et toute la Côte d'Azur.",
+      "more": "Au-delà du carrelage, le showroom présente aussi des salles de bain complètes, des meubles de salle de bain, des cuisines sur mesure, de la menuiserie, des portes pivot et des pergolas.",
+      "directions": "Itinéraire",
+      "call": "Appeler le showroom",
+      "quote": "Demander un devis",
+      "hours": "Horaires et accès"
+    },
+    "faqTitle": "Questions fréquentes",
+    "faq": [
+      {
+        "q": "Où acheter du carrelage à Cannes ?",
+        "a": "Au showroom Dekor & Design, {{address}}. Vous y découvrez nos {{collections}} collections et recevez des conseils pour votre projet."
+      },
+      {
+        "q": "Quels formats de carrelage proposez-vous ?",
+        "a": "Du petit format 20×20 au grand format 120×120. Les formats les plus courants chez nous sont le 60×120, le 60×60, le 30×60 et le 30×90 ; les lames effet bois existent notamment en 20×120."
+      },
+      {
+        "q": "Avez-vous du carrelage pour l'extérieur ?",
+        "a": "Oui, {{outdoor}} collections sont adaptées à l'extérieur (terrasses, piscines, allées). Nos catalogues présentent aussi des pierres naturelles, du granit, des galets et des produits d'aménagement paysager."
+      },
+      {
+        "q": "Comment obtenir un devis ?",
+        "a": "Par le formulaire de contact, par téléphone au {{phone}} ou directement au showroom. Indiquez la collection, le format et la surface à couvrir pour une réponse plus rapide."
+      },
+      {
+        "q": "Peut-on consulter vos catalogues en ligne ?",
+        "a": "Oui, tous nos catalogues sont téléchargeables en PDF sur la page Catalogues : collections 2026, pierres naturelles et carrelage."
+      }
+    ]
   },
   featured: {
     "title": "COLLECTIONS SIGNATURE",

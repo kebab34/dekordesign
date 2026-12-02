@@ -42,6 +42,7 @@ const en = {
     legal: 'Legal notice',
     privacy: 'Privacy',
     directions: 'Directions',
+    cannes: 'Tiles in Cannes',
   },
 
   // ── HomePage ─────────────────────────────────────────────────────────────────
@@ -334,6 +335,73 @@ const en = {
       "bain": "Bathroom Catalogue",
       "mural": "Wall Catalogue"
     }
+  },
+  cannes: {
+    "kicker": "Dekor & Design showroom · Cannes",
+    "title": "Tiles in Cannes",
+    "intro1": "Looking for tiles in Cannes? Our showroom, {{address}}, presents {{collections}} collections and {{references}} references: marble look, wood look, stone look, concrete, large formats and outdoor tiles.",
+    "intro2": "Come and see the materials for real, compare finishes in natural light and talk to us about your project: bathroom, kitchen, living room or terrace.",
+    "stats": {
+      "collections": "collections",
+      "references": "references",
+      "large": "collections in 60×120",
+      "outdoor": "outdoor collections"
+    },
+    "sections": {
+      "bathroom": {
+        "title": "Bathroom tiles",
+        "text": "Floors, walls, walk-in showers: {{count}} collections are suitable for bathrooms. Large formats mean fewer grout lines and easier cleaning; matt finishes are subtler and less slippery underfoot."
+      },
+      "kitchen": {
+        "title": "Kitchen tiles",
+        "text": "Floor, splashback or wall: {{count}} collections suit kitchens. Porcelain stoneware resists stains and everyday knocks; gloss and lappato finishes bring in light."
+      },
+      "outdoor": {
+        "title": "Outdoor and terrace tiles",
+        "text": "{{count}} collections are made for outdoor use: terraces, pool surrounds, paths and gardens. We advise you on format and grip for each use. Natural stone, pebbles and landscaping products are also presented in our catalogues."
+      },
+      "large": {
+        "title": "Large formats",
+        "text": "60×120 is our most represented format ({{count}} collections), and slabs go up to 120×120: fewer joints, a seamless look, ideal to make a room feel larger or to carry the floor from inside to the terrace."
+      },
+      "finishes": {
+        "title": "Matt, lappato or gloss?",
+        "text": "Matt ({{mat}} collections) is understated and easy to live with. Lappato ({{lappato}} collections) is semi-polished: a satin sheen, softer than gloss. Gloss ({{brillant}} collections) reflects light and brings out marble effects."
+      }
+    },
+    "seeCollections": "See the collections",
+    "showroom": {
+      "title": "Our showroom in Cannes",
+      "text": "Visit us at {{address}}. We welcome projects from Cannes and the surrounding area: Le Cannet, Mandelieu-la-Napoule, Mougins, Antibes, Vallauris, Grasse and the whole Côte d'Azur.",
+      "more": "Beyond tiles, the showroom also presents complete bathrooms, bathroom furniture, made-to-measure kitchens, windows and doors, pivot doors and pergolas.",
+      "directions": "Directions",
+      "call": "Call the showroom",
+      "quote": "Request a quote",
+      "hours": "Opening hours & access"
+    },
+    "faqTitle": "Frequently asked questions",
+    "faq": [
+      {
+        "q": "Where can I buy tiles in Cannes?",
+        "a": "At the Dekor & Design showroom, {{address}}. You can discover our {{collections}} collections and get advice for your project."
+      },
+      {
+        "q": "Which tile formats do you offer?",
+        "a": "From small 20×20 tiles to large 120×120 slabs. Our most common formats are 60×120, 60×60, 30×60 and 30×90; wood-look planks come in 20×120 among others."
+      },
+      {
+        "q": "Do you have outdoor tiles?",
+        "a": "Yes, {{outdoor}} collections are suitable for outdoor use (terraces, pools, paths). Our catalogues also feature natural stone, granite, pebbles and landscaping products."
+      },
+      {
+        "q": "How do I get a quote?",
+        "a": "Through the contact form, by phone on {{phone}} or directly at the showroom. Tell us the collection, the format and the area to cover for a faster reply."
+      },
+      {
+        "q": "Can I browse your catalogues online?",
+        "a": "Yes, all our catalogues can be downloaded as PDFs on the Catalogues page: 2026 collections, natural stone and tiles."
+      }
+    ]
   },
   featured: {
     "title": "SIGNATURE COLLECTIONS",

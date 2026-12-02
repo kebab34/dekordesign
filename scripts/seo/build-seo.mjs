@@ -32,6 +32,8 @@ const { menuiserieProducts, menuiserieCategories } = await load('data/menuiserie
 const { exterieurProducts, exterieurCategories } = await load('data/exterieurData.js');
 const { aderkaData } = await load('data/aderkaData.js');
 const { realisations } = await load('data/realisations.js');
+const { cannesStats } = await load('data/cannesStats.js');
+const { default: fr } = await load('i18n/fr.js');
 const catalogs = await Promise.all(['sanitaire', 'dus', 'armaturler', 'aksesuar', 'tamamlayici']
   .map(n => load(`components/BienCatalog/catalogs/${n}.js`).then(m => m.default)));
 
@@ -122,6 +124,20 @@ const MAIN_NAV = [['/collections', 'Carrelage'], ['/sanitaire', 'Salle de bain']
 const link = p => `<a href="${esc(p.canonical)}">${esc(p.title || seo.DEFAULT_TITLE)}</a>`;
 const list = pages => `<ul>${pages.map(p => `<li>${link(p)}</li>`).join('')}</ul>`;
 
+// Texte complet de certaines pages, repris des traductions françaises (mêmes phrases que la page affichée)
+const fill = (text, vars) => text.replace(/\{\{(\w+)\}\}/g, (_, k) => vars[k] ?? '');
+const EXTRA = {
+  '/carrelage-cannes': () => {
+    const c = fr.cannes;
+    const vars = { ...cannesStats, address: fullAddress, phone: company.phone };
+    const sections = Object.entries(c.sections).map(([key, s]) =>
+      `<h2>${esc(s.title)}</h2><p>${esc(fill(s.text, { ...vars, count: cannesStats[key] }))}</p>`).join('');
+    return `<p>${esc(fill(c.intro1, vars))}</p><p>${esc(c.intro2)}</p>${sections}`
+      + `<h2>${esc(c.showroom.title)}</h2><p>${esc(fill(c.showroom.text, vars))}</p><p>${esc(c.showroom.more)}</p>`
+      + `<h2>${esc(c.faqTitle)}</h2>${c.faq.map(f => `<h3>${esc(f.q)}</h3><p>${esc(fill(f.a, vars))}</p>`).join('')}`;
+  },
+};
+
 const bodyFor = page => {
   const trail = [];
   for (let c = parentOf(page.canonical); c !== null; c = parentOf(c)) trail.unshift(byPath.get(c));
@@ -133,7 +149,7 @@ const bodyFor = page => {
     + '<main>'
     + (trail.length ? `<nav aria-label="Fil d'Ariane">${[...trail.map(link), esc(page.title)].join(' › ')}</nav>` : '')
     + `<h1>${esc(h1)}</h1>`
-    + `<p>${esc(page.description || seo.DEFAULT_DESCRIPTION)}</p>`
+    + (EXTRA[page.canonical] ? EXTRA[page.canonical]() : `<p>${esc(page.description || seo.DEFAULT_DESCRIPTION)}</p>`)
     + (page.image ? `<img src="${esc(page.image)}" alt="${esc(page.title)}" width="600" loading="lazy">` : '')
     + (kids.length ? list(kids) : '')
     + (siblings.length ? `<h2>Voir aussi</h2>${list(siblings)}` : '')

@@ -32,6 +32,7 @@ const MentionsLegales        = lazy(() => import('./components/LegalPage/Mention
 const Confidentialite        = lazy(() => import('./components/LegalPage/Confidentialite'));
 const NotFoundPage           = lazy(() => import('./components/NotFoundPage/NotFoundPage'));
 const SearchPage             = lazy(() => import('./components/SearchPage/SearchPage'));
+const CannesPage             = lazy(() => import('./components/CannesPage/CannesPage'));
 const RealisationsPage       = lazy(() => import('./components/RealisationsPage/RealisationsPage'));
 const RealisationDetailPage  = lazy(() => import('./components/RealisationsPage/RealisationDetailPage'));
 
@@ -97,6 +98,7 @@ const App = () => {
           <Route path="/" element={<HomePage />} />
           <Route path="/collections" element={<CollectionsPage />} />
           <Route path="/catalogues" element={<CataloguePage />} />
+          <Route path="/carrelage-cannes" element={<CannesPage />} />
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/collection/:collectionName" element={<CollectionDetailPage />} />
           <Route path="/product/:productName" element={<ProductRedirect />} />

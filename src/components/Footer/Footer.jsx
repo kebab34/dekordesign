@@ -27,6 +27,7 @@ const Footer = () => {
           <a href={company.mapsUrl} target="_blank" rel="noopener noreferrer" className="footer-text footer-link">
             {t('footer.directions')} →
           </a>
+          <Link to="/carrelage-cannes" className="footer-text footer-link">{t('footer.cannes')}</Link>
         </div>
         <div className="footer-column">
           <h2 className="footer-title">{t('footer.contact')}</h2>

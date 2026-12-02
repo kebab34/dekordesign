@@ -1,0 +1,332 @@
+.cannes-page {
+  padding: 80px 60px 100px;
+  background-color: #0a0a0a;
+  color: #bbb;
+}
+
+.cannes-header {
+  max-width: 860px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.cannes-kicker {
+  margin: 20px 0 0;
+  font-size: 12px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #d4af37;
+}
+
+.cannes-title {
+  margin: 14px 0 28px;
+  font-size: 46px;
+  font-weight: 300;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.cannes-intro {
+  margin: 0 0 16px;
+  font-size: 17px;
+  line-height: 1.8;
+  color: #c8c8c8;
+}
+
+/* Chiffres clés */
+.cannes-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  max-width: 1000px;
+  margin: 0 auto 90px;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid rgba(212, 175, 55, 0.25);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.cannes-stats li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 28px 10px;
+  text-align: center;
+}
+
+.cannes-stats li + li {
+  border-left: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.cannes-stats strong {
+  font-size: 40px;
+  font-weight: 300;
+  color: #d4af37;
+}
+
+.cannes-stats span {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #8c8c8c;
+}
+
+/* Sections thématiques : texte + collections en illustration, en alternance */
+.cannes-section {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 60px;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto 90px;
+}
+
+.cannes-section:nth-of-type(even) .cannes-section-text {
+  order: 2;
+}
+
+.cannes-section--solo {
+  grid-template-columns: 1fr;
+  max-width: 860px;
+  text-align: center;
+}
+
+.cannes-section h2,
+.cannes-showroom h2,
+.cannes-faq h2 {
+  margin: 0 0 20px;
+  font-size: 28px;
+  font-weight: 300;
+  letter-spacing: 3px;
+  color: #fff;
+}
+
+.cannes-section p {
+  margin: 0 0 24px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.cannes-link {
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #d4af37;
+  text-decoration: none;
+}
+
+.cannes-link:hover {
+  text-decoration: underline;
+}
+
+.cannes-showcase {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.cannes-tile {
+  position: relative;
+  display: block;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #141414;
+}
+
+.cannes-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.cannes-tile:hover img {
+  transform: scale(1.05);
+}
+
+.cannes-tile span {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 24px 14px 12px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  font-size: 14px;
+  letter-spacing: 2px;
+  color: #fff;
+}
+
+/* Showroom */
+.cannes-showroom {
+  max-width: 900px;
+  margin: 0 auto 90px;
+  padding: 50px 40px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  text-align: center;
+}
+
+.cannes-showroom > p {
+  margin: 0 0 30px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.cannes-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 36px;
+}
+
+.cannes-btn {
+  padding: 14px 26px;
+  border: 1px solid #d4af37;
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #d4af37;
+  text-decoration: none;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.cannes-btn:hover,
+.cannes-btn--gold {
+  background-color: #d4af37;
+  color: #0a0a0a;
+}
+
+.cannes-btn--gold:hover {
+  background-color: #b8941f;
+}
+
+.cannes-showroom .cannes-more {
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.cannes-more-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 22px;
+}
+
+.cannes-more-links a {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #d4af37;
+  text-decoration: none;
+}
+
+.cannes-more-links a:hover {
+  text-decoration: underline;
+}
+
+/* Questions fréquentes */
+.cannes-faq {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.cannes-faq h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cannes-faq details {
+  border-bottom: 1px solid #222;
+}
+
+.cannes-faq summary {
+  position: relative;
+  padding: 20px 40px 20px 0;
+  font-size: 17px;
+  color: #fff;
+  cursor: pointer;
+  list-style: none;
+}
+
+.cannes-faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.cannes-faq summary::after {
+  content: '+';
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  translate: 0 -50%;
+  font-size: 22px;
+  color: #d4af37;
+  transition: rotate 0.3s;
+}
+
+.cannes-faq details[open] summary::after {
+  rotate: 45deg;
+}
+
+.cannes-faq details p {
+  margin: 0 0 22px;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .cannes-page {
+    padding: 60px 24px 80px;
+  }
+
+  .cannes-title {
+    font-size: 32px;
+    letter-spacing: 4px;
+  }
+
+  .cannes-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cannes-stats li:nth-child(3) {
+    border-left: 0;
+  }
+
+  .cannes-stats li:nth-child(n + 3) {
+    border-top: 1px solid rgba(212, 175, 55, 0.15);
+  }
+
+  .cannes-section {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-bottom: 70px;
+  }
+
+  .cannes-section:nth-of-type(even) .cannes-section-text {
+    order: 0;
+  }
+
+  .cannes-showroom {
+    padding: 36px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cannes-title {
+    font-size: 26px;
+  }
+
+  .cannes-stats strong {
+    font-size: 30px;
+  }
+
+  .cannes-showcase {
+    gap: 10px;
+  }
+
+  .cannes-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

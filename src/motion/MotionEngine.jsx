@@ -19,6 +19,7 @@ const REVEAL = [
   '.legal-section', '.cdp-info-block', '.info-item', '.contact-form-container',
   '.bcd-info', '.kd-info', '.spd-info', '.cdet-info', '.mdet-info', '.edet-info',
   '.real-photo', '.srch-group-title', '.cta-section > *',
+  '.cannes-stats li', '.cannes-section', '.cannes-showroom', '.cannes-faq details',
 ].join(',');
 
 // Titres : balayage de bas en haut

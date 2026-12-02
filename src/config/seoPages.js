@@ -15,6 +15,10 @@ export const PAGE_SEO = {
     title: 'Catalogues PDF 2026 — Salle de bains, Cuisines, Carrelage, Pierre',
     description: "Téléchargez nos 16 catalogues : collections 2026 salle de bains, cuisines, sols & murs, menuiserie, portes d'entrée, extérieur, pierre naturelle, granit et carrelage.",
   },
+  '/carrelage-cannes': {
+    title: 'Carrelage à Cannes — Showroom, 244 collections',
+    description: "Carrelage à Cannes : showroom Dekor & Design, 244 collections et près de 1 000 références. Salle de bain, cuisine, extérieur, grands formats. Conseils et devis.",
+  },
   '/contact': {
     title: 'Contact — Showroom DekorDesign Cannes',
     description: 'Contactez DekorDesign pour un devis, une visite showroom ou des renseignements. Notre équipe vous accompagne dans votre projet de rénovation à Cannes.',
