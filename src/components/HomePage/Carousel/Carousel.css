@@ -233,9 +233,10 @@
   z-index: 3;
 }
 
+/* Départ à 1 % d'opacité (invisible) : la photo compte comme affichée dès son arrivée pour Google (LCP) */
 @keyframes slideEnter {
   0% {
-    opacity: 0;
+    opacity: 0.01;
     transform: scale(1.05);
   }
   100% {

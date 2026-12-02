@@ -22,11 +22,19 @@ const Carousel = () => {
   });
   const currentRef = useRef(0);
   const transitionTimeoutRef = useRef(null);
+  // Les slides suivantes ne se chargent qu'une fois la première affichée : sur mobile, elles ne lui
+  // prennent pas la bande passante (elles n'apparaissent qu'au bout de 7 s)
+  const [othersReady, setOthersReady] = useState(false);
+  useEffect(() => {
+    const id = setTimeout(() => setOthersReady(true), 2500); // au cas où l'image était déjà en cache
+    return () => clearTimeout(id);
+  }, []);
 
   const transition = (nextIndex) => {
     const prevIndex = currentRef.current;
 
     if (nextIndex === prevIndex) return;
+    setOthersReady(true);
 
     currentRef.current = nextIndex;
 
@@ -106,8 +114,9 @@ const Carousel = () => {
         >
           <div className="slide-image-wrapper">
             <img
-              src={slide.url}
-              srcSet={SLIDE_WIDTHS.map(w => `${slide.url.replace(/w=\d+/, `w=${w}`)} ${w}w`).join(', ')}
+              src={index === 0 || othersReady ? slide.url : undefined}
+              srcSet={index === 0 || othersReady ? SLIDE_WIDTHS.map(w => `${slide.url.replace(/w=\d+/, `w=${w}`)} ${w}w`).join(', ') : undefined}
+              onLoad={index === 0 ? () => setOthersReady(true) : undefined}
               sizes="100vw"
               alt={slide.title}
               className="slide-image"
