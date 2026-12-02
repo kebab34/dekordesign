@@ -65,3 +65,6 @@ public/catalogue/
 
 # Photos sources des réalisations (envoyées sur R2 par scripts/r2/realisations.js)
 /realisations/
+
+# Empreintes IndexNow (générées par scripts/seo/build-seo.mjs --fingerprints)
+.indexnow/

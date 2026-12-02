@@ -1,0 +1,51 @@
+# Après chaque mise en ligne en production sur Vercel, signale aux moteurs IndexNow (Bing…)
+# les pages ajoutées, modifiées ou supprimées. Les empreintes de la mise en ligne précédente
+# sont conservées dans le cache GitHub Actions.
+name: IndexNow
+
+on:
+  deployment_status:
+  workflow_dispatch: # lancement manuel possible depuis l'onglet Actions
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha || github.sha }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Empreintes de la mise en ligne précédente
+        uses: actions/cache/restore@v4
+        with:
+          path: .indexnow/previous.json
+          key: indexnow-${{ github.run_id }}
+          restore-keys: indexnow-
+
+      - name: Empreintes de la version en ligne
+        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seo/build-seo.mjs --fingerprints .indexnow/current.json
+
+      - name: Signaler les pages modifiées
+        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/seo/indexnow.mjs .indexnow/previous.json .indexnow/current.json
+
+      - name: Garder les empreintes pour la prochaine fois
+        run: mv .indexnow/current.json .indexnow/previous.json
+
+      - uses: actions/cache/save@v4
+        with:
+          path: .indexnow/previous.json
+          key: indexnow-${{ github.run_id }}

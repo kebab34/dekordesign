@@ -8,10 +8,14 @@
  *     liens vers les produits) : lisible par les robots sans JavaScript, remplacé par React au chargement
  *  3. Génère build/sitemap.xml avec toutes ces pages
  *
+ * Avec `--fingerprints <fichier.json>` : écrit seulement l'empreinte du contenu de chaque page (sans build
+ * préalable), utilisée par scripts/seo/indexnow.mjs pour ne signaler aux moteurs que les pages modifiées.
+ *
  * Les règles SEO viennent de src/config/seo.js et src/config/seoPages.js, les mêmes que
  * celles du composant <SEO> : le HTML pré-généré et la page affichée concordent.
  */
 
+import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
@@ -81,14 +85,6 @@ const unique = pages.filter(p => !seen.has(p.canonical) && seen.add(p.canonical)
 
 // ── 2. HTML par page ───────────────────────────────────────────────────────────
 const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-const template = fs.readFileSync(path.join(BUILD, 'index.html'), 'utf8');
-// Le HTML de CRA est minifié (commentaires supprimés) : on repère le <title> et les balises data-rh
-const TITLE = /<title>[\s\S]*?<\/title>/;
-const RH_TAGS = /<(?:meta|link)\s[^>]*data-rh=["']?true["']?[^>]*>/g;
-if (!TITLE.test(template) || !(template.match(RH_TAGS) || []).length) {
-  throw new Error('Balises SEO (<title> et data-rh) introuvables dans build/index.html');
-}
-
 const headFor = page => {
   const title = esc(seo.seoTitle(page.title));
   const desc = esc(page.description || seo.DEFAULT_DESCRIPTION);
@@ -171,10 +167,33 @@ const bodyFor = page => {
     + '</div>';
 };
 
+// Empreinte du contenu propre à chaque page (balises SEO + contenu pré-généré), indépendante des fichiers JS du build
+const fingerprintsArg = process.argv.indexOf('--fingerprints');
+if (fingerprintsArg !== -1) {
+  const out = process.argv[fingerprintsArg + 1];
+  if (!out) throw new Error('Usage : build-seo.mjs --fingerprints <fichier.json>');
+  const fingerprints = Object.fromEntries(unique.map(page => [
+    `${SITE_URL}${page.canonical}`,
+    crypto.createHash('sha1').update(headFor(page) + bodyFor(page)).digest('hex').slice(0, 16),
+  ]));
+  fs.mkdirSync(path.dirname(path.resolve(out)), { recursive: true });
+  fs.writeFileSync(out, JSON.stringify(fingerprints, null, 1));
+  console.log(`Empreintes : ${unique.length} pages → ${out}`);
+  process.exit(0);
+}
+
 // Mise en forme minimale du contenu pré-généré, le temps que React prenne le relais
 const SSR_STYLE = '<style>body{background:#0a0a0a}.ssr{max-width:1100px;margin:0 auto;padding:40px 20px;color:#bbb;'
   + 'font-family:Georgia,serif;line-height:1.6}.ssr a{color:#d4af37}.ssr h1{color:#fff;font-weight:400}'
   + '.ssr ul{columns:3 220px;padding-left:18px}.ssr img{max-width:100%;height:auto}.ssr header,.ssr footer{margin:20px 0}</style>';
+
+const template = fs.readFileSync(path.join(BUILD, 'index.html'), 'utf8');
+// Le HTML de CRA est minifié (commentaires supprimés) : on repère le <title> et les balises data-rh
+const TITLE = /<title>[\s\S]*?<\/title>/;
+const RH_TAGS = /<(?:meta|link)\s[^>]*data-rh=["']?true["']?[^>]*>/g;
+if (!TITLE.test(template) || !(template.match(RH_TAGS) || []).length) {
+  throw new Error('Balises SEO (<title> et data-rh) introuvables dans build/index.html');
+}
 
 const ROOT_DIV = '<div id="root"></div>';
 if (!template.includes(ROOT_DIV)) throw new Error('<div id="root"></div> introuvable dans build/index.html');
