@@ -38,6 +38,7 @@ const { aderkaData } = await load('data/aderkaData.js');
 const { realisations } = await load('data/realisations.js');
 const { cannesStats } = await load('data/cannesStats.js');
 const { tileThemes } = await load('data/tileThemes.js');
+const { guides } = await load('data/guides.js');
 const { default: fr } = await load('i18n/fr.js');
 const catalogs = await Promise.all(['sanitaire', 'dus', 'armaturler', 'aksesuar', 'tamamlayici']
   .map(n => load(`components/BienCatalog/catalogs/${n}.js`).then(m => m.default)));
@@ -78,6 +79,7 @@ for (const name of seriesNames) {
 
 realisations.forEach(r => add(seo.realisationSeo(r), 0.7));
 tileThemes.forEach(t => add(t.seo, 0.8));
+guides.forEach(g => add({ title: g.title, description: g.description, canonical: `/conseils/${g.slug}` }, 0.7));
 
 // Doublons éventuels : on garde la première occurrence
 const seen = new Set();
@@ -145,6 +147,12 @@ const EXTRA = {
       + `<ul>${theme.collections.map(p => `<li><a href="/collection/${encodeURIComponent(p.name)}">Carrelage ${esc(p.name)}</a></li>`).join('')}</ul>`
       + `<h2>${esc(fr.themes.faqTitle)}</h2>${c.faq.map(f => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}`;
   }])),
+  // Guides : texte complet de l'article
+  ...Object.fromEntries(guides.map(guide => [`/conseils/${guide.slug}`, () => `<p>${esc(guide.intro)}</p>`
+    + guide.sections.map(s => `<h2>${esc(s.title)}</h2>`
+      + (s.paragraphs || []).map(p => `<p>${esc(p)}</p>`).join('')
+      + (s.list ? `<ul>${s.list.map(item => `<li>${esc(item)}</li>`).join('')}</ul>` : '')).join('')
+    + `<h2>Pour aller plus loin</h2><ul>${guide.related.map(r => `<li><a href="${esc(r.to)}">${esc(r.label)}</a></li>`).join('')}</ul>`])),
 };
 
 const trailOf = page => {

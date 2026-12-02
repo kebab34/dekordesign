@@ -35,6 +35,8 @@ const NotFoundPage           = lazy(() => import('./components/NotFoundPage/NotF
 const SearchPage             = lazy(() => import('./components/SearchPage/SearchPage'));
 const CannesPage             = lazy(() => import('./components/CannesPage/CannesPage'));
 const ThemePage              = lazy(() => import('./components/ThemePage/ThemePage'));
+const GuidesPage             = lazy(() => import('./components/GuidesPage/GuidesPage').then(m => ({ default: m.GuidesPage })));
+const GuidePage              = lazy(() => import('./components/GuidesPage/GuidesPage').then(m => ({ default: m.GuidePage })));
 const RealisationsPage       = lazy(() => import('./components/RealisationsPage/RealisationsPage'));
 const RealisationDetailPage  = lazy(() => import('./components/RealisationsPage/RealisationDetailPage'));
 
@@ -101,6 +103,8 @@ const App = () => {
           <Route path="/collections" element={<CollectionsPage />} />
           <Route path="/catalogues" element={<CataloguePage />} />
           <Route path="/carrelage-cannes" element={<CannesPage />} />
+          <Route path="/conseils" element={<GuidesPage />} />
+          <Route path="/conseils/:slug" element={<GuidePage />} />
           {tileThemes.map(theme => (
             <Route key={theme.key} path={theme.path} element={<ThemePage themeKey={theme.key} />} />
           ))}

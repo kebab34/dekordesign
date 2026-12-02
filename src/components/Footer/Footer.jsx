@@ -35,6 +35,7 @@ const Footer = () => {
           {tileThemes.map(theme => (
             <Link key={theme.key} to={theme.path} className="footer-text footer-link">{t(`themes.${theme.key}.nav`)}</Link>
           ))}
+          <Link to="/conseils" className="footer-text footer-link">{t('footer.guides')}</Link>
         </div>
         <div className="footer-column">
           <h2 className="footer-title">{t('footer.contact')}</h2>

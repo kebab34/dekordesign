@@ -76,6 +76,7 @@ const ThemePage = ({ themeKey }) => {
             <Link key={o.key} to={o.path}>{t(`themes.${o.key}.nav`)}</Link>
           ))}
           <Link to="/carrelage-cannes">{t('themes.cannes')}</Link>
+          <Link to="/conseils">{t('guides.title')}</Link>
           <Link to="/collections">{t('themes.allCollections')}</Link>
           {themeKey === 'outdoor' && <Link to="/catalogues">{t('themes.catalogues')}</Link>}
         </nav>

@@ -44,6 +44,7 @@ const en = {
     directions: 'Directions',
     cannes: 'Tiles in Cannes',
     tiles: 'Tiles',
+    guides: 'Tile advice',
   },
 
   // ── HomePage ─────────────────────────────────────────────────────────────────
@@ -522,6 +523,15 @@ const en = {
         }
       ]
     }
+  },
+  guides: {
+    "title": "Tile advice",
+    "intro": "Choosing, laying, caring: our practical guides, based on the questions our customers ask at the showroom.",
+    "minutes": "{{count}} min read",
+    "read": "Read the guide",
+    "related": "Further reading",
+    "others": "More advice",
+    "frenchOnly": "These guides are written in French."
   },
   featured: {
     "title": "SIGNATURE COLLECTIONS",

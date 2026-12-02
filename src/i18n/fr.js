@@ -44,6 +44,7 @@ const fr = {
     directions: 'Itinéraire',
     cannes: 'Carrelage à Cannes',
     tiles: 'Carrelage',
+    guides: 'Conseils carrelage',
   },
 
   // ── HomePage ─────────────────────────────────────────────────────────────────
@@ -522,6 +523,15 @@ const fr = {
         }
       ]
     }
+  },
+  guides: {
+    "title": "Conseils carrelage",
+    "intro": "Choisir, poser, entretenir : nos guides pratiques, issus des questions que nos clients nous posent au showroom.",
+    "minutes": "{{count}} min de lecture",
+    "read": "Lire le guide",
+    "related": "Pour aller plus loin",
+    "others": "Nos autres conseils",
+    "frenchOnly": ""
   },
   featured: {
     "title": "COLLECTIONS SIGNATURE",

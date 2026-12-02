@@ -19,6 +19,10 @@ export const PAGE_SEO = {
     title: 'Carrelage à Cannes — Showroom, 244 collections',
     description: "Carrelage à Cannes : showroom Dekor & Design, 244 collections et près de 1 000 références. Salle de bain, cuisine, extérieur, grands formats. Conseils et devis.",
   },
+  '/conseils': {
+    title: 'Conseils carrelage — Choisir, poser, entretenir',
+    description: "Nos guides pour bien choisir son carrelage, réussir sa salle de bain, sa terrasse ou sa piscine, et l'entretenir : conseils du showroom Dekor & Design à Cannes.",
+  },
   '/contact': {
     title: 'Contact — Showroom DekorDesign Cannes',
     description: 'Contactez DekorDesign pour un devis, une visite showroom ou des renseignements. Notre équipe vous accompagne dans votre projet de rénovation à Cannes.',

@@ -20,7 +20,7 @@ const REVEAL = [
   '.bcd-info', '.kd-info', '.spd-info', '.cdet-info', '.mdet-info', '.edet-info',
   '.real-photo', '.srch-group-title', '.cta-section > *',
   '.cannes-stats li', '.cannes-section', '.cannes-showroom', '.cannes-faq details',
-  '.theme-facts li', '.theme-tips p', '.theme-card',
+  '.theme-facts li', '.theme-tips p', '.theme-card', '.guide-card', '.guide-section', '.guide-related',
 ].join(',');
 
 // Titres : balayage de bas en haut
