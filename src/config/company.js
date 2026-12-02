@@ -16,8 +16,8 @@ export const company = {
 
   // ── Coordonnées ───────────────────────────────────────────────────────────
   email: 'contact@dekordesign.fr',
-  phone: '+33 9 87 59 48 58',
-  phoneHref: '+33987594858',
+  phone: '+33 6 86 16 64 09',
+  phoneHref: '+33686166409',
   whatsapp: '',           // Numéro mobile au format international sans « + », ex. 33612345678
   address: {
     street: '4 Bd Etienne Astegiano',
