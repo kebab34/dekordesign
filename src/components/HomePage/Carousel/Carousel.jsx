@@ -95,6 +95,9 @@ const Carousel = () => {
         <div className="frame-corner frame-bottom-right" />
       </div>
 
+      {/* Titre principal de la page d'accueil (h1 lu par Google) : les titres des slides restent décoratifs */}
+      <h1 className="luxury-heading">{t('carousel.heading')}</h1>
+
       {/* Slides */}
       {localizedSlides.map((slide, index) => (
         <div

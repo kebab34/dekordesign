@@ -4,6 +4,8 @@
  *  2. Écrit build/<page>/index.html : copie de index.html avec le titre, la description,
  *     l'URL canonique et l'image de partage propres à la page (lus par Google, WhatsApp,
  *     Facebook… sans exécuter le JavaScript)
+ *     Le <div id="root"> reçoit aussi le contenu de la page en HTML (titre, description, fil d'Ariane,
+ *     liens vers les produits) : lisible par les robots sans JavaScript, remplacé par React au chargement
  *  3. Génère build/sitemap.xml avec toutes ces pages
  *
  * Les règles SEO viennent de src/config/seo.js et src/config/seoPages.js, les mêmes que
@@ -18,7 +20,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '.
 const BUILD = path.join(ROOT, 'build');
 const load = rel => import(pathToFileURL(path.join(ROOT, 'src', rel)).href);
 
-const { SITE_URL } = await load('config/company.js');
+const { SITE_URL, company, fullAddress } = await load('config/company.js');
 const { PAGE_SEO } = await load('config/seoPages.js');
 const seo = await load('config/seo.js');
 const { collectionsData } = await load('data/collectionsData.js');
@@ -100,12 +102,62 @@ const headFor = page => {
     + `<meta data-rh="true" name="twitter:image" content="${img}"/>`;
 };
 
+// ── Contenu HTML de chaque page (dans #root, remplacé par React au chargement) ──
+// Arborescence déduite des URL : /cuisines/12 a pour parent /cuisines ; les collections (/collection/x) dépendent de /collections
+const byPath = new Map(unique.map(p => [p.canonical, p]));
+const parentOf = canonical => {
+  if (canonical === '/') return null;
+  if (canonical.startsWith('/collection/')) return '/collections';
+  const up = canonical.split('/').slice(0, -1).join('/') || '/';
+  return byPath.has(up) ? up : '/';
+};
+const children = new Map();
+for (const p of unique) {
+  const parent = parentOf(p.canonical);
+  if (parent !== null) children.set(parent, [...(children.get(parent) || []), p]);
+}
+const MAIN_NAV = [['/collections', 'Carrelage'], ['/sanitaire', 'Salle de bain'], ['/cuisines', 'Cuisines'], ['/meubles', 'Meubles de salle de bain'],
+  ['/menuiserie', 'Menuiserie'], ['/exterieur', 'Extérieur'], ['/portes-pivot', 'Portes pivot'], ['/catalogues', 'Catalogues'], ['/contact', 'Contact']]
+  .filter(([c]) => byPath.has(c));
+const link = p => `<a href="${esc(p.canonical)}">${esc(p.title || seo.DEFAULT_TITLE)}</a>`;
+const list = pages => `<ul>${pages.map(p => `<li>${link(p)}</li>`).join('')}</ul>`;
+
+const bodyFor = page => {
+  const trail = [];
+  for (let c = parentOf(page.canonical); c !== null; c = parentOf(c)) trail.unshift(byPath.get(c));
+  const kids = children.get(page.canonical) || [];
+  const siblings = kids.length ? [] : (children.get(parentOf(page.canonical)) || []).filter(p => p !== page).slice(0, 12);
+  const h1 = page.canonical === '/' ? seo.DEFAULT_TITLE : page.title;
+  return '<div class="ssr">'
+    + `<header><a href="/"><strong>${esc(company.brand)}</strong></a><nav>${MAIN_NAV.map(([c, label]) => `<a href="${c}">${esc(label)}</a>`).join(' · ')}</nav></header>`
+    + '<main>'
+    + (trail.length ? `<nav aria-label="Fil d'Ariane">${[...trail.map(link), esc(page.title)].join(' › ')}</nav>` : '')
+    + `<h1>${esc(h1)}</h1>`
+    + `<p>${esc(page.description || seo.DEFAULT_DESCRIPTION)}</p>`
+    + (page.image ? `<img src="${esc(page.image)}" alt="${esc(page.title)}" width="600" loading="lazy">` : '')
+    + (kids.length ? list(kids) : '')
+    + (siblings.length ? `<h2>Voir aussi</h2>${list(siblings)}` : '')
+    + '</main>'
+    + `<footer><p>${esc(company.brand)} — showroom carrelage, salle de bain, cuisine et menuiserie · ${esc(fullAddress)} · `
+    + `<a href="tel:${esc(company.phoneHref)}">${esc(company.phone)}</a> · <a href="mailto:${esc(company.email)}">${esc(company.email)}</a></p></footer>`
+    + '</div>';
+};
+
+// Mise en forme minimale du contenu pré-généré, le temps que React prenne le relais
+const SSR_STYLE = '<style>body{background:#0a0a0a}.ssr{max-width:1100px;margin:0 auto;padding:40px 20px;color:#bbb;'
+  + 'font-family:Georgia,serif;line-height:1.6}.ssr a{color:#d4af37}.ssr h1{color:#fff;font-weight:400}'
+  + '.ssr ul{columns:3 220px;padding-left:18px}.ssr img{max-width:100%;height:auto}.ssr header,.ssr footer{margin:20px 0}</style>';
+
+const ROOT_DIV = '<div id="root"></div>';
+if (!template.includes(ROOT_DIV)) throw new Error('<div id="root"></div> introuvable dans build/index.html');
+
 // Gabarit : on retire les balises de la page d'accueil et on laisse un point d'insertion à la place du <title>
-const base = template.replace(RH_TAGS, '').replace(TITLE, '%%SEO%%');
+const base = template.replace(RH_TAGS, '').replace(TITLE, '%%SEO%%').replace('</head>', SSR_STYLE + '</head>');
 
 let written = 0;
 for (const page of unique) {
-  const html = base.replace('%%SEO%%', () => headFor(page));
+  const html = base.replace('%%SEO%%', () => headFor(page))
+    .replace(ROOT_DIV, () => `<div id="root">${bodyFor(page)}</div>`);
   if (page.canonical === '/') {
     fs.writeFileSync(path.join(BUILD, 'index.html'), html);
   } else {

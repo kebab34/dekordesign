@@ -340,6 +340,7 @@ const en = {
     "subtitle": "Our most iconic creations"
   },
   carousel: {
+    "heading": "Tile, bathroom & kitchen showroom in Cannes",
     "slide0": {
       "title": "Excellence for Your Spaces",
       "subtitle": "Contemporary design and timeless refinement",

@@ -10,6 +10,47 @@
   background: #0a0a0a;
 }
 
+/* Titre principal de la page (h1), discret en haut du carrousel */
+.luxury-heading {
+  position: absolute;
+  top: 48px;
+  left: 50%;
+  translate: -50% 0;
+  z-index: 5;
+  width: max-content;
+  max-width: calc(100% - 140px);
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  text-align: center;
+  color: #d4af37;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  animation: luxuryHeadingIn 1.2s ease-out 0.4s forwards;
+}
+
+@keyframes luxuryHeadingIn {
+  from { opacity: 0.01; }
+  to   { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .luxury-heading {
+    top: 28px;
+    max-width: calc(100% - 60px);
+    font-size: 11px;
+    letter-spacing: 3px;
+    line-height: 1.6;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .luxury-heading { animation: none; opacity: 1; }
+}
+
 /* ─────────────────────────────────────────────────────────────────────────────
    PARTICULES DORÉES FLOTTANTES
    ───────────────────────────────────────────────────────────────────────────── */

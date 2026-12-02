@@ -155,9 +155,9 @@ const CollectionsPage = () => {
       <SEO {...PAGE_SEO['/collections']} canonical="/collections" />
       <div className="collections-header">
         <div className="gold-line"></div>
-        <h2 className="collections-title">
+        <h1 className="collections-title">
           {filters.category ? t(`roomCategories.${filters.category}`, filters.category).toUpperCase() : t('collections.ourCollections', 'NOS COLLECTIONS')}
-        </h2>
+        </h1>
         <p className="collections-subtitle">
           {t('collections.productsFound', { count: filteredProducts.length })}
         </p>

@@ -340,6 +340,7 @@ const fr = {
     "subtitle": "Nos créations les plus emblématiques"
   },
   carousel: {
+    "heading": "Showroom carrelage, salle de bain & cuisine à Cannes",
     "slide0": {
       "title": "L'Excellence au Service de Vos Espaces",
       "subtitle": "Design contemporain et raffinement intemporel",
