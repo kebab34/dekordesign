@@ -5,6 +5,7 @@ import SEO from '../SEO/SEO';
 import { PAGE_SEO } from '../../config/seoPages';
 import { company, fullAddress } from '../../config/company';
 import { cannesStats, cannesShowcase } from '../../data/cannesStats';
+import { tileThemes } from '../../data/tileThemes';
 import './CannesPage.css';
 
 // Page d'atterrissage « Carrelage à Cannes » : contenu rédigé pour la recherche locale,
@@ -68,6 +69,9 @@ const CannesPage = () => {
         <div className="cannes-section-text">
           <h2>{t('cannes.sections.finishes.title')}</h2>
           <p>{t('cannes.sections.finishes.text', vars)}</p>
+          <nav className="cannes-more-links">
+            {tileThemes.map(theme => <Link key={theme.key} to={theme.path}>{t(`themes.${theme.key}.nav`)}</Link>)}
+          </nav>
         </div>
       </article>
 

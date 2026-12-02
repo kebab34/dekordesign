@@ -1,0 +1,142 @@
+/* Pages thématiques : reprennent la mise en page de « Carrelage à Cannes » (CannesPage.css) */
+
+.theme-facts {
+  display: grid;
+  grid-template-columns: 0.7fr 1.3fr 1fr;
+  max-width: 1000px;
+  margin: 0 auto 70px;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid rgba(212, 175, 55, 0.25);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.theme-facts li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 24px 12px;
+  text-align: center;
+}
+
+.theme-facts li + li {
+  border-left: 1px solid rgba(212, 175, 55, 0.15);
+}
+
+.theme-facts li:first-child strong {
+  font-size: 40px;
+  font-weight: 300;
+}
+
+.theme-facts strong {
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  color: #d4af37;
+}
+
+.theme-facts span {
+  font-size: 12px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #8c8c8c;
+}
+
+.theme-tips {
+  max-width: 860px;
+  margin: 0 auto 80px;
+}
+
+.theme-tips h2,
+.theme-grid-title {
+  margin: 0 0 24px;
+  font-size: 28px;
+  font-weight: 300;
+  letter-spacing: 3px;
+  text-align: center;
+  color: #fff;
+}
+
+.theme-tips p {
+  margin: 0 0 16px;
+  padding-left: 18px;
+  border-left: 2px solid rgba(212, 175, 55, 0.5);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 28px 20px;
+  max-width: 1300px;
+  margin: 0 auto 90px;
+}
+
+.theme-card {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+}
+
+.theme-card-img {
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #141414;
+}
+
+.theme-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.theme-card:hover .theme-card-img img {
+  transform: scale(1.05);
+}
+
+.theme-card h3 {
+  margin: 14px 0 4px;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  color: #fff;
+}
+
+.theme-card span {
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #8c8c8c;
+}
+
+.theme-faq {
+  margin-bottom: 90px;
+}
+
+@media (max-width: 900px) {
+  .theme-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .theme-facts li + li {
+    border-left: 0;
+    border-top: 1px solid rgba(212, 175, 55, 0.15);
+  }
+}
+
+@media (max-width: 480px) {
+  .theme-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 12px;
+  }
+
+  .theme-tips h2,
+  .theme-grid-title {
+    font-size: 23px;
+  }
+}

@@ -17,6 +17,31 @@
   margin: 20px 0 15px 0;
 }
 
+/* Accès direct aux pages par aspect (effet marbre, effet bois…) */
+.collections-themes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 auto 18px;
+}
+
+.collections-themes a {
+  padding: 7px 16px;
+  border: 1px solid rgba(212, 175, 55, 0.4);
+  border-radius: 20px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #d4af37;
+  text-decoration: none;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.collections-themes a:hover {
+  background-color: #d4af37;
+  color: #0a0a0a;
+}
+
 .collections-subtitle {
   font-size: 14px;
   color: #888;

@@ -33,6 +33,7 @@ const { exterieurProducts, exterieurCategories } = await load('data/exterieurDat
 const { aderkaData } = await load('data/aderkaData.js');
 const { realisations } = await load('data/realisations.js');
 const { cannesStats } = await load('data/cannesStats.js');
+const { tileThemes } = await load('data/tileThemes.js');
 const { default: fr } = await load('i18n/fr.js');
 const catalogs = await Promise.all(['sanitaire', 'dus', 'armaturler', 'aksesuar', 'tamamlayici']
   .map(n => load(`components/BienCatalog/catalogs/${n}.js`).then(m => m.default)));
@@ -72,6 +73,7 @@ for (const name of seriesNames) {
 }
 
 realisations.forEach(r => add(seo.realisationSeo(r), 0.7));
+tileThemes.forEach(t => add(t.seo, 0.8));
 
 // Doublons éventuels : on garde la première occurrence
 const seen = new Set();
@@ -136,6 +138,16 @@ const EXTRA = {
       + `<h2>${esc(c.showroom.title)}</h2><p>${esc(fill(c.showroom.text, vars))}</p><p>${esc(c.showroom.more)}</p>`
       + `<h2>${esc(c.faqTitle)}</h2>${c.faq.map(f => `<h3>${esc(f.q)}</h3><p>${esc(fill(f.a, vars))}</p>`).join('')}`;
   },
+  // Pages thématiques : introduction, conseils, questions fréquentes et liens vers toutes les collections
+  ...Object.fromEntries(tileThemes.map(theme => [theme.path, () => {
+    const c = fr.themes[theme.key];
+    const count = theme.collections.length;
+    return `<p>${esc(fill(c.intro, { count }))}</p>`
+      + `<h2>${esc(fr.themes.tipsTitle)}</h2>${c.tips.map(tip => `<p>${esc(tip)}</p>`).join('')}`
+      + `<h2>${esc(fill(fr.themes.gridTitle, { count }))}</h2>`
+      + `<ul>${theme.collections.map(p => `<li><a href="/collection/${encodeURIComponent(p.name)}">Carrelage ${esc(p.name)}</a></li>`).join('')}</ul>`
+      + `<h2>${esc(fr.themes.faqTitle)}</h2>${c.faq.map(f => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}`;
+  }])),
 };
 
 const bodyFor = page => {

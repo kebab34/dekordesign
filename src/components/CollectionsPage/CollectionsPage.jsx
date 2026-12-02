@@ -4,6 +4,7 @@ import { useSearchParams, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { roomCategoriesData, collectionNames, materialOptions } from '../../data/content';
 import { productsData, sizeOptions } from '../../data/collectionsIndex';
+import { tileThemes } from '../../data/tileThemes';
 import './CollectionsPage.css';
 import { PAGE_SEO } from '../../config/seoPages';
 
@@ -158,6 +159,9 @@ const CollectionsPage = () => {
         <h1 className="collections-title">
           {filters.category ? t(`roomCategories.${filters.category}`, filters.category).toUpperCase() : t('collections.ourCollections', 'NOS COLLECTIONS')}
         </h1>
+        <nav className="collections-themes">
+          {tileThemes.map(theme => <Link key={theme.key} to={theme.path}>{t(`themes.${theme.key}.nav`)}</Link>)}
+        </nav>
         <p className="collections-subtitle">
           {t('collections.productsFound', { count: filteredProducts.length })}
         </p>

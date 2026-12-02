@@ -43,6 +43,7 @@ const fr = {
     privacy: 'Confidentialité',
     directions: 'Itinéraire',
     cannes: 'Carrelage à Cannes',
+    tiles: 'Carrelage',
   },
 
   // ── HomePage ─────────────────────────────────────────────────────────────────
@@ -402,6 +403,125 @@ const fr = {
         "a": "Oui, tous nos catalogues sont téléchargeables en PDF sur la page Catalogues : collections 2026, pierres naturelles et carrelage."
       }
     ]
+  },
+  themes: {
+    "kicker": "Showroom Dekor & Design · Cannes",
+    "facts": {
+      "collections": "collections",
+      "formats": "Formats principaux",
+      "finishes": "Finitions"
+    },
+    "gridTitle": "Nos {{count}} collections",
+    "tipsTitle": "Nos conseils",
+    "faqTitle": "Questions fréquentes",
+    "ctaTitle": "Venez les voir au showroom",
+    "ctaText": "Toutes ces collections sont à découvrir au {{address}}. Apportez vos plans ou vos photos : nous vous aidons à choisir l'aspect, le format et la finition.",
+    "directions": "Itinéraire",
+    "quote": "Demander un devis",
+    "otherThemes": "Autres idées de carrelage",
+    "cannes": "Carrelage à Cannes",
+    "allCollections": "Toutes les collections",
+    "catalogues": "Catalogues pierre naturelle et paysager",
+    "marble": {
+      "nav": "Effet marbre",
+      "title": "Carrelage effet marbre",
+      "intro": "Calacatta, Statuario, Carrara, onyx… Le carrelage effet marbre reproduit les veinages des plus beaux marbres sur une céramique plus résistante et plus simple à entretenir que la pierre naturelle. Nous en présentons {{count}} collections au showroom de Cannes.",
+      "tips": [
+        "Finition : le full lappato et le brillant révèlent la profondeur du veinage et reflètent la lumière ; le mat donne un marbre plus contemporain et moins glissant, à privilégier au sol des pièces d'eau.",
+        "Format : les grands formats (60×120 et plus) donnent l'illusion de dalles de marbre continues, avec très peu de joints. Dans une petite pièce, un 60×60 reste simple à poser.",
+        "Teinte : les marbres blancs veinés de gris agrandissent l'espace ; les marbres sombres et les onyx créent une ambiance plus intime, idéale en salle de bain ou en crédence."
+      ],
+      "faq": [
+        {
+          "q": "Quelle différence entre marbre et carrelage effet marbre ?",
+          "a": "Le carrelage effet marbre a l'aspect du marbre sans ses fragilités : il ne craint ni le calcaire ni les produits acides qui marquent la pierre naturelle, ne demande pas de traitement et coûte généralement moins cher."
+        },
+        {
+          "q": "Peut-on poser du carrelage effet marbre dans une douche ?",
+          "a": "Oui, au mur comme au sol. Au sol de la douche, préférez une finition mate, moins glissante que le brillant."
+        }
+      ]
+    },
+    "wood": {
+      "nav": "Effet bois",
+      "title": "Carrelage effet bois",
+      "intro": "Chêne clair, bois foncé, chevrons… Le carrelage effet bois a la chaleur d'un parquet, sans ses contraintes : il ne craint pas l'eau, résiste aux rayures et s'entretient très facilement. {{count}} collections sont à découvrir au showroom de Cannes.",
+      "tips": [
+        "Format : les lames longues comme le 20×120 imitent au mieux le parquet. La pose en chevrons donne un style plus classique, façon parquet ancien.",
+        "Pièces : contrairement au parquet, il convient aussi à la salle de bain et à la cuisine. On peut ainsi garder le même sol dans toute la maison.",
+        "Chauffage au sol : la céramique transmet bien la chaleur, c'est un très bon choix avec un plancher chauffant."
+      ],
+      "faq": [
+        {
+          "q": "Le carrelage effet bois convient-il à une salle de bain ?",
+          "a": "Oui : il a l'apparence du bois mais pas sa sensibilité à l'eau. C'est une solution courante pour un sol de salle de bain chaleureux."
+        },
+        {
+          "q": "Quel joint choisir avec un carrelage effet bois ?",
+          "a": "Un joint fin, dans une teinte proche de celle des lames, pour que le sol se lise comme un parquet."
+        }
+      ]
+    },
+    "stone": {
+      "nav": "Effet pierre & béton",
+      "title": "Carrelage effet pierre et béton",
+      "intro": "Le carrelage effet pierre et béton apporte un caractère minéral, brut ou très épuré, à l'intérieur comme à l'extérieur. {{count}} collections sont présentées au showroom de Cannes, des pierres texturées aux bétons lisses.",
+      "tips": [
+        "Effet béton : idéal pour un style contemporain ou loft. En grand format, il rappelle une chape coulée, avec très peu de joints.",
+        "Effet pierre : plus texturé, il prolonge naturellement le séjour vers la terrasse quand la collection existe aussi pour l'extérieur.",
+        "Teintes : les gris et les beiges s'associent facilement au bois et au métal ; les anthracites donnent du contraste aux pièces lumineuses."
+      ],
+      "faq": [
+        {
+          "q": "Le carrelage effet béton fait-il froid ?",
+          "a": "Il est sobre, mais se réchauffe facilement avec du bois, des textiles et un éclairage chaud. Il fonctionne aussi très bien avec un chauffage au sol."
+        },
+        {
+          "q": "Peut-on avoir le même carrelage dedans et dehors ?",
+          "a": "Oui, avec les collections prévues pour l'intérieur et l'extérieur. Demandez-nous lesquelles au showroom pour garder une continuité entre séjour et terrasse."
+        }
+      ]
+    },
+    "outdoor": {
+      "nav": "Extérieur & terrasse",
+      "title": "Carrelage extérieur et terrasse",
+      "intro": "Terrasse, plage de piscine, allée ou jardin : {{count}} collections de notre catalogue sont adaptées à l'extérieur. Nos catalogues présentent aussi des pierres naturelles, du granit, des galets et des produits d'aménagement paysager.",
+      "tips": [
+        "Adhérence : autour d'une piscine et sur les zones exposées à la pluie, choisissez une finition adaptée à l'usage ; nous vous indiquons au showroom les références qui conviennent.",
+        "Teinte : les tons clairs chauffent moins au soleil, un vrai confort pieds nus autour d'une piscine sur la Côte d'Azur.",
+        "Continuité : une collection déclinée en intérieur et en extérieur permet de prolonger le séjour vers la terrasse, sans rupture visuelle."
+      ],
+      "faq": [
+        {
+          "q": "Quel carrelage choisir pour une plage de piscine ?",
+          "a": "Un carrelage prévu pour l'extérieur, avec une finition adaptée aux pieds mouillés, de préférence dans une teinte claire qui chauffe moins au soleil."
+        },
+        {
+          "q": "Le carrelage extérieur résiste-t-il au gel ?",
+          "a": "Les collections prévues pour l'extérieur sont faites pour supporter les intempéries. La qualité de la pose (support, pente, joints) compte autant que le carreau lui-même."
+        }
+      ]
+    },
+    "large": {
+      "nav": "Grand format",
+      "title": "Carrelage grand format",
+      "intro": "60×120, 100×100, 120×120 : les grands formats réduisent le nombre de joints et donnent un rendu continu, presque d'un seul tenant. {{count}} collections existent en grand format dans notre catalogue.",
+      "tips": [
+        "Agrandir l'espace : moins de joints, c'est une surface qui se lit d'un seul bloc ; l'effet est particulièrement réussi dans les pièces ouvertes.",
+        "Sol et murs assortis : le même grand format au sol et au mur donne une salle de bain très épurée et facile à nettoyer.",
+        "Pose : les grands formats demandent un support bien plan et une pose soignée, un point à prévoir avec votre carreleur."
+      ],
+      "faq": [
+        {
+          "q": "Le grand format convient-il aux petites pièces ?",
+          "a": "Oui : en limitant les joints, il agrandit visuellement l'espace. Il faut simplement anticiper les découpes."
+        },
+        {
+          "q": "Quel est le plus grand format disponible ?",
+          "a": "Notre catalogue va jusqu'au 120×120, et le catalogue Matières 2026 présente des dalles XXL jusqu'à 120×180."
+        }
+      ]
+    }
   },
   featured: {
     "title": "COLLECTIONS SIGNATURE",

@@ -43,6 +43,7 @@ const en = {
     privacy: 'Privacy',
     directions: 'Directions',
     cannes: 'Tiles in Cannes',
+    tiles: 'Tiles',
   },
 
   // ── HomePage ─────────────────────────────────────────────────────────────────
@@ -402,6 +403,125 @@ const en = {
         "a": "Yes, all our catalogues can be downloaded as PDFs on the Catalogues page: 2026 collections, natural stone and tiles."
       }
     ]
+  },
+  themes: {
+    "kicker": "Dekor & Design showroom · Cannes",
+    "facts": {
+      "collections": "collections",
+      "formats": "Main formats",
+      "finishes": "Finishes"
+    },
+    "gridTitle": "Our {{count}} collections",
+    "tipsTitle": "Our advice",
+    "faqTitle": "Frequently asked questions",
+    "ctaTitle": "See them at the showroom",
+    "ctaText": "All these collections can be seen at {{address}}. Bring your plans or photos: we help you choose the look, format and finish.",
+    "directions": "Directions",
+    "quote": "Request a quote",
+    "otherThemes": "More tile ideas",
+    "cannes": "Tiles in Cannes",
+    "allCollections": "All collections",
+    "catalogues": "Natural stone & landscaping catalogues",
+    "marble": {
+      "nav": "Marble look",
+      "title": "Marble-look tiles",
+      "intro": "Calacatta, Statuario, Carrara, onyx… Marble-look tiles reproduce the veining of the finest marbles on a ceramic that is tougher and easier to care for than natural stone. We present {{count}} collections at our Cannes showroom.",
+      "tips": [
+        "Finish: full lappato and gloss bring out the depth of the veining and reflect light; matt gives a more contemporary, less slippery marble, best for bathroom floors.",
+        "Format: large formats (60×120 and up) look like continuous marble slabs with very few joints. In a small room, 60×60 remains easy to lay.",
+        "Colour: white marbles with grey veining make a space feel larger; dark marbles and onyx create a more intimate mood, ideal for bathrooms or splashbacks."
+      ],
+      "faq": [
+        {
+          "q": "What is the difference between marble and marble-look tiles?",
+          "a": "Marble-look tiles have the look of marble without its weaknesses: no damage from limescale or acidic products that mark natural stone, no sealing needed, and usually a lower price."
+        },
+        {
+          "q": "Can marble-look tiles go in a shower?",
+          "a": "Yes, on walls and floors. For the shower floor, choose a matt finish, which is less slippery than gloss."
+        }
+      ]
+    },
+    "wood": {
+      "nav": "Wood look",
+      "title": "Wood-look tiles",
+      "intro": "Light oak, dark wood, herringbone… Wood-look tiles have the warmth of a parquet floor without its drawbacks: they are water-resistant, scratch-resistant and very easy to clean. {{count}} collections can be seen at our Cannes showroom.",
+      "tips": [
+        "Format: long planks such as 20×120 imitate parquet best. Herringbone laying gives a more classic, period look.",
+        "Rooms: unlike parquet, it also works in bathrooms and kitchens, so you can keep the same floor throughout the home.",
+        "Underfloor heating: ceramic conducts heat well, making it a great choice with underfloor heating."
+      ],
+      "faq": [
+        {
+          "q": "Are wood-look tiles suitable for a bathroom?",
+          "a": "Yes: they look like wood without being sensitive to water. They are a popular choice for a warm bathroom floor."
+        },
+        {
+          "q": "Which grout goes with wood-look tiles?",
+          "a": "A thin joint in a shade close to the planks, so the floor reads like parquet."
+        }
+      ]
+    },
+    "stone": {
+      "nav": "Stone & concrete look",
+      "title": "Stone and concrete-look tiles",
+      "intro": "Stone and concrete-look tiles bring a mineral character, raw or very refined, indoors and out. {{count}} collections are on display at our Cannes showroom, from textured stones to smooth concretes.",
+      "tips": [
+        "Concrete look: ideal for a contemporary or loft style. In large formats it recalls a poured screed, with very few joints.",
+        "Stone look: more textured, it naturally extends the living room onto the terrace when the collection also comes for outdoor use.",
+        "Colours: greys and beiges pair easily with wood and metal; anthracite adds contrast to bright rooms."
+      ],
+      "faq": [
+        {
+          "q": "Does concrete-look tile feel cold?",
+          "a": "It is understated but easily warmed up with wood, textiles and warm lighting. It also works very well with underfloor heating."
+        },
+        {
+          "q": "Can I use the same tile indoors and outdoors?",
+          "a": "Yes, with collections designed for both. Ask us at the showroom which ones to keep continuity between living room and terrace."
+        }
+      ]
+    },
+    "outdoor": {
+      "nav": "Outdoor & terrace",
+      "title": "Outdoor and terrace tiles",
+      "intro": "Terrace, pool surround, path or garden: {{count}} collections in our catalogue are suitable for outdoor use. Our catalogues also feature natural stone, granite, pebbles and landscaping products.",
+      "tips": [
+        "Grip: around a pool and in areas exposed to rain, choose a finish suited to the use; we show you the right references at the showroom.",
+        "Colour: light tones stay cooler in the sun, a real comfort barefoot around a pool on the Côte d'Azur.",
+        "Continuity: a collection available for indoor and outdoor use lets the living room flow onto the terrace without a visual break."
+      ],
+      "faq": [
+        {
+          "q": "Which tiles for a pool surround?",
+          "a": "Tiles designed for outdoor use, with a finish suited to wet feet, ideally in a light shade that stays cooler in the sun."
+        },
+        {
+          "q": "Are outdoor tiles frost-resistant?",
+          "a": "Collections designed for outdoor use are made to withstand the weather. The quality of the installation (base, slope, joints) matters as much as the tile itself."
+        }
+      ]
+    },
+    "large": {
+      "nav": "Large format",
+      "title": "Large-format tiles",
+      "intro": "60×120, 100×100, 120×120: large formats reduce the number of joints for a continuous, almost seamless look. {{count}} collections come in large formats in our catalogue.",
+      "tips": [
+        "Make a space feel larger: fewer joints means a surface that reads as one; the effect is especially striking in open-plan rooms.",
+        "Matching floors and walls: the same large format on floor and walls gives a very clean bathroom that is easy to keep clean.",
+        "Installation: large formats need a perfectly flat base and careful laying, something to plan with your tiler."
+      ],
+      "faq": [
+        {
+          "q": "Do large formats suit small rooms?",
+          "a": "Yes: by limiting joints, they make the space look larger. You just need to plan the cuts."
+        },
+        {
+          "q": "What is the largest format available?",
+          "a": "Our catalogue goes up to 120×120, and the Matières 2026 catalogue features XXL slabs up to 120×180."
+        }
+      ]
+    }
   },
   featured: {
     "title": "SIGNATURE COLLECTIONS",

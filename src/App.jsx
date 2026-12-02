@@ -8,6 +8,7 @@ import ScrollProgress from './motion/ScrollProgress';
 import Header from './components/Header/Header';
 import Footer from './components/Footer/Footer';
 import HomePage from './pages/HomePage';
+import { tileThemes } from './data/tileThemes';
 import './App.css';
 
 const CollectionsPage        = lazy(() => import('./components/CollectionsPage/CollectionsPage'));
@@ -33,6 +34,7 @@ const Confidentialite        = lazy(() => import('./components/LegalPage/Confide
 const NotFoundPage           = lazy(() => import('./components/NotFoundPage/NotFoundPage'));
 const SearchPage             = lazy(() => import('./components/SearchPage/SearchPage'));
 const CannesPage             = lazy(() => import('./components/CannesPage/CannesPage'));
+const ThemePage              = lazy(() => import('./components/ThemePage/ThemePage'));
 const RealisationsPage       = lazy(() => import('./components/RealisationsPage/RealisationsPage'));
 const RealisationDetailPage  = lazy(() => import('./components/RealisationsPage/RealisationDetailPage'));
 
@@ -99,6 +101,9 @@ const App = () => {
           <Route path="/collections" element={<CollectionsPage />} />
           <Route path="/catalogues" element={<CataloguePage />} />
           <Route path="/carrelage-cannes" element={<CannesPage />} />
+          {tileThemes.map(theme => (
+            <Route key={theme.key} path={theme.path} element={<ThemePage themeKey={theme.key} />} />
+          ))}
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/collection/:collectionName" element={<CollectionDetailPage />} />
           <Route path="/product/:productName" element={<ProductRedirect />} />

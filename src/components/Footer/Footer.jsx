@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { company, fullAddress } from '../../config/company';
+import { tileThemes } from '../../data/tileThemes';
 import './Footer.css';
 import logo from '../../image/logo2.png';
 
@@ -28,6 +29,12 @@ const Footer = () => {
             {t('footer.directions')} →
           </a>
           <Link to="/carrelage-cannes" className="footer-text footer-link">{t('footer.cannes')}</Link>
+        </div>
+        <div className="footer-column">
+          <h2 className="footer-title">{t('footer.tiles')}</h2>
+          {tileThemes.map(theme => (
+            <Link key={theme.key} to={theme.path} className="footer-text footer-link">{t(`themes.${theme.key}.nav`)}</Link>
+          ))}
         </div>
         <div className="footer-column">
           <h2 className="footer-title">{t('footer.contact')}</h2>
