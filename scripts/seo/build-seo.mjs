@@ -99,7 +99,8 @@ const headFor = page => {
     + `<meta data-rh="true" property="og:image" content="${img}"/>`
     + `<meta data-rh="true" name="twitter:title" content="${title}"/>`
     + `<meta data-rh="true" name="twitter:description" content="${desc}"/>`
-    + `<meta data-rh="true" name="twitter:image" content="${img}"/>`;
+    + `<meta data-rh="true" name="twitter:image" content="${img}"/>`
+    + breadcrumbFor(page);
 };
 
 // ── Contenu HTML de chaque page (dans #root, remplacé par React au chargement) ──
@@ -146,9 +147,27 @@ const EXTRA = {
   }])),
 };
 
-const bodyFor = page => {
+const trailOf = page => {
   const trail = [];
   for (let c = parentOf(page.canonical); c !== null; c = parentOf(c)) trail.unshift(byPath.get(c));
+  return trail;
+};
+
+// Fil d'Ariane en données structurées : Google peut l'afficher à la place de l'URL dans ses résultats
+const breadcrumbFor = page => {
+  const trail = trailOf(page);
+  if (!trail.length) return '';
+  // Libellé court : « Carrelage Abella » plutôt que « Carrelage Abella — Collection »
+  const name = p => (p.canonical === '/' ? 'Accueil' : p.title.split(' — ')[0]);
+  const items = [...trail, page].map((p, i) => ({
+    '@type': 'ListItem', position: i + 1, name: name(p), item: `${SITE_URL}${p.canonical}`,
+  }));
+  const json = JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items });
+  return `<script type="application/ld+json">${json.replace(/</g, '\\u003c')}</script>`;
+};
+
+const bodyFor = page => {
+  const trail = trailOf(page);
   const kids = children.get(page.canonical) || [];
   const siblings = kids.length ? [] : (children.get(parentOf(page.canonical)) || []).filter(p => p !== page).slice(0, 12);
   const h1 = page.canonical === '/' ? seo.DEFAULT_TITLE : page.title;
@@ -217,10 +236,11 @@ for (const page of unique) {
 }
 
 // ── 3. Sitemap ─────────────────────────────────────────────────────────────────
-const today = new Date().toISOString().slice(0, 10);
+// Sans <lastmod> : une date identique pour toutes les pages à chaque build serait fausse, et Google
+// ignore les dates qu'il juge peu fiables. Les pages modifiées sont signalées par IndexNow.
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${unique.map(p => `  <url><loc>${esc(SITE_URL + p.canonical)}</loc><lastmod>${today}</lastmod><priority>${p.priority.toFixed(1)}</priority></url>`).join('\n')}
+${unique.map(p => `  <url><loc>${esc(SITE_URL + p.canonical)}</loc><priority>${p.priority.toFixed(1)}</priority></url>`).join('\n')}
 </urlset>
 `;
 fs.writeFileSync(path.join(BUILD, 'sitemap.xml'), sitemap);
