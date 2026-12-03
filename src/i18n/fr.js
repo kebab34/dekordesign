@@ -397,6 +397,10 @@ const fr = {
         "a": "Oui, {{outdoor}} collections sont adaptées à l'extérieur (terrasses, piscines, allées). Nos catalogues présentent aussi des pierres naturelles, du granit, des galets et des produits d'aménagement paysager."
       },
       {
+        "q": "Proposez-vous la pose du carrelage ?",
+        "a": "Oui. En plus de la vente, nous assurons la pose de votre carrelage à Cannes. Pour un devis de pose, indiquez la surface, l'état du support (carrelage existant, chape, dalle) et la collection choisie, ou venez en parler au showroom."
+      },
+      {
         "q": "Comment obtenir un devis ?",
         "a": "Par le formulaire de contact, par téléphone au {{phone}} ou directement au showroom. Indiquez la collection, le format et la surface à couvrir pour une réponse plus rapide."
       },
@@ -416,6 +420,10 @@ const fr = {
     "gridTitle": "Nos {{count}} collections",
     "tipsTitle": "Nos conseils",
     "faqTitle": "Questions fréquentes",
+    "poseFaq": {
+      "q": "Proposez-vous la pose ?",
+      "a": "Oui : nous vendons et posons le carrelage à Cannes. Pour un devis de pose, indiquez la surface, l'état du support et la collection choisie, ou venez nous voir au showroom."
+    },
     "ctaTitle": "Venez les voir au showroom",
     "ctaText": "Toutes ces collections sont à découvrir au {{address}}. Apportez vos plans ou vos photos : nous vous aidons à choisir l'aspect, le format et la finition.",
     "directions": "Itinéraire",
@@ -511,7 +519,7 @@ const fr = {
       "tips": [
         "Agrandir l'espace : moins de joints, c'est une surface qui se lit d'un seul bloc ; l'effet est particulièrement réussi dans les pièces ouvertes.",
         "Sol et murs assortis : le même grand format au sol et au mur donne une salle de bain très épurée et facile à nettoyer.",
-        "Pose : les grands formats demandent un support bien plan et une pose soignée, un point à prévoir avec votre carreleur."
+        "Pose : les grands formats demandent un support bien plan et une pose soignée, un point que nous étudions avec vous lors du devis de pose."
       ],
       "faq": [
         {

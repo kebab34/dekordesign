@@ -107,7 +107,7 @@ export const guides = [
         title: 'Joints et étanchéité',
         paragraphs: [
           "Le carrelage n'est pas étanche à lui seul : dans la douche, un système d'étanchéité sous carrelage (SPEC) est indispensable sur le sol et sur les murs exposés aux projections.",
-          "Pour les joints des zones très exposées à l'eau, un joint époxy résiste mieux aux taches et à l'humidité qu'un joint ciment classique. Il demande une pose plus technique : parlez-en à votre carreleur.",
+          "Pour les joints des zones très exposées à l'eau, un joint époxy résiste mieux aux taches et à l'humidité qu'un joint ciment classique. Il demande une pose plus technique : nous en parlons avec vous lors du devis de pose.",
         ],
       },
     ],

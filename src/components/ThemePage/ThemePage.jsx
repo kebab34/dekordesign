@@ -54,7 +54,7 @@ const ThemePage = ({ themeKey }) => {
 
       <div className="cannes-faq theme-faq">
         <h2>{t('themes.faqTitle')}</h2>
-        {t(`${k}.faq`, { returnObjects: true }).map(({ q, a }) => (
+        {[...t(`${k}.faq`, { returnObjects: true }), t('themes.poseFaq', { returnObjects: true })].map(({ q, a }) => (
           <details key={q}>
             <summary>{q}</summary>
             <p>{a}</p>

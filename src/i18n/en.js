@@ -397,6 +397,10 @@ const en = {
         "a": "Yes, {{outdoor}} collections are suitable for outdoor use (terraces, pools, paths). Our catalogues also feature natural stone, granite, pebbles and landscaping products."
       },
       {
+        "q": "Do you also lay the tiles?",
+        "a": "Yes. Besides selling tiles, we install them in Cannes. For an installation quote, tell us the area, the state of the base (existing tiles, screed, slab) and the collection you chose, or come and discuss it at the showroom."
+      },
+      {
         "q": "How do I get a quote?",
         "a": "Through the contact form, by phone on {{phone}} or directly at the showroom. Tell us the collection, the format and the area to cover for a faster reply."
       },
@@ -416,6 +420,10 @@ const en = {
     "gridTitle": "Our {{count}} collections",
     "tipsTitle": "Our advice",
     "faqTitle": "Frequently asked questions",
+    "poseFaq": {
+      "q": "Do you install the tiles?",
+      "a": "Yes: we sell and lay tiles in Cannes. For an installation quote, tell us the area, the state of the base and the collection you chose, or visit us at the showroom."
+    },
     "ctaTitle": "See them at the showroom",
     "ctaText": "All these collections can be seen at {{address}}. Bring your plans or photos: we help you choose the look, format and finish.",
     "directions": "Directions",
@@ -511,7 +519,7 @@ const en = {
       "tips": [
         "Make a space feel larger: fewer joints means a surface that reads as one; the effect is especially striking in open-plan rooms.",
         "Matching floors and walls: the same large format on floor and walls gives a very clean bathroom that is easy to keep clean.",
-        "Installation: large formats need a perfectly flat base and careful laying, something to plan with your tiler."
+        "Installation: large formats need a perfectly flat base and careful laying, something we look at with you when quoting the installation."
       ],
       "faq": [
         {

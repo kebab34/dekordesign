@@ -147,7 +147,7 @@ const EXTRA = {
       + `<h2>${esc(fr.themes.tipsTitle)}</h2>${c.tips.map(tip => `<p>${esc(tip)}</p>`).join('')}`
       + `<h2>${esc(fill(fr.themes.gridTitle, { count }))}</h2>`
       + `<ul>${theme.collections.map(p => `<li><a href="/collection/${encodeURIComponent(p.name)}">Carrelage ${esc(p.name)}</a></li>`).join('')}</ul>`
-      + `<h2>${esc(fr.themes.faqTitle)}</h2>${c.faq.map(f => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}`;
+      + `<h2>${esc(fr.themes.faqTitle)}</h2>${[...c.faq, fr.themes.poseFaq].map(f => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}`;
   }])),
   // Pages de gammes : description, puis conseils et questions fréquentes (mêmes textes que le bloc affiché)
   ...Object.fromEntries(Object.entries(rangeGuides).map(([pagePath, guide]) => [pagePath, () => {
