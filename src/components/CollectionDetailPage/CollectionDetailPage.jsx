@@ -23,7 +23,15 @@ const CollectionDetailPage = () => {
   const product = productsData.find(p => p.name === decodedName);
   const collData = collectionsData[decodedName];
 
-  useEffect(() => { window.scrollTo(0, 0); setHeroIndex(0); }, [collectionName]);
+  // Les photos d'ambiance suivantes ne se chargent qu'une fois la première affichée :
+  // sur mobile, elles ne lui prennent pas la bande passante (la 2e n'apparaît qu'au bout de 5 s)
+  const [othersReady, setOthersReady] = useState(false);
+
+  useEffect(() => {
+    window.scrollTo(0, 0); setHeroIndex(0); setOthersReady(false);
+    const id = setTimeout(() => setOthersReady(true), 2500); // au cas où l'image était déjà en cache
+    return () => clearTimeout(id);
+  }, [collectionName]);
 
   const closeLightbox = useCallback(() => setLightbox(null), []);
 
@@ -72,6 +80,7 @@ const CollectionDetailPage = () => {
   const themes = themesOf(product);
 
   const goHero = (idx) => {
+    setOthersReady(true);
     setHeroIndex(idx);
     clearInterval(heroTimerRef.current);
     heroTimerRef.current = setInterval(() => {
@@ -145,7 +154,9 @@ const CollectionDetailPage = () => {
         {renders.map((src, i) => (
           <img
             key={src}
-            src={src}
+            src={i === 0 || othersReady ? src : undefined}
+            onLoad={i === 0 ? () => setOthersReady(true) : undefined}
+            fetchPriority={i === 0 ? 'high' : 'auto'}
             alt={`${product.name} render ${i + 1}`}
             className={`cdp-hero-img ${i === heroIndex ? 'active' : ''}`}
             onError={e => { if (e.target.src !== product.image) e.target.src = product.image; }}
@@ -338,7 +349,7 @@ const CollectionDetailPage = () => {
           <div className="cdp-similar-grid">
             {similarProducts.map((item) => (
               <Link key={item.id} to={`/collection/${encodeURIComponent(item.name)}`} className="cdp-sim-card">
-                <img src={item.image} alt={item.name} className="cdp-sim-img" />
+                <img src={item.image} alt={`Carrelage ${item.name}`} className="cdp-sim-img" loading="lazy" decoding="async" />
                 <div className="cdp-sim-overlay">
                   <span className="cdp-sim-name">{item.name}</span>
                 </div>
