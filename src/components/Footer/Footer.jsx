@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { company, fullAddress } from '../../config/company';
-import { tileThemes } from '../../data/tileThemes';
+import { tileThemeRoutes } from '../../data/tileThemeRoutes';
 import './Footer.css';
 import logo from '../../image/logo2.png';
 
@@ -32,7 +32,7 @@ const Footer = () => {
         </div>
         <div className="footer-column">
           <h2 className="footer-title">{t('footer.tiles')}</h2>
-          {tileThemes.map(theme => (
+          {tileThemeRoutes.map(theme => (
             <Link key={theme.key} to={theme.path} className="footer-text footer-link">{t(`themes.${theme.key}.nav`)}</Link>
           ))}
           <Link to="/conseils" className="footer-text footer-link">{t('footer.guides')}</Link>

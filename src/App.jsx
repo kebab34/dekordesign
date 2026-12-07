@@ -9,7 +9,7 @@ import Header from './components/Header/Header';
 import Footer from './components/Footer/Footer';
 import RangeGuide from './components/RangeGuide/RangeGuide';
 import HomePage from './pages/HomePage';
-import { tileThemes } from './data/tileThemes';
+import { tileThemeRoutes } from './data/tileThemeRoutes';
 import './App.css';
 
 const CollectionsPage        = lazy(() => import(/* webpackChunkName: "page-CollectionsPage" */ './components/CollectionsPage/CollectionsPage'));
@@ -106,7 +106,7 @@ const App = () => {
           <Route path="/carrelage-cannes" element={<CannesPage />} />
           <Route path="/conseils" element={<GuidesPage />} />
           <Route path="/conseils/:slug" element={<GuidePage />} />
-          {tileThemes.map(theme => (
+          {tileThemeRoutes.map(theme => (
             <Route key={theme.key} path={theme.path} element={<ThemePage themeKey={theme.key} />} />
           ))}
           <Route path="/contact" element={<ContactPage />} />

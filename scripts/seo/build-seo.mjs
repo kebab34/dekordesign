@@ -280,7 +280,22 @@ const chunksFor = canonical => {
   const name = parts.length > 1 ? DETAIL[top] : SIMPLE[canonical];
   return name ? [`page-${name}`] : [];
 };
-const preloadsFor = canonical => chunksFor(canonical).flatMap(chunkFiles)
+// Fichiers partagés (ex. la base carrelage, commune à plusieurs pages) : main.js charge chaque page par
+// Promise.all([x.e(410), x.e(301)]) ; on retrouve ces groupes et le nom des chunks (x.u = … {301:"page-…"})
+// pour annoncer aussi les fichiers dont dépend chaque page. Si le format change, seuls les chunks nommés.
+const MAIN_JS = fs.readFileSync(path.join(BUILD, CHUNK_FILES.find(f => /^\/static\/js\/main\.[0-9a-f]+\.js$/.test(f))), 'utf8');
+const CHUNK_NAMES = Object.fromEntries([...(MAIN_JS.match(/"static\/js\/"\+\(\{([^}]*)\}/)?.[1] || '').matchAll(/(\d+):"([\w-]+)"/g)]
+  .map(([, id, name]) => [name, id]));
+const LOAD_GROUPS = [...MAIN_JS.matchAll(/Promise\.all\(\[((?:[\w$]+\.e\(\d+\),?)+)\]\)/g)]
+  .map(([, list]) => [...list.matchAll(/\.e\((\d+)\)/g)].map(m => m[1]));
+const NAME_OF = Object.fromEntries(Object.entries(CHUNK_NAMES).map(([name, id]) => [id, name]));
+if (!Object.keys(CHUNK_NAMES).length || !LOAD_GROUPS.length) console.warn('⚠ Dépendances des chunks introuvables dans main.js : seuls les chunks nommés sont annoncés');
+const withDeps = name => {
+  const id = CHUNK_NAMES[name];
+  const ids = new Set(LOAD_GROUPS.filter(g => g.includes(id)).flat());
+  return ids.size ? [...ids].map(i => NAME_OF[i] || i) : [name];
+};
+const preloadsFor = canonical => [...new Set(chunksFor(canonical).flatMap(withDeps))].flatMap(chunkFiles)
   .map(f => f.endsWith('.css') ? `<link rel="stylesheet" href="${f}">` : `<link rel="preload" as="script" href="${f}">`).join('');
 
 let written = 0;

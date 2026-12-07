@@ -1,17 +1,19 @@
 import { productsData } from './collectionsIndex.js';
 import { tileLooks } from './tileLooks.js';
+import { tileThemeRoutes } from './tileThemeRoutes.js';
 
 // Pages thématiques du carrelage (aspect, usage, format). Textes : i18n themes.<key> ;
 // collections et chiffres calculés ici, partagés par la page et par le pré-rendu SEO.
 const LARGE_SIZES = ['60x120', '80x80', '100x100', '120x120'];
 
-const THEMES = [
-  { key: 'marble', path: '/carrelage-effet-marbre', label: 'effet marbre', match: p => tileLooks[p.name] === 'marbre' },
-  { key: 'wood', path: '/carrelage-effet-bois', label: 'effet bois', match: p => tileLooks[p.name] === 'bois' },
-  { key: 'stone', path: '/carrelage-effet-pierre-beton', label: 'effet pierre et béton', match: p => tileLooks[p.name] === 'pierre' },
-  { key: 'outdoor', path: '/carrelage-exterieur', label: 'extérieur', match: p => p.categories?.includes('Extérieur') },
-  { key: 'large', path: '/carrelage-grand-format', label: 'grand format', match: p => p.sizes?.some(s => LARGE_SIZES.includes(s)) },
-];
+const MATCH = {
+  marble: p => tileLooks[p.name] === 'marbre',
+  wood: p => tileLooks[p.name] === 'bois',
+  stone: p => tileLooks[p.name] === 'pierre',
+  outdoor: p => p.categories?.includes('Extérieur'),
+  large: p => p.sizes?.some(s => LARGE_SIZES.includes(s)),
+};
+const THEMES = tileThemeRoutes.map(route => ({ ...route, match: MATCH[route.key] }));
 
 // Valeurs les plus fréquentes d'une liste (formats, finitions)
 const top = (values, n) => {
