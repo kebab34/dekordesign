@@ -43,6 +43,7 @@ const { realisations } = await load('data/realisations.js');
 const { cannesStats } = await load('data/cannesStats.js');
 const { tileThemes, themesOf, similarCollections } = await load('data/tileThemes.js');
 const { guides } = await load('data/guides.js');
+const { carouselData, slideSrcSet } = await load('data/content.js');
 const { rangeGuides } = await load('data/rangeGuides.js');
 const rangeVars = Object.fromEntries(await Promise.all(Object.entries(rangeGuides).map(async ([p, g]) => [p, await g.vars()])));
 const { default: fr } = await load('i18n/fr.js');
@@ -295,7 +296,14 @@ const withDeps = name => {
   const ids = new Set(LOAD_GROUPS.filter(g => g.includes(id)).flat());
   return ids.size ? [...ids].map(i => NAME_OF[i] || i) : [name];
 };
-const preloadsFor = canonical => [...new Set(chunksFor(canonical).flatMap(withDeps))].flatMap(chunkFiles)
+// Accueil : la grande photo du carrousel n'apparaît qu'une fois le JavaScript exécuté ; annoncée
+// dans le HTML, elle se télécharge dès le départ (même srcset que la page → un seul téléchargement)
+const heroPreload = canonical => {
+  if (canonical !== '/') return '';
+  const url = carouselData[0].url;
+  return `<link rel="preload" as="image" href="${esc(url)}" imagesrcset="${esc(slideSrcSet(url))}" imagesizes="100vw" fetchpriority="high">`;
+};
+const preloadsFor = canonical => heroPreload(canonical) + [...new Set(chunksFor(canonical).flatMap(withDeps))].flatMap(chunkFiles)
   .map(f => f.endsWith('.css') ? `<link rel="stylesheet" href="${f}">` : `<link rel="preload" as="script" href="${f}">`).join('');
 
 let written = 0;

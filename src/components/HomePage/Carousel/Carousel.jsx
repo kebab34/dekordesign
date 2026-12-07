@@ -1,11 +1,8 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { carouselData } from '../../../data/content';
+import { carouselData, slideSrcSet, HERO_LOADED_EVENT } from '../../../data/content';
 import './Carousel.css';
 import { useTranslation } from 'react-i18next';
-
-// Largeurs servies par Unsplash : le navigateur choisit selon l'écran (mobile ≈ 640–960 px)
-const SLIDE_WIDTHS = [640, 960, 1280, 1920];
 
 const Carousel = () => {
   const { t } = useTranslation();
@@ -115,8 +112,8 @@ const Carousel = () => {
           <div className="slide-image-wrapper">
             <img
               src={index === 0 || othersReady ? slide.url : undefined}
-              srcSet={index === 0 || othersReady ? SLIDE_WIDTHS.map(w => `${slide.url.replace(/w=\d+/, `w=${w}`)} ${w}w`).join(', ') : undefined}
-              onLoad={index === 0 ? () => setOthersReady(true) : undefined}
+              srcSet={index === 0 || othersReady ? slideSrcSet(slide.url) : undefined}
+              onLoad={index === 0 ? () => { setOthersReady(true); window.__ddHeroLoaded = true; window.dispatchEvent(new Event(HERO_LOADED_EVENT)); } : undefined}
               sizes="100vw"
               alt={slide.title}
               className="slide-image"

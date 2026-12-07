@@ -1,5 +1,14 @@
 import { ASSET_BASE, tileUrl } from '../config/assets.js';
 
+// Largeurs servies par Unsplash pour les photos du carrousel : le navigateur choisit selon l'écran
+// (mobile ≈ 640–960 px). Partagé avec scripts/seo/build-seo.mjs, qui précharge la première photo.
+const SLIDE_WIDTHS = [640, 960, 1280, 1920];
+export const slideSrcSet = url => SLIDE_WIDTHS.map(w => `${url.replace(/w=\d+/, `w=${w}`)} ${w}w`).join(', ');
+
+// Signal « première photo du carrousel affichée » : les photos plus bas sur l'accueil attendent ce
+// moment pour ne pas lui prendre la bande passante sur mobile.
+export const HERO_LOADED_EVENT = 'dd:hero-loaded';
+
 export const carouselData = [
   {
     url: 'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1920&q=75&auto=format&fit=crop',
