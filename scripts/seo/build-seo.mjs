@@ -252,9 +252,40 @@ if (!template.includes(ROOT_DIV)) throw new Error('<div id="root"></div> introuv
 // Gabarit : on retire les balises de la page d'accueil et on laisse un point d'insertion à la place du <title>
 const base = template.replace(RH_TAGS, '').replace(TITLE, '%%SEO%%').replace('</head>', SSR_STYLE + '</head>');
 
+// Code propre à chaque page (chunks nommés dans App.jsx) : annoncé dès le HTML pour qu'il se télécharge
+// en même temps que main.js, au lieu d'être découvert ensuite. Hors empreinte IndexNow : les noms de
+// fichiers changent à chaque build sans que le contenu de la page change.
+const CHUNK_FILES = Object.values(JSON.parse(fs.readFileSync(path.join(BUILD, 'asset-manifest.json'), 'utf8')).files);
+const chunkFiles = name => CHUNK_FILES.filter(f => new RegExp(`^/static/(js|css)/${name}[.][0-9a-f]+[.]chunk[.](js|css)$`).test(f));
+const BIEN = { '/sanitaire': 'sanitaire', '/douche': 'dus', '/armaturler': 'armaturler', '/bain-accessoires': 'aksesuar' };
+const SIMPLE = {
+  '/collections': 'CollectionsPage', '/catalogues': 'CataloguePage', '/contact': 'ContactPage',
+  '/carrelage-cannes': 'CannesPage', '/conseils': 'GuidesPage', '/accessoires': 'TamamlayiciPage',
+  '/cuisines': 'CuisinePage', '/meubles': 'KobosPage', '/cuisines-soprano': 'SopranoPage',
+  '/menuiserie': 'MenuiseriePage', '/exterieur': 'ExterieurPage', '/portes-pivot': 'AderkaSeriesPage',
+  '/mentions-legales': 'MentionsLegales', '/confidentialite': 'Confidentialite', '/realisations': 'RealisationsPage',
+  ...Object.fromEntries(tileThemes.map(t => [t.path, 'ThemePage'])),
+};
+const DETAIL = {
+  '/collection': 'CollectionDetailPage', '/conseils': 'GuidesPage', '/cuisines': 'CuisineDetailPage',
+  '/meubles': 'KobosDetailPage', '/cuisines-soprano': 'SopranoDetailPage', '/menuiserie': 'MenuiserieDetailPage',
+  '/exterieur': 'ExterieurDetailPage', '/accessoires': 'BienDetailPage', '/realisations': 'RealisationDetailPage',
+};
+const chunksFor = canonical => {
+  const parts = canonical.split('/').filter(Boolean);
+  const top = `/${parts[0] || ''}`;
+  if (BIEN[top]) return [parts.length > 1 ? 'page-BienDetailPage' : 'page-BienListPage', `catalog-${BIEN[top]}`];
+  if (top === '/accessoires' && parts.length > 1) return ['page-BienDetailPage', 'catalog-tamamlayici'];
+  if (top === '/portes-pivot') return [['page-AderkaSeriesPage', 'page-AderkaPage', 'page-AderkaDetailPage'][Math.min(parts.length, 3) - 1]];
+  const name = parts.length > 1 ? DETAIL[top] : SIMPLE[canonical];
+  return name ? [`page-${name}`] : [];
+};
+const preloadsFor = canonical => chunksFor(canonical).flatMap(chunkFiles)
+  .map(f => f.endsWith('.css') ? `<link rel="stylesheet" href="${f}">` : `<link rel="preload" as="script" href="${f}">`).join('');
+
 let written = 0;
 for (const page of unique) {
-  const html = base.replace('%%SEO%%', () => headFor(page))
+  const html = base.replace('%%SEO%%', () => headFor(page) + preloadsFor(page.canonical))
     .replace(ROOT_DIV, () => `<div id="root">${bodyFor(page)}</div>`);
   if (page.canonical === '/') {
     fs.writeFileSync(path.join(BUILD, 'index.html'), html);
