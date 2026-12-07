@@ -5,6 +5,7 @@ import { productsData } from '../../data/collectionsIndex';
 import { collectionsData } from '../../data/collectionsData';
 import { fichesTechniques } from '../../data/fichesTechniques';
 import { themesOf, similarCollections } from '../../data/tileThemes';
+import { heroKeys, heroSrcSet, HERO_SIZES } from '../../data/heroImages';
 import { tileUrl, assetUrl } from '../../config/assets';
 import { quoteUrl } from '../../config/company';
 import SEO from '../SEO/SEO';
@@ -50,6 +51,8 @@ const CollectionDetailPage = () => {
   const mainImage = collData ? (tileUrl(collData.mainImage || (hasProducts ? collData.products[0].thumbnail : null)) || product?.image) : null;
   const renderKeys = (collData?.renders || []).filter(Boolean);
   const renders = renderKeys.length > 0 ? renderKeys.map(k => tileUrl(k)) : (mainImage ? [mainImage] : []);
+  // Version 1200 px pour les téléphones quand elle existe (photos R2) ; sinon l'image seule
+  const withMd = new Set(heroKeys(collData).map(k => tileUrl(k)));
   // Fiche technique PDF hébergée sur R2 si disponible ; sinon seulement les documents avec un vrai lien
   const documents = collData && fichesTechniques.has(collData.slug)
     ? [{ name: t('collectionDetail.techSheet', 'Fiche technique'), file: assetUrl(`fiches/${collData.slug}.pdf`), type: 'PDF' }]
@@ -155,6 +158,8 @@ const CollectionDetailPage = () => {
           <img
             key={src}
             src={i === 0 || othersReady ? src : undefined}
+            srcSet={withMd.has(src) && (i === 0 || othersReady) ? heroSrcSet(src) : undefined}
+            sizes={withMd.has(src) ? HERO_SIZES : undefined}
             onLoad={i === 0 ? () => setOthersReady(true) : undefined}
             fetchPriority={i === 0 ? 'high' : 'auto'}
             alt={`${product.name} render ${i + 1}`}

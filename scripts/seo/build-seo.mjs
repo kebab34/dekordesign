@@ -28,6 +28,10 @@ const { SITE_URL, company, fullAddress } = await load('config/company.js');
 const { PAGE_SEO } = await load('config/seoPages.js');
 const seo = await load('config/seo.js');
 const { collectionsData } = await load('data/collectionsData.js');
+const { heroKeys, heroSrcSet, HERO_SIZES } = await load('data/heroImages.js');
+// Photos de tête ayant une version 1200 px : même srcset que la page, pour un seul téléchargement
+const { tileUrl } = await load('config/assets.js');
+const heroUrls = new Set(Object.values(collectionsData).flatMap(heroKeys).map(k => tileUrl(k)));
 const { productsData } = await load('data/collectionsIndex.js');
 const { cuisineData } = await load('data/cuisineData.js');
 const { kobosData } = await load('data/kobosData.js');
@@ -204,7 +208,7 @@ const bodyFor = page => {
     + (trail.length ? `<nav aria-label="Fil d'Ariane">${[...trail.map(link), esc(page.title)].join(' › ')}</nav>` : '')
     + `<h1>${esc(h1)}</h1>`
     + (EXTRA[page.canonical] ? EXTRA[page.canonical]() : `<p>${esc(page.description || seo.DEFAULT_DESCRIPTION)}</p>`)
-    + (page.image ? `<img src="${esc(page.image)}" alt="${esc(page.title)}" width="600" loading="lazy">` : '')
+    + (page.image ? `<img src="${esc(page.image)}"${heroUrls.has(page.image) ? ` srcset="${esc(heroSrcSet(page.image))}" sizes="${HERO_SIZES}"` : ''} alt="${esc(page.title)}" width="600" loading="lazy">` : '')
     + (kids.length ? list(kids) : '')
     + (siblings.length ? `<h2>Voir aussi</h2>${list(siblings)}` : '')
     + (themeLinks ? `<p>${themeLinks}</p>` : '')
