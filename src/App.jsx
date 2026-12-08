@@ -10,6 +10,7 @@ import Footer from './components/Footer/Footer';
 import RangeGuide from './components/RangeGuide/RangeGuide';
 import HomePage from './pages/HomePage';
 import { tileThemeRoutes } from './data/tileThemeRoutes';
+import { PageFallback, releaseSsr } from './ssrFallback';
 import './App.css';
 
 const CollectionsPage        = lazy(() => import(/* webpackChunkName: "page-CollectionsPage" */ './components/CollectionsPage/CollectionsPage'));
@@ -79,6 +80,7 @@ const PageTransition = ({ children }) => {
   const firstPath = useRef(pathname);
   const navigated = useRef(false);
   if (pathname !== firstPath.current) navigated.current = true;
+  useEffect(releaseSsr, []); // première page affichée : les attentes suivantes sont vides
   return <div key={pathname} className={navigated.current ? 'page-transition' : 'page-transition page-initial'}>{children}</div>;
 };
 
@@ -101,7 +103,7 @@ const App = () => {
         <ScrollProgress />
         <PageWipe />
         <Header />
-        <Suspense fallback={<div style={{ minHeight: '100vh' }} />}>
+        <Suspense fallback={<PageFallback />}>
         <PageTransition>
         <Routes>
           <Route path="/" element={<HomePage />} />

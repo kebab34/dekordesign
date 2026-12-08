@@ -28,7 +28,7 @@ const { SITE_URL, company, fullAddress } = await load('config/company.js');
 const { PAGE_SEO } = await load('config/seoPages.js');
 const seo = await load('config/seo.js');
 const { collectionsData } = await load('data/collectionsData.js');
-const { heroKeys, heroSrcSet, HERO_SIZES } = await load('data/heroImages.js');
+const { heroKeys, heroRenders, heroSrcSet, HERO_SIZES } = await load('data/heroImages.js');
 // Photos de tête ayant une version 1200 px : même srcset que la page, pour un seul téléchargement
 const { tileUrl } = await load('config/assets.js');
 const heroUrls = new Set(Object.values(collectionsData).flatMap(heroKeys).map(k => tileUrl(k)));
@@ -199,6 +199,15 @@ const homeHero = () => {
     + `<img src="${esc(url)}" srcset="${esc(slideSrcSet(url))}" sizes="100vw" alt="" fetchpriority="high"></div></div>`;
 };
 
+// Fiche collection : première photo de tête affichée dès le HTML, à sa place (sous la barre du haut),
+// avec le cadrage (agrandissement de la parallaxe) et le dégradé de la page
+const collectionHero = product => {
+  const url = heroRenders(collectionsData[product.name], product.image)[0];
+  if (!url) return '';
+  const srcset = heroUrls.has(url) ? ` srcset="${esc(heroSrcSet(url))}" sizes="${HERO_SIZES}"` : '';
+  return `<div class="ssr-top"></div><div class="ssr-cdp"><img src="${esc(url)}"${srcset} alt="${esc(`Carrelage ${product.name}`)}" fetchpriority="high"><div></div></div>`;
+};
+
 const bodyFor = page => {
   const trail = trailOf(page);
   const kids = children.get(page.canonical) || [];
@@ -212,13 +221,13 @@ const bodyFor = page => {
     ? [...themesOf(product).map(t => `<a href="${t.path}">${esc(fr.themes[t.key].title)}</a>`), '<a href="/carrelage-cannes">Carrelage à Cannes</a>'].join(' · ')
     : '';
   const h1 = page.canonical === '/' ? seo.DEFAULT_TITLE : page.title;
-  return (page.canonical === '/' ? homeHero() : '') + '<div class="ssr">'
+  return (page.canonical === '/' ? homeHero() : product ? collectionHero(product) : '') + '<div class="ssr">'
     + `<header><a href="/"><strong>${esc(company.brand)}</strong></a><nav>${MAIN_NAV.map(([c, label]) => `<a href="${c}">${esc(label)}</a>`).join(' · ')}</nav></header>`
     + '<main>'
     + (trail.length ? `<nav aria-label="Fil d'Ariane">${[...trail.map(link), esc(page.title)].join(' › ')}</nav>` : '')
     + `<h1>${esc(h1)}</h1>`
     + (EXTRA[page.canonical] ? EXTRA[page.canonical]() : `<p>${esc(page.description || seo.DEFAULT_DESCRIPTION)}</p>`)
-    + (page.image ? `<img src="${esc(page.image)}"${heroUrls.has(page.image) ? ` srcset="${esc(heroSrcSet(page.image))}" sizes="${HERO_SIZES}"` : ''} alt="${esc(page.title)}" width="600" loading="lazy">` : '')
+    + (page.image && !product ? `<img src="${esc(page.image)}"${heroUrls.has(page.image) ? ` srcset="${esc(heroSrcSet(page.image))}" sizes="${HERO_SIZES}"` : ''} alt="${esc(page.title)}" width="600" loading="lazy">` : '')
     + (kids.length ? list(kids) : '')
     + (siblings.length ? `<h2>Voir aussi</h2>${list(siblings)}` : '')
     + (themeLinks ? `<p>${themeLinks}</p>` : '')
@@ -253,7 +262,13 @@ const SSR_STYLE = '<style>body{background:#0a0a0a}.ssr{max-width:1100px;margin:0
   + '.ssr-hero img{width:100%;height:100%;object-fit:cover;filter:brightness(.5) saturate(1.1);transform:scale(1.1)}'
   + '@media(max-width:1600px){.ssr-top{height:97px}}@media(max-width:1350px){.ssr-top{height:87px}}'
   + '@media(max-width:1200px){.ssr-top{height:75px}}@media(max-width:768px){.ssr-top{height:71px}.ssr-hero{height:65vh}}'
-  + '@media(max-width:480px){.ssr-hero{height:55vh}}</style>';
+  + '@media(max-width:480px){.ssr-hero{height:55vh}}'
+  // Fiche collection (collectionHero) : hauteurs de .cdp-hero (CollectionDetailPage.css)
+  + '.ssr-cdp{position:relative;height:72vh;min-height:460px;max-height:700px;overflow:hidden}'
+  + '.ssr-cdp img,.ssr-cdp div{position:absolute;inset:0;width:100%;height:100%}'
+  + '.ssr-cdp img{object-fit:cover;transform:scale(1.1)}'
+  + '.ssr-cdp div{background:linear-gradient(to bottom,rgba(0,0,0,.35) 0%,rgba(0,0,0,.1) 30%,rgba(0,0,0,.55) 70%,rgba(0,0,0,.85) 100%)}'
+  + '@media(max-width:900px){.ssr-cdp{height:55vh}}@media(max-width:600px){.ssr-cdp{height:50vh;min-height:320px}}</style>';
 
 const template = fs.readFileSync(path.join(BUILD, 'index.html'), 'utf8');
 // Le HTML de CRA est minifié (commentaires supprimés) : on repère le <title> et les balises data-rh

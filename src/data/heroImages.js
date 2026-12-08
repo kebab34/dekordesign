@@ -1,3 +1,5 @@
+import { tileUrl } from '../config/assets.js';
+
 // Photos affichées en tête d'une fiche collection : les rendus d'ambiance, sinon l'image principale
 // (ou la vignette du premier produit). Seules les clés R2 (« tiles/… ») ont une version 1200 px (-md),
 // générée par scripts/r2/hero-variants.mjs.
@@ -15,3 +17,12 @@ export const heroKeys = collData => {
 // fichier et ne télécharge la photo qu'une fois). url : version 1600 px d'une clé de heroKeys.
 export const HERO_SIZES = '100vw';
 export const heroSrcSet = url => `${url.replace(/\.webp$/, '-md.webp')} 1200w, ${url} 1600w`;
+
+// URL des photos de tête dans l'ordre d'affichage (page et pré-rendu). fallback : image du produit.
+export const heroRenders = (collData, fallback) => {
+  if (!collData) return [];
+  const keys = (collData.renders || []).filter(Boolean);
+  if (keys.length) return keys.map(k => tileUrl(k));
+  const main = tileUrl(collData.mainImage || collData.products?.[0]?.thumbnail || null) || fallback;
+  return main ? [main] : [];
+};

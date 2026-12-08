@@ -5,7 +5,7 @@ import { productsData } from '../../data/collectionsIndex';
 import { collectionsData } from '../../data/collectionsData';
 import { fichesTechniques } from '../../data/fichesTechniques';
 import { themesOf, similarCollections } from '../../data/tileThemes';
-import { heroKeys, heroSrcSet, HERO_SIZES } from '../../data/heroImages';
+import { heroKeys, heroRenders, heroSrcSet, HERO_SIZES } from '../../data/heroImages';
 import { tileUrl, assetUrl } from '../../config/assets';
 import { quoteUrl } from '../../config/company';
 import SEO from '../SEO/SEO';
@@ -49,8 +49,8 @@ const CollectionDetailPage = () => {
 
   const hasProducts = collData ? collData.products && collData.products.length > 0 : false;
   const mainImage = collData ? (tileUrl(collData.mainImage || (hasProducts ? collData.products[0].thumbnail : null)) || product?.image) : null;
-  const renderKeys = (collData?.renders || []).filter(Boolean);
-  const renders = renderKeys.length > 0 ? renderKeys.map(k => tileUrl(k)) : (mainImage ? [mainImage] : []);
+  // Mêmes photos que le pré-rendu (scripts/seo/build-seo.mjs)
+  const renders = heroRenders(collData, product?.image);
   // Version 1200 px pour les téléphones quand elle existe (photos R2) ; sinon l'image seule
   const withMd = new Set(heroKeys(collData).map(k => tileUrl(k)));
   // Fiche technique PDF hébergée sur R2 si disponible ; sinon seulement les documents avec un vrai lien
