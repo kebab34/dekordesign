@@ -17,11 +17,14 @@ const CataloguePage = () => {
         <p className="catalogue-subtitle">{t('catalogues.subtitle')}</p>
       </div>
 
-      {catalogueGroups.map(({ group, format, items }) => (
+      {catalogueGroups.map(({ group, format, items }, groupIndex) => (
         <div key={group} className={`catalogue-group catalogue-group--${group}`}>
           <h2 className="catalogue-group-title">{t(`catalogues.groups.${group}`)}</h2>
           <div className={`catalogue-grid catalogue-grid--${format}`}>
-            {items.map((catalogue) => (
+            {items.map((catalogue, index) => {
+              // Premier groupe, visible dès l'arrivée : couvertures chargées tout de suite (la 1re en priorité)
+              const top = groupIndex === 0 && index < 3;
+              return (
               <div key={catalogue.key} className="catalogue-card">
                 <a
                   href={catalogue.pdf}
@@ -33,7 +36,9 @@ const CataloguePage = () => {
                     src={catalogue.image}
                     alt={t(`catalogues.names.${catalogue.key}`)}
                     className="catalogue-image"
-                    loading="lazy"
+                    loading={top ? 'eager' : 'lazy'}
+                    fetchPriority={top && index === 0 ? 'high' : 'auto'}
+                    decoding="async"
                   />
                   <div className="catalogue-overlay">
                     <svg className="view-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -59,7 +64,8 @@ const CataloguePage = () => {
                   </a>
                 </div>
               </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       ))}

@@ -106,14 +106,17 @@ const ExterieurPage = () => {
       {/* Grid */}
       {filtered.length > 0 ? (
         <div className="ext-grid">
-          {filtered.map(p => (
+          {filtered.map((p, index) => (
             <Link key={p.id} to={`/exterieur/${p.id}`} className="ext-card">
               <div className={`ext-img-wrapper ${p.cover ? 'ext-img-wrapper--cover' : ''}`}>
                 <img
                   src={p.image}
                   alt={p.name}
                   className="ext-img"
-                  loading="lazy"
+                  // Premières cartes visibles dès l'arrivée : chargées tout de suite (la 1re en priorité)
+                  loading={index < 3 ? 'eager' : 'lazy'}
+                  fetchPriority={index === 0 ? 'high' : 'auto'}
+                  decoding="async"
                   onError={e => { e.target.style.opacity = '0.1'; }}
                 />
               </div>

@@ -209,14 +209,17 @@ const CuisinePage = () => {
 
         <div className="cui-main">
           <div className="cui-grid">
-            {filtered.map(product => (
+            {filtered.map((product, index) => (
               <Link key={product.key} to={product.path} className="cui-card">
                 <div className="cui-img-wrapper">
                   <img
                     src={product.image}
                     alt={product.name}
                     className="cui-img"
-                    loading="lazy"
+                    // Premières cartes visibles dès l'arrivée : chargées tout de suite (la 1re en priorité)
+                    loading={index < 3 ? 'eager' : 'lazy'}
+                    fetchPriority={index === 0 ? 'high' : 'auto'}
+                    decoding="async"
                     onError={e => { e.target.style.opacity = '0.3'; }}
                   />
                   <div className="cui-card-overlay">

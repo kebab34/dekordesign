@@ -44,6 +44,11 @@ const { cannesStats } = await load('data/cannesStats.js');
 const { tileThemes, themesOf, similarCollections } = await load('data/tileThemes.js');
 const { guides } = await load('data/guides.js');
 const { carouselData, slideSrcSet } = await load('data/content.js');
+// data/catalogues.js importe des images (.png, via webpack) et ne se charge pas sous Node : on y lit
+// la 1re couverture R2 (r2('<slug>')), celle de la 1re carte de CataloguePage
+const firstCatalogue = fs.readFileSync(path.join(ROOT, 'src/data/catalogues.js'), 'utf8').match(/[.]{3}r2[(]'([^']+)'[)]/)?.[1];
+if (!firstCatalogue) throw new Error('1re couverture introuvable dans src/data/catalogues.js');
+const { assetUrl } = await load('config/assets.js');
 const { rangeGuides } = await load('data/rangeGuides.js');
 const rangeVars = Object.fromEntries(await Promise.all(Object.entries(rangeGuides).map(async ([p, g]) => [p, await g.vars()])));
 const { default: fr } = await load('i18n/fr.js');
@@ -329,7 +334,15 @@ const withDeps = name => {
 };
 // Accueil : la grande photo du carrousel n'apparaît qu'une fois le JavaScript exécuté ; annoncée
 // dans le HTML, elle se télécharge dès le départ (même srcset que la page → un seul téléchargement)
+// Pages en grille : la photo de la 1re carte (sans filtre, ordre des données) est l'élément principal de
+// la page mais n'est demandée qu'une fois la page affichée par React ; annoncée ici, elle est prête à temps.
+const FIRST_CARD = {
+  '/cuisines': cuisineData[0]?.image, // CuisinePage : Atölye puis Soprano
+  '/exterieur': exterieurProducts[0]?.image, // ExterieurPage
+  '/catalogues': assetUrl(`catalogues/covers/${firstCatalogue}.webp`), // CataloguePage : 1er groupe
+};
 const heroPreload = canonical => {
+  if (FIRST_CARD[canonical]) return `<link rel="preload" as="image" href="${esc(FIRST_CARD[canonical])}" fetchpriority="high">`;
   if (canonical !== '/') return '';
   const url = carouselData[0].url;
   return `<link rel="preload" as="image" href="${esc(url)}" imagesrcset="${esc(slideSrcSet(url))}" imagesizes="100vw" fetchpriority="high">`;
