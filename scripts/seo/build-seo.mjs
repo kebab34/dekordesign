@@ -190,6 +190,15 @@ const breadcrumbFor = page => {
   return `<script type="application/ld+json">${json.replace(/</g, '\\u003c')}</script>`;
 };
 
+// Accueil : première photo du carrousel affichée dès le HTML, à la place exacte qu'elle occupera une
+// fois la page chargée (barre du haut puis carrousel, mêmes cadrage et assombrissement), pour qu'elle
+// apparaisse sans attendre le JavaScript. Mêmes src/srcset que la page et le préchargement.
+const homeHero = () => {
+  const url = carouselData[0].url;
+  return '<div class="ssr-top"></div><div class="ssr-hero"><div>'
+    + `<img src="${esc(url)}" srcset="${esc(slideSrcSet(url))}" sizes="100vw" alt="" fetchpriority="high"></div></div>`;
+};
+
 const bodyFor = page => {
   const trail = trailOf(page);
   const kids = children.get(page.canonical) || [];
@@ -203,7 +212,7 @@ const bodyFor = page => {
     ? [...themesOf(product).map(t => `<a href="${t.path}">${esc(fr.themes[t.key].title)}</a>`), '<a href="/carrelage-cannes">Carrelage à Cannes</a>'].join(' · ')
     : '';
   const h1 = page.canonical === '/' ? seo.DEFAULT_TITLE : page.title;
-  return '<div class="ssr">'
+  return (page.canonical === '/' ? homeHero() : '') + '<div class="ssr">'
     + `<header><a href="/"><strong>${esc(company.brand)}</strong></a><nav>${MAIN_NAV.map(([c, label]) => `<a href="${c}">${esc(label)}</a>`).join(' · ')}</nav></header>`
     + '<main>'
     + (trail.length ? `<nav aria-label="Fil d'Ariane">${[...trail.map(link), esc(page.title)].join(' › ')}</nav>` : '')
@@ -237,7 +246,14 @@ if (fingerprintsArg !== -1) {
 // Mise en forme minimale du contenu pré-généré, le temps que React prenne le relais
 const SSR_STYLE = '<style>body{background:#0a0a0a}.ssr{max-width:1100px;margin:0 auto;padding:40px 20px;color:#bbb;'
   + 'font-family:Georgia,serif;line-height:1.6}.ssr a{color:#d4af37}.ssr h1{color:#fff;font-weight:400}'
-  + '.ssr ul{columns:3 220px;padding-left:18px}.ssr img{max-width:100%;height:auto}.ssr header,.ssr footer{margin:20px 0}</style>';
+  + '.ssr ul{columns:3 220px;padding-left:18px}.ssr img{max-width:100%;height:auto}.ssr header,.ssr footer{margin:20px 0}'
+  // Photo d'accueil (homeHero) : hauteurs de la barre du haut (Header.css) et du carrousel (Carousel.css)
+  + 'body{margin:0}.ssr-top{height:115px}.ssr-hero{position:relative;height:100vh;overflow:hidden}'
+  + '.ssr-hero div{position:absolute;inset:-50px;overflow:hidden}'
+  + '.ssr-hero img{width:100%;height:100%;object-fit:cover;filter:brightness(.5) saturate(1.1);transform:scale(1.1)}'
+  + '@media(max-width:1600px){.ssr-top{height:97px}}@media(max-width:1350px){.ssr-top{height:87px}}'
+  + '@media(max-width:1200px){.ssr-top{height:75px}}@media(max-width:768px){.ssr-top{height:71px}.ssr-hero{height:65vh}}'
+  + '@media(max-width:480px){.ssr-hero{height:55vh}}</style>';
 
 const template = fs.readFileSync(path.join(BUILD, 'index.html'), 'utf8');
 // Le HTML de CRA est minifié (commentaires supprimés) : on repère le <title> et les balises data-rh

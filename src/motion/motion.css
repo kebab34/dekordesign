@@ -157,6 +157,7 @@ html.motion-ready:not(.motion-reduce) [data-magnetic] { transition: all 0.35s va
 /* Fondu seul : un déplacement ferait de la page le repère des panneaux position: fixed (filtres mobiles)
    pendant l'animation, d'où un décalage de mise en page */
 html.motion-ready .page-transition { animation: motionPage 0.7s var(--ease-out) 0.15s backwards; }
+html.motion-ready .page-transition.page-initial { animation: none; }
 
 @keyframes motionPage {
   from { opacity: 0.01; }

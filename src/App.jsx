@@ -1,4 +1,4 @@
-import React, { useEffect, lazy, Suspense } from 'react';
+import React, { useEffect, useRef, lazy, Suspense } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate, useLocation, useNavigationType, useParams } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import { Analytics } from '@vercel/analytics/react';
@@ -72,10 +72,14 @@ const ProductRedirect = () => {
   return <Navigate to={`/collection/${encodeURIComponent(productName)}`} replace />;
 };
 
-// Fondu d'entrée à chaque changement de page (pas lors d'un simple changement de filtre ?cat=…)
+// Fondu d'entrée à chaque changement de page (pas lors d'un simple changement de filtre ?cat=…).
+// Pas au premier affichage : la page pré-générée est déjà à l'écran, un fondu depuis le noir clignoterait.
 const PageTransition = ({ children }) => {
   const { pathname } = useLocation();
-  return <div key={pathname} className="page-transition">{children}</div>;
+  const firstPath = useRef(pathname);
+  const navigated = useRef(false);
+  if (pathname !== firstPath.current) navigated.current = true;
+  return <div key={pathname} className={navigated.current ? 'page-transition' : 'page-transition page-initial'}>{children}</div>;
 };
 
 const ScrollToTop = () => {

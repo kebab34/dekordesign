@@ -18,6 +18,8 @@ const Carousel = () => {
     previous: null
   });
   const currentRef = useRef(0);
+  // Première photo : affichée d'emblée, sans fondu, car la page pré-générée la montre déjà au même endroit
+  const hasTransitionedRef = useRef(false);
   const transitionTimeoutRef = useRef(null);
   // Les slides suivantes ne se chargent qu'une fois la première affichée : sur mobile, elles ne lui
   // prennent pas la bande passante (elles n'apparaissent qu'au bout de 7 s)
@@ -32,6 +34,7 @@ const Carousel = () => {
 
     if (nextIndex === prevIndex) return;
     setOthersReady(true);
+    hasTransitionedRef.current = true;
 
     currentRef.current = nextIndex;
 
@@ -71,7 +74,7 @@ const Carousel = () => {
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const getSlideClass = (index) => {
-    if (index === slides.current) return 'luxury-slide active entering';
+    if (index === slides.current) return hasTransitionedRef.current ? 'luxury-slide active entering' : 'luxury-slide active';
     if (index === slides.previous) return 'luxury-slide exiting';
     return 'luxury-slide';
   };
