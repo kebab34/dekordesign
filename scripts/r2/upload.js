@@ -5,6 +5,7 @@
  * Usage :
  *   node scripts/r2/upload.js tiles        → .r2-build/tiles/**          → tiles/…
  *   node scripts/r2/upload.js tiles-md     → .r2-build/tiles/…-md.webp (hero-variants.mjs) → tiles/…
+ *   node scripts/r2/upload.js home         → .r2-build/home/*.webp (home-photos.mjs) → home/…
  *   node scripts/r2/upload.js catalogues   → public/catalogue/*.pdf      → catalogues/…
  *   node scripts/r2/upload.js catalogues-build → .r2-build/catalogues/** (catalogues-prep.py) → catalogues/…
  *   node scripts/r2/upload.js fiches       → public/docs/<slug>/<slug>-foy.pdf → fiches/<slug>.pdf
@@ -38,6 +39,11 @@ const TARGETS = {
       .map(f => ({ file: f, key: 'tiles/' + path.relative(base, f).split(path.sep).join('/') }));
   },
   'tiles-md': () => TARGETS.tiles().filter(({ key }) => key.endsWith('-md.webp')),
+  // Photos d'ambiance de l'accueil (scripts/r2/home-photos.mjs)
+  home: () => {
+    const base = path.join(ROOT, '.r2-build', 'home');
+    return fs.readdirSync(base).filter(n => n.endsWith('.webp')).map(n => ({ file: path.join(base, n), key: `home/${n}` }));
+  },
   catalogues: () => {
     const base = path.join(ROOT, 'public', 'catalogue');
     return fs.readdirSync(base)
