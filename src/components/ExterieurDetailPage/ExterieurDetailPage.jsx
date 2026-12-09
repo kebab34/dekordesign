@@ -4,6 +4,7 @@ import { exterieurProducts, exterieurCategories } from '../../data/exterieurData
 import './ExterieurDetailPage.css';
 import { quoteUrl } from '../../config/company';
 import SEO from '../SEO/SEO';
+import NotFoundPage from '../NotFoundPage/NotFoundPage';
 import { exterieurSeo } from '../../config/seo';
 import { useTranslation } from 'react-i18next';
 
@@ -31,7 +32,7 @@ const ExterieurDetailPage = () => {
     return () => { document.body.style.overflow = ''; };
   }, [lightbox]);
 
-  if (!product) return null;
+  if (!product) return <NotFoundPage />; // modèle inexistant (ancien lien) : page introuvable, non indexée
 
   return (
     <section className="edet-page">

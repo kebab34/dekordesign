@@ -4,6 +4,7 @@ import { menuiserieProducts, menuiserieCategories } from '../../data/menuiserieD
 import './MenuiserieDetailPage.css';
 import { quoteUrl } from '../../config/company';
 import SEO from '../SEO/SEO';
+import NotFoundPage from '../NotFoundPage/NotFoundPage';
 import { menuiserieSeo } from '../../config/seo';
 import { useTranslation } from 'react-i18next';
 
@@ -38,7 +39,7 @@ const MenuiserieDetailPage = () => {
     return () => { document.body.style.overflow = ''; };
   }, [lightbox]);
 
-  if (!product) return null;
+  if (!product) return <NotFoundPage />; // modèle inexistant (ancien lien) : page introuvable, non indexée
 
   const hasVariants = product.variants && product.variants.length > 0;
   const activeVariant = hasVariants ? product.variants[variantIdx] : null;

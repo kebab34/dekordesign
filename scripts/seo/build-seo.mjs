@@ -365,6 +365,20 @@ for (const page of unique) {
   written++;
 }
 
+// Pages hors sitemap, non indexées. 404.html : servie par Vercel avec le code 404 pour toute adresse
+// inconnue (vercel.json n'a plus de renvoi général vers index.html), React y affiche NotFoundPage.
+// /recherche : page de l'application sans contenu propre à pré-générer.
+const noindexPage = (title, text) => base
+  .replace(/<meta name="robots"[^>]*>/, '') // « index, follow » du modèle
+  .replace('%%SEO%%', () => `<title>${esc(seo.seoTitle(title))}</title><meta name="robots" content="noindex"/>`)
+  .replace(ROOT_DIV, () => '<div id="root"><div class="ssr">'
+    + `<header><a href="/"><strong>${esc(company.brand)}</strong></a><nav>${MAIN_NAV.map(([c, label]) => `<a href="${c}">${esc(label)}</a>`).join(' · ')}</nav></header>`
+    + `<main><h1>${esc(title)}</h1>${text}</main></div></div>`);
+fs.writeFileSync(path.join(BUILD, '404.html'), noindexPage('Page introuvable',
+  '<p>Cette page n’existe pas ou a été déplacée.</p><p><a href="/">Accueil</a> · <a href="/collections">Collections de carrelage</a> · <a href="/contact">Contact</a></p>'));
+fs.mkdirSync(path.join(BUILD, 'recherche'), { recursive: true });
+fs.writeFileSync(path.join(BUILD, 'recherche', 'index.html'), noindexPage('Recherche', ''));
+
 // ── 3. Sitemap ─────────────────────────────────────────────────────────────────
 // Sans <lastmod> : une date identique pour toutes les pages à chaque build serait fausse, et Google
 // ignore les dates qu'il juge peu fiables. Les pages modifiées sont signalées par IndexNow.
