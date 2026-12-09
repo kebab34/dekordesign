@@ -1,10 +1,10 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 
-// Transition « carrelage » : à chaque changement de page (et à la première visite de la session),
-// un pavage de carreaux sombres à joints dorés couvre l'écran puis se retourne en diagonale
-// pour révéler la nouvelle page. Désactivée si le visiteur réduit les animations.
-const SESSION_KEY = 'dekor-intro-seen';
+// Transition « carrelage » : à chaque changement de page, un pavage de carreaux sombres à joints dorés
+// couvre l'écran puis se retourne en diagonale pour révéler la nouvelle page. Pas à l'arrivée sur le
+// site : la page pré-générée est déjà affichée, la recouvrir puis la redévoiler retarderait la lecture.
+// Désactivée si le visiteur réduit les animations.
 
 const gridFor = () => {
   const w = window.innerWidth;
@@ -21,14 +21,7 @@ const PageWipe = () => {
     const first = previous.current === null;
     if (!first && previous.current === pathname) return;
     previous.current = pathname;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-    if (first) {
-      // Introduction : une seule fois par session
-      let seen = false;
-      try { seen = sessionStorage.getItem(SESSION_KEY) === '1'; sessionStorage.setItem(SESSION_KEY, '1'); } catch { /* stockage indisponible */ }
-      if (seen) return;
-    }
+    if (first || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     setGrid(gridFor());
     setRun(r => r + 1);
   }, [pathname]);
