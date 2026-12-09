@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
+import { loadLanguage } from '../../i18n';
 import { roomCategoriesData } from '../../data/content';
 import './Header.css';
 import logo from '../../image/logo2.png';
@@ -35,7 +36,7 @@ const LangSwitcher = () => {
   const current = i18n.language;
 
   const toggle = (lang) => {
-    i18n.changeLanguage(lang);
+    loadLanguage(lang);
     try { localStorage.setItem('lang', lang); } catch { /* stockage indisponible */ }
   };
 
