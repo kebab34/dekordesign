@@ -260,7 +260,7 @@ if (fingerprintsArg !== -1) {
 // Mise en forme minimale du contenu pré-généré, le temps que React prenne le relais
 const SSR_STYLE = '<style>body{background:#0a0a0a}.ssr{max-width:1100px;margin:0 auto;padding:40px 20px;color:#bbb;'
   + 'font-family:Georgia,serif;line-height:1.6}.ssr a{color:#d4af37}.ssr h1{color:#fff;font-weight:400}'
-  + '.ssr ul{columns:3 220px;padding-left:18px}.ssr img{max-width:100%;height:auto}.ssr header,.ssr footer{margin:20px 0}'
+  + '.ssr ul{columns:3 220px;padding-left:18px}.ssr img{display:block;width:600px;max-width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}.ssr header,.ssr footer{margin:20px 0}'
   // Photo d'accueil (homeHero) : hauteurs de la barre du haut (Header.css) et du carrousel (Carousel.css)
   + 'body{margin:0}.ssr-top{height:115px}.ssr-hero{position:relative;height:100vh;overflow:hidden}'
   + '.ssr-hero div{position:absolute;inset:-50px;overflow:hidden}'
