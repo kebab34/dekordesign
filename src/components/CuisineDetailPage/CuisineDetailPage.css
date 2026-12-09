@@ -4,26 +4,6 @@
   min-height: 100vh;
 }
 
-.cdet-not-found {
-  text-align: center;
-  padding: 120px 20px;
-  color: #888;
-}
-
-.cdet-not-found h2 {
-  font-size: 24px;
-  font-weight: 300;
-  margin-bottom: 20px;
-  color: #fff;
-}
-
-.cdet-back-link {
-  color: #d4af37;
-  text-decoration: none;
-  letter-spacing: 1px;
-  font-size: 13px;
-}
-
 /* Lightbox */
 .cdet-lightbox {
   position: fixed;

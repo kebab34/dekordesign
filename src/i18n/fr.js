@@ -85,7 +85,6 @@ const fr = {
   // ── Collection detail page ───────────────────────────────────────────────────
   collectionDetail: {
     themesLabel: 'Voir aussi',
-    notFound: "Collection non trouvée",
     zoomAlt: "Vue agrandie",
     back: 'Retour aux collections',
     home: 'Accueil',
@@ -131,8 +130,6 @@ const fr = {
     otherModels: "AUTRES MODÈLES",
     otherCollections: "AUTRES COLLECTIONS",
     sameStyle: "DANS LE MÊME STYLE",
-    modelNotFound: "Modèle introuvable.",
-    collectionNotFound: "Collection introuvable.",
     viewModel: "Voir le modèle",
     collectionsAvailable_one: "{{count}} collection disponible",
     collectionsAvailable_other: "{{count}} collections disponibles",
@@ -160,7 +157,6 @@ const fr = {
     photos_one: '{{count}} photo',
     photos_other: '{{count}} photos',
     home: 'Accueil',
-    notFound: 'Produit non trouvé',
     similar: 'PRODUITS SIMILAIRES',
     brand: 'Marque',
     requestQuote: 'Demander un devis',

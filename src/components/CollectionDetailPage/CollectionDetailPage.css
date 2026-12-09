@@ -4,36 +4,6 @@
   min-height: 100vh;
 }
 
-/* ── Not Found ── */
-.cdp-not-found {
-  text-align: center;
-  padding: 160px 20px;
-}
-
-.cdp-not-found h2 {
-  font-size: 32px;
-  font-weight: 200;
-  color: #fff;
-  letter-spacing: 4px;
-  margin: 0 0 36px;
-}
-
-.cdp-back-btn {
-  display: inline-block;
-  padding: 14px 44px;
-  background: #d4af37;
-  color: #0a0a0a;
-  text-decoration: none;
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  border-radius: 2px;
-  transition: background 0.3s;
-}
-
-.cdp-back-btn:hover { background: #fff; }
-
 /* ── Lightbox ── */
 .cdp-lb {
   position: fixed;

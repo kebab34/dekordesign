@@ -4,6 +4,7 @@ import { kobosData } from '../../data/kobosData';
 import './KobosDetailPage.css';
 import { quoteUrl } from '../../config/company';
 import SEO from '../SEO/SEO';
+import NotFoundPage from '../NotFoundPage/NotFoundPage';
 import { kobosSeo } from '../../config/seo';
 import { useTranslation } from 'react-i18next';
 
@@ -14,14 +15,7 @@ const KobosDetailPage = () => {
   const [activeImg, setActiveImg] = useState(0);
   const [lightbox, setLightbox] = useState(false);
 
-  if (!product) {
-    return (
-      <div className="kd-notfound">
-        <p>{t('catalog.collectionNotFound')}</p>
-        <Link to="/meubles">{t('kobos.back')}</Link>
-      </div>
-    );
-  }
+  if (!product) return <NotFoundPage back={{ to: '/meubles', label: t('kobos.back') }} />;
 
   const similar = kobosData.filter(p => p.slug !== slug).slice(0, 4);
 

@@ -4,6 +4,7 @@ import { sopranoData } from '../../data/sopranoData';
 import './SopranoDetailPage.css';
 import { quoteUrl } from '../../config/company';
 import SEO from '../SEO/SEO';
+import NotFoundPage from '../NotFoundPage/NotFoundPage';
 import { sopranoSeo } from '../../config/seo';
 import { useTranslation } from 'react-i18next';
 
@@ -14,14 +15,7 @@ const SopranoDetailPage = () => {
   const [activeImg, setActiveImg] = useState(0);
   const [lightbox,  setLightbox]  = useState(false);
 
-  if (!product) {
-    return (
-      <div className="spd-notfound">
-        <p>{t('catalog.modelNotFound')}</p>
-        <Link to="/cuisines-soprano">{t('soprano.back')}</Link>
-      </div>
-    );
-  }
+  if (!product) return <NotFoundPage back={{ to: '/cuisines-soprano', label: t('soprano.back') }} />;
 
   const similar = sopranoData.filter(p => p.slug !== slug).slice(0, 4);
 

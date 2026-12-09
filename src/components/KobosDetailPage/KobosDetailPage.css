@@ -5,14 +5,6 @@
   color: #fff;
 }
 
-.kd-notfound {
-  padding: 100px 60px;
-  text-align: center;
-  background: #0a0a0a;
-  color: #888;
-}
-.kd-notfound a { color: #d4af37; }
-
 /* Breadcrumb */
 .kd-breadcrumb {
   display: flex;

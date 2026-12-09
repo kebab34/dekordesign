@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import SEO from '../SEO/SEO';
+import NotFoundPage from '../NotFoundPage/NotFoundPage';
 import './BienDetailPage.css';
 import { quoteUrl } from '../../config/company';
 import { bienProductSeo } from '../../config/seo';
@@ -15,16 +16,7 @@ const BienDetailPage = ({ catalog }) => {
 
   const product = data.find(p => p.id === parseInt(productId));
 
-  if (!product) {
-    return (
-      <section className="bcd-page">
-        <div className="bcd-not-found">
-          <h2>{t('catalog.notFound')}</h2>
-          <Link to={basePath} className="bcd-back-link">{t(`bien.${key}.back`)}</Link>
-        </div>
-      </section>
-    );
-  }
+  if (!product) return <NotFoundPage back={{ to: basePath, label: t(`bien.${key}.back`) }} />;
 
   const similar = data
     .filter(p => p.category === product.category && p.id !== product.id)

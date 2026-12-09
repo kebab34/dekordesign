@@ -85,7 +85,6 @@ const en = {
   // ── Collection detail page ───────────────────────────────────────────────────
   collectionDetail: {
     themesLabel: 'See also',
-    notFound: "Collection not found",
     zoomAlt: "Enlarged view",
     back: 'Back to collections',
     home: 'Home',
@@ -131,8 +130,6 @@ const en = {
     otherModels: "OTHER MODELS",
     otherCollections: "OTHER COLLECTIONS",
     sameStyle: "IN THE SAME STYLE",
-    modelNotFound: "Model not found.",
-    collectionNotFound: "Collection not found.",
     viewModel: "View model",
     collectionsAvailable_one: "{{count}} collection available",
     collectionsAvailable_other: "{{count}} collections available",
@@ -160,7 +157,6 @@ const en = {
     photos_one: '{{count}} photo',
     photos_other: '{{count}} photos',
     home: 'Home',
-    notFound: 'Product not found',
     similar: 'SIMILAR PRODUCTS',
     brand: 'Brand',
     requestQuote: 'Request a quote',

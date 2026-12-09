@@ -4,6 +4,7 @@ import { aderkaData } from '../../data/aderkaData';
 import './AderkaDetailPage.css';
 import { quoteUrl } from '../../config/company';
 import SEO from '../SEO/SEO';
+import NotFoundPage from '../NotFoundPage/NotFoundPage';
 import { aderkaDoorSeo } from '../../config/seo';
 import { useTranslation } from 'react-i18next';
 
@@ -52,14 +53,7 @@ const AderkaDetailPage = () => {
   const { series, slug } = useParams();
   const door = aderkaData.find(d => d.slug === slug);
 
-  if (!door) {
-    return (
-      <div className="adkd-notfound">
-        <p>{t('catalog.modelNotFound')}</p>
-        <Link to="/portes-pivot">{t('aderka.back')}</Link>
-      </div>
-    );
-  }
+  if (!door) return <NotFoundPage back={{ to: '/portes-pivot', label: t('aderka.back') }} />;
 
   const seriesKey = SERIES_KEYS.includes(door.series) ? door.series : 'Elegance';
   const st = key => t(`aderka.series.${seriesKey}.${key}`);

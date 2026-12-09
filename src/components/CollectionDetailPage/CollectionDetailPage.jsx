@@ -9,6 +9,7 @@ import { heroKeys, heroRenders, heroSrcSet, HERO_SIZES } from '../../data/heroIm
 import { tileUrl, assetUrl } from '../../config/assets';
 import { quoteUrl } from '../../config/company';
 import SEO from '../SEO/SEO';
+import NotFoundPage from '../NotFoundPage/NotFoundPage';
 import './CollectionDetailPage.css';
 import { collectionSeo } from '../../config/seo';
 
@@ -68,16 +69,7 @@ const CollectionDetailPage = () => {
     return () => clearInterval(heroTimerRef.current);
   }, [renders.length, collectionName]);
 
-  if (!product || !collData) {
-    return (
-      <section className="cdp">
-        <div className="cdp-not-found">
-          <h2>{t('collectionDetail.notFound')}</h2>
-          <Link to="/collections" className="cdp-back-btn">{t('collectionDetail.back')}</Link>
-        </div>
-      </section>
-    );
-  }
+  if (!product || !collData) return <NotFoundPage back={{ to: '/collections', label: t('collectionDetail.back') }} />;
 
   const similarProducts = similarCollections(product);
   const themes = themesOf(product);

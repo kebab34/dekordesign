@@ -4,10 +4,6 @@
   min-height: 100vh;
 }
 
-.bcd-not-found { text-align: center; padding: 120px 20px; color: #888; }
-.bcd-not-found h2 { font-size: 24px; font-weight: 300; margin-bottom: 20px; color: #fff; }
-.bcd-back-link { color: #d4af37; text-decoration: none; letter-spacing: 1px; font-size: 13px; }
-
 .bcd-lightbox {
   position: fixed; inset: 0;
   background: rgba(0,0,0,0.95);

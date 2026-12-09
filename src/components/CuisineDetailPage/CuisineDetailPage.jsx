@@ -4,6 +4,7 @@ import { cuisineData } from '../../data/cuisineData';
 import './CuisineDetailPage.css';
 import { quoteUrl } from '../../config/company';
 import SEO from '../SEO/SEO';
+import NotFoundPage from '../NotFoundPage/NotFoundPage';
 import { cuisineSeo } from '../../config/seo';
 import { useTranslation } from 'react-i18next';
 
@@ -14,16 +15,7 @@ const CuisineDetailPage = () => {
 
   const product = cuisineData.find(p => p.id === parseInt(productId));
 
-  if (!product) {
-    return (
-      <section className="cuisine-detail-page">
-        <div className="cdet-not-found">
-          <h2>{t('catalog.modelNotFound')}</h2>
-          <Link to="/cuisines" className="cdet-back-link">{t('cuisine.back')}</Link>
-        </div>
-      </section>
-    );
-  }
+  if (!product) return <NotFoundPage back={{ to: '/cuisines', label: t('cuisine.back') }} />;
 
   const similar = cuisineData
     .filter(p => p.category === product.category && p.id !== product.id)

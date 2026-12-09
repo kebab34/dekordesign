@@ -39,7 +39,7 @@ const MenuiserieDetailPage = () => {
     return () => { document.body.style.overflow = ''; };
   }, [lightbox]);
 
-  if (!product) return <NotFoundPage />; // modèle inexistant (ancien lien) : page introuvable, non indexée
+  if (!product) return <NotFoundPage back={{ to: '/menuiserie', label: t('menuiserie.crumb') }} />; // modèle inexistant (ancien lien) : page introuvable, non indexée
 
   const hasVariants = product.variants && product.variants.length > 0;
   const activeVariant = hasVariants ? product.variants[variantIdx] : null;

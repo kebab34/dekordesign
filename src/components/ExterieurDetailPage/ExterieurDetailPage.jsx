@@ -32,7 +32,7 @@ const ExterieurDetailPage = () => {
     return () => { document.body.style.overflow = ''; };
   }, [lightbox]);
 
-  if (!product) return <NotFoundPage />; // modèle inexistant (ancien lien) : page introuvable, non indexée
+  if (!product) return <NotFoundPage back={{ to: '/exterieur', label: t('exterieur.crumb') }} />; // modèle inexistant (ancien lien) : page introuvable, non indexée
 
   return (
     <section className="edet-page">

@@ -4,7 +4,8 @@ import { Helmet } from 'react-helmet-async';
 import { useTranslation } from 'react-i18next';
 import './NotFoundPage.css';
 
-const NotFoundPage = () => {
+// back : lien de retour vers la section d'où vient l'adresse (ex. ancien modèle retiré du catalogue)
+const NotFoundPage = ({ back }) => {
   const { t } = useTranslation();
   const links = [
     { to: '/collections', label: t('nav.collections') },
@@ -24,7 +25,7 @@ const NotFoundPage = () => {
       <div className="nf-line"></div>
       <h1 className="nf-title">{t('notFound.title')}</h1>
       <p className="nf-text">{t('notFound.text')}</p>
-      <Link to="/" className="nf-home">{t('notFound.home')}</Link>
+      <Link to={back ? back.to : '/'} className="nf-home">{back ? back.label.replace(/^←\s*/, '') : t('notFound.home')}</Link>
       <div className="nf-links">
         {links.map(l => <Link key={l.to} to={l.to}>{l.label}</Link>)}
       </div>
