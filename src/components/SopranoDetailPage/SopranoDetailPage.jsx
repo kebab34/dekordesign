@@ -75,7 +75,7 @@ const SopranoDetailPage = () => {
 
           {product.colors.length > 0 && (
             <div className="spd-specs-block">
-              <h3 className="spd-specs-title">{t('soprano.finishes')}</h3>
+              <h2 className="spd-specs-title">{t('soprano.finishes')}</h2>
               <div className="spd-colors">
                 {product.colors.map(c => (
                   <span key={c} className="spd-color-badge">{c}</span>
@@ -85,7 +85,7 @@ const SopranoDetailPage = () => {
           )}
 
           <div className="spd-specs-block">
-            <h3 className="spd-specs-title">{t('soprano.making')}</h3>
+            <h2 className="spd-specs-title">{t('soprano.making')}</h2>
             <p className="spd-material">{t('soprano.makingText')}</p>
           </div>
 
@@ -116,7 +116,7 @@ const SopranoDetailPage = () => {
           {similar.map(p => (
             <Link key={p.id} to={`/cuisines-soprano/${p.slug}`} className="spd-similar-card">
               <div className="spd-similar-img-wrap">
-                <img src={p.image} alt={p.name} loading="lazy" />
+                <img src={p.image} alt="" loading="lazy" />
               </div>
               <h3 className="spd-similar-name">{p.name}</h3>
             </Link>

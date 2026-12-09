@@ -106,7 +106,7 @@ const CollectionsPage = () => {
 
     return (
       <div className="filter-group">
-        <h4 className="filter-group-title">{title}</h4>
+        <h3 className="filter-group-title">{title}</h3>
         <div className="custom-dropdown" ref={dropdownRefs[name]}>
           <button
             className={`dropdown-trigger ${isOpen ? 'open' : ''}`}
@@ -171,7 +171,7 @@ const CollectionsPage = () => {
         {/* Sidebar Filtres desktop */}
         <aside className={`filters-sidebar ${isFilterOpen ? 'open' : ''}`}>
           <div className="filters-header">
-            <h3 className="filters-title">{t('collections.filters', 'Filtres')}</h3>
+            <h2 className="filters-title">{t('collections.filters', 'Filtres')}</h2>
             {activeFiltersCount > 0 && (
               <button className="clear-filters" onClick={clearFilters}>
                 {t('collections.clear', 'Effacer')} ({activeFiltersCount})
@@ -217,7 +217,7 @@ const CollectionsPage = () => {
                   <div className="collection-image-wrapper">
                     <img
                       src={product.image}
-                      alt={product.name}
+                      alt={`Carrelage ${product.name}`}
                       className="collection-image"
                       loading="lazy"
                     />

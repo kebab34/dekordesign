@@ -116,7 +116,7 @@ const MenuiserieDetailPage = () => {
 
           {displaySpecs && Object.keys(displaySpecs).length > 0 && (
             <div className="mdet-specs">
-              <h3 className="mdet-specs-title">{t('catalog.specsTitle')}</h3>
+              <h2 className="mdet-specs-title">{t('catalog.specsTitle')}</h2>
               <table className="mdet-specs-table">
                 <tbody>
                   {Object.entries(displaySpecs).map(([key, val]) => (
@@ -144,7 +144,7 @@ const MenuiserieDetailPage = () => {
                 <div className="mdet-similar-img-wrap">
                   <img
                     src={p.image}
-                    alt={p.name}
+                    alt=""
                     className="mdet-similar-img"
                     loading="lazy"
                     onError={e => { e.target.style.opacity = '0.1'; }}

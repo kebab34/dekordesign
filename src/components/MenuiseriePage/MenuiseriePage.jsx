@@ -186,7 +186,7 @@ const MenuiseriePage = () => {
               <span className="men-card-cat">
                 {catName(product.mainCategory)}
               </span>
-              <h3 className="men-card-name">{product.name}</h3>
+              <h2 className="men-card-name">{product.name}</h2>
               {product.subCategory !== menuiserieCategories.find(c => c.slug === product.mainCategory)?.name && (
                 <span className="men-card-sub">{product.subCategory}</span>
               )}

@@ -75,7 +75,7 @@ const ExterieurDetailPage = () => {
 
           {product.specs && Object.keys(product.specs).length > 0 && (
             <div className="edet-specs">
-              <h3 className="edet-specs-title">{t('catalog.specsTitle')}</h3>
+              <h2 className="edet-specs-title">{t('catalog.specsTitle')}</h2>
               <table className="edet-specs-table">
                 <tbody>
                   {Object.entries(product.specs).map(([key, val]) => (
@@ -103,7 +103,7 @@ const ExterieurDetailPage = () => {
                 <div className="edet-similar-img-wrap">
                   <img
                     src={p.image}
-                    alt={p.name}
+                    alt=""
                     className="edet-similar-img"
                     loading="lazy"
                     onError={e => { e.target.style.opacity = '0.1'; }}

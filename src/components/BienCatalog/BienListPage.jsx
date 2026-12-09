@@ -116,7 +116,7 @@ const BienListPage = ({ catalog }) => {
         {/* ── Sidebar ─────────────────────────────────────── */}
         <aside className={`bc-sidebar ${sidebarOpen ? 'open' : ''}`}>
           <div className="bc-sidebar-header">
-            <h3 className="bc-sidebar-title">{t('catalog.filtersTitle')}</h3>
+            <h2 className="bc-sidebar-title">{t('catalog.filtersTitle')}</h2>
             {activeCount > 0 && (
               <button className="bc-clear-btn" onClick={clearAll}>{t('catalog.clearAll')}</button>
             )}

@@ -35,7 +35,7 @@ const KobosPage = () => {
         {/* Sidebar */}
         <aside className={`kobos-sidebar ${sidebarOpen ? 'open' : ''}`}>
           <div className="kobos-sidebar-head">
-            <h3 className="kobos-sidebar-title">{t('catalog.filtersTitle')}</h3>
+            <h2 className="kobos-sidebar-title">{t('catalog.filtersTitle')}</h2>
             {(activeColor || search) && (
               <button className="kobos-clear" onClick={() => { setActiveColor(''); setSearch(''); }}>
                 {t('catalog.clearAll')}

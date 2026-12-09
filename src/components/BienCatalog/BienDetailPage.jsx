@@ -124,7 +124,7 @@ const BienDetailPage = ({ catalog }) => {
             {similar.map(p => (
               <Link key={p.id} to={`${basePath}/${p.id}`} className="bcd-similar-card">
                 <div className="bcd-similar-img-wrap">
-                  <img src={p.image} alt={p.name} loading="lazy" />
+                  <img src={p.image} alt="" loading="lazy" />
                 </div>
                 <span className="bcd-similar-name">{p.name}</span>
               </Link>

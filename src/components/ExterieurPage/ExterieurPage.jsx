@@ -124,7 +124,7 @@ const ExterieurPage = () => {
                 <span className="ext-card-cat">
                   {catName(p.mainCategory)}
                 </span>
-                <h3 className="ext-card-name">{p.name}</h3>
+                <h2 className="ext-card-name">{p.name}</h2>
               </div>
             </Link>
           ))}

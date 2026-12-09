@@ -50,7 +50,7 @@ const FeaturedProducts = () => {
             className="featured-card"
           >
             <div className="featured-image-wrapper">
-              <img src={product.image} alt={product.name} className="featured-image" loading="lazy" />
+              <img src={product.image} alt="" className="featured-image" loading="lazy" />
               <div className="featured-overlay">
                 <div className="featured-hover">
                   <h3 className="featured-name">{product.name}</h3>

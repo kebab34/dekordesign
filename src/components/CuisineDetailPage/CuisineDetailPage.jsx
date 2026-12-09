@@ -110,7 +110,7 @@ const CuisineDetailPage = () => {
             {similar.map(p => (
               <Link key={p.id} to={`/cuisines/${p.id}`} className="cdet-similar-card">
                 <div className="cdet-similar-img-wrap">
-                  <img src={p.image} alt={p.name} />
+                  <img src={p.image} alt="" />
                   <div className="cdet-similar-overlay"></div>
                 </div>
                 <span className="cdet-similar-name">{p.name}</span>

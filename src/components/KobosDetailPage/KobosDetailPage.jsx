@@ -85,7 +85,7 @@ const KobosDetailPage = () => {
 
           {/* Dimensions */}
           <div className="kd-specs-block">
-            <h3 className="kd-specs-title">{t('kobos.dimensions')}</h3>
+            <h2 className="kd-specs-title">{t('kobos.dimensions')}</h2>
             <div className="kd-dims">
               {product.dimensions.map(d => (
                 <span key={d} className="kd-dim-badge">{d}</span>
@@ -96,7 +96,7 @@ const KobosDetailPage = () => {
           {/* Finitions */}
           {product.colors.length > 0 && (
             <div className="kd-specs-block">
-              <h3 className="kd-specs-title">{t('kobos.finishes')}</h3>
+              <h2 className="kd-specs-title">{t('kobos.finishes')}</h2>
               <div className="kd-colors">
                 {product.colors.map(c => (
                   <span key={c} className="kd-color-badge">{c}</span>
@@ -108,7 +108,7 @@ const KobosDetailPage = () => {
           {/* Matériau */}
           {product.material && (
             <div className="kd-specs-block">
-              <h3 className="kd-specs-title">{t('kobos.material')}</h3>
+              <h2 className="kd-specs-title">{t('kobos.material')}</h2>
               <p className="kd-material">{product.material}</p>
             </div>
           )}
@@ -154,7 +154,7 @@ const KobosDetailPage = () => {
           {similar.map(p => (
             <Link key={p.id} to={`/meubles/${p.slug}`} className="kd-similar-card">
               <div className="kd-similar-img-wrap">
-                <img src={p.image} alt={p.name} loading="lazy" />
+                <img src={p.image} alt="" loading="lazy" />
               </div>
               <h3 className="kd-similar-name">{p.name}</h3>
             </Link>

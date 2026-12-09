@@ -136,7 +136,7 @@ const CuisinePage = () => {
       <div className="cui-layout">
         <aside className={`cui-sidebar ${sidebarOpen ? 'open' : ''}`}>
           <div className="cui-sidebar-header">
-            <h3 className="cui-sidebar-title">{t('catalog.filtersTitle')}</h3>
+            <h2 className="cui-sidebar-title">{t('catalog.filtersTitle')}</h2>
             {hasFilters && (
               <button className="cui-clear-btn" onClick={clearAll}>{t('catalog.clearAll')}</button>
             )}
