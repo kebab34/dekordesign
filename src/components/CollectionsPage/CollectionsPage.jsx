@@ -20,7 +20,7 @@ const CollectionsPage = () => {
     material: ''
   });
 
-  const [isFilterOpen, setIsFilterOpen] = useState(true);
+  const [isFilterOpen, setIsFilterOpen] = useState(false); // panneau mobile (bottom sheet) ; sur ordinateur les filtres restent toujours affichés
 
   // États pour les dropdowns
   const [openDropdown, setOpenDropdown] = useState(null);
