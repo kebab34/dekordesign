@@ -412,3 +412,7 @@
   letter-spacing: 0.5px;
   max-width: 420px;
 }
+
+/* Champ piège anti-spam : hors écran pour les humains, rempli par les robots */
+.form-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.success-message:focus, .error-message:focus { outline: none; }

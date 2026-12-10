@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import SEO from '../SEO/SEO';
@@ -34,6 +34,15 @@ const ContactPage = () => {
 
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState(null);
+  const statusRef = useRef(null);
+
+  // Le message de résultat s'affiche au-dessus du formulaire : on l'amène à l'écran (sur mobile,
+  // le visiteur est en bas, au niveau du bouton) et on y place le focus pour les lecteurs d'écran.
+  useEffect(() => {
+    if (!submitStatus || !statusRef.current) return;
+    statusRef.current.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    statusRef.current.focus({ preventScroll: true });
+  }, [submitStatus]);
 
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -41,6 +50,14 @@ const ContactPage = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    setSubmitStatus(null);
+    // Champ piège invisible : seul un robot le remplit. On simule l'envoi sans rien transmettre.
+    if (formRef.current.elements.dd_hp.value) {
+      setSubmitStatus('success');
+      setFormData(emptyForm);
+      setConsent(false);
+      return;
+    }
     setIsSubmitting(true);
 
     emailjs.sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, formRef.current, EMAILJS_PUBLIC_KEY)
@@ -49,13 +66,11 @@ const ContactPage = () => {
         setSubmitStatus('success');
         setFormData(emptyForm);
         setConsent(false);
-        setTimeout(() => setSubmitStatus(null), 6000);
       })
       .catch((error) => {
         setIsSubmitting(false);
         setSubmitStatus('error');
         console.error('EmailJS Error:', error);
-        setTimeout(() => setSubmitStatus(null), 6000);
       });
   };
 
@@ -130,9 +145,9 @@ const ContactPage = () => {
           <h2 className="form-title">{product ? t(isSheet ? 'contact.sheetTitle' : 'contact.quoteTitle') : t('contact.formTitle')}</h2>
           {product && <p className="contact-product">{t('contact.quoteFor')} <strong>{product}</strong></p>}
 
-          {submitStatus === 'success' && <div className="success-message" role="status">{t('contact.success')}</div>}
+          {submitStatus === 'success' && <div ref={statusRef} tabIndex={-1} className="success-message" role="status">{t('contact.success')}</div>}
           {submitStatus === 'error' && (
-            <div className="error-message" role="alert">
+            <div ref={statusRef} tabIndex={-1} className="error-message" role="alert">
               {t('contact.error')} <a href={`mailto:${company.email}`}>{company.email}</a>
             </div>
           )}
@@ -163,6 +178,11 @@ const ContactPage = () => {
             <div className="form-group">
               <label htmlFor="message">{t('contact.message')} *</label>
               <textarea id="message" name="message" rows="6" value={formData.message} onChange={handleChange} required></textarea>
+            </div>
+
+            <div className="form-hp" aria-hidden="true">
+              <label htmlFor="dd_hp">Ne pas remplir</label>
+              <input type="text" id="dd_hp" name="dd_hp" tabIndex={-1} autoComplete="off" defaultValue="" />
             </div>
 
             <label className="form-consent">
