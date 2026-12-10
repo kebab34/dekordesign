@@ -14,6 +14,11 @@
       "continue": true
     },
     {
+      "src": "/(images/.*|favicon\\.(ico|png)|logo(-dekor|192|512)\\.png)",
+      "headers": { "Cache-Control": "public, max-age=86400, stale-while-revalidate=604800" },
+      "continue": true
+    },
+    {
       "src": "/(.*)",
       "headers": {
         "X-Content-Type-Options": "nosniff",
