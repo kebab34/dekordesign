@@ -5,6 +5,9 @@ import { tileUrl } from './assets.js';
 export const DEFAULT_TITLE = 'DekorDesign — Carrelage & Aménagement Intérieur Cannes';
 export const DEFAULT_DESCRIPTION = 'DekorDesign, votre showroom à Cannes : carrelages, sanitaires, meubles de salle de bain, cuisines sur mesure, robinetterie, pergolas et menuiserie. 244 collections disponibles.';
 export const DEFAULT_IMAGE = `${SITE_URL}/logo-dekor.png`;
+// Image d'aperçu de partage : les réseaux sociaux exigent une adresse complète (les images
+// hébergées sur le site, ex. /images/menuiserie/…, sont référencées par un chemin relatif)
+export const shareImage = img => !img ? DEFAULT_IMAGE : img.startsWith('/') ? `${SITE_URL}${img}` : img;
 
 export const seoTitle = title => (title ? `${title} | DekorDesign` : DEFAULT_TITLE);
 

@@ -103,7 +103,7 @@ const headFor = page => {
   const title = esc(seo.seoTitle(page.title));
   const desc = esc(page.description || seo.DEFAULT_DESCRIPTION);
   const url = esc(`${SITE_URL}${page.canonical}`);
-  const img = esc(page.image || seo.DEFAULT_IMAGE);
+  const img = esc(seo.shareImage(page.image));
   return `<title>${title}</title>`
     + `<meta data-rh="true" name="description" content="${desc}"/>`
     + `<link data-rh="true" rel="canonical" href="${url}"/>`

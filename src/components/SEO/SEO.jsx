@@ -1,7 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { SITE_URL } from '../../config/company';
-import { DEFAULT_DESCRIPTION, DEFAULT_IMAGE, seoTitle } from '../../config/seo';
+import { DEFAULT_DESCRIPTION, shareImage, seoTitle } from '../../config/seo';
 
 // Titre, description, URL canonique et aperçu de partage propres à chaque page.
 // Les mêmes balises sont pré-générées dans le HTML de chaque page par scripts/seo/build-seo.mjs
@@ -10,7 +10,7 @@ import { DEFAULT_DESCRIPTION, DEFAULT_IMAGE, seoTitle } from '../../config/seo';
 const SEO = ({ title, description, canonical, image, noindex }) => {
   const fullTitle = seoTitle(title);
   const desc = description || DEFAULT_DESCRIPTION;
-  const img = image || DEFAULT_IMAGE;
+  const img = shareImage(image);
   const url = `${SITE_URL}${canonical || '/'}`;
 
   return (
