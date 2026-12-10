@@ -1,48 +1,49 @@
 const M = '/images/menuiserie';
 
-// Real product images from mikapen.net (hosted locally to avoid hotlink block)
+// Real product images from mikapen.net (hosted locally to avoid hotlink block),
+// re-encoded as WebP: the originals carried a 1.8 MB CMYK print profile each
 // — Portes PVC
-const PVC_PORTE_70   = `${M}/porte-70mm.jpg`;
-const PVC_PORTE_85   = `${M}/porte-85mm.jpg`;
+const PVC_PORTE_70   = `${M}/porte-70mm.webp`;
+const PVC_PORTE_85   = `${M}/porte-85mm.webp`;
 // — Fenêtres PVC
-const FEN_2000       = `${M}/fenetre-2000.png`;
-const FEN_4000       = `${M}/fenetre-4000.png`;
-const FEN_4000_MONO  = `${M}/fenetre-4000-mono.jpg`;
-const FEN_4000_RENO  = `${M}/fenetre-4000-reno.jpg`;
-const FEN_7000       = `${M}/fenetre-7000.jpeg`;
-const FEN_8000_NL    = `${M}/fenetre-8000-nl.jpeg`;
+const FEN_2000       = `${M}/fenetre-2000.webp`;
+const FEN_4000       = `${M}/fenetre-4000.webp`;
+const FEN_4000_MONO  = `${M}/fenetre-4000-mono.webp`;
+const FEN_4000_RENO  = `${M}/fenetre-4000-reno.webp`;
+const FEN_7000       = `${M}/fenetre-7000.webp`;
+const FEN_8000_NL    = `${M}/fenetre-8000-nl.webp`;
 // — Coulissants PVC
-const COL_MULTI      = `${M}/coulissant-multi-slide.png`;
-const COL_SMART      = `${M}/coulissant-smart-slide.jpeg`;
-const COL_LEVANT     = `${M}/coulissant-levant.png`;
-const COL_IDEAL4000  = `${M}/coulissant-ideal4000.jpg`;
+const COL_MULTI      = `${M}/coulissant-multi-slide.webp`;
+const COL_SMART      = `${M}/coulissant-smart-slide.webp`;
+const COL_LEVANT     = `${M}/coulissant-levant.webp`;
+const COL_IDEAL4000  = `${M}/coulissant-ideal4000.webp`;
 
-const ALU_CS77       = `${M}/alu-fen-produit.png`;   // fenêtre produit (contain)
-const ALU_CS77_TILT  = `${M}/alu-porte-produit.jpg`;  // porte scène (cover)
-const ALU_CS77_SLIDE = `${M}/alu-col-big-doors.jpg`;  // coulissant scène (cover)
+const ALU_CS77       = `${M}/alu-fen-produit.webp`;   // fenêtre produit (contain)
+const ALU_CS77_TILT  = `${M}/alu-porte-produit.webp`;  // porte scène (cover)
+const ALU_CS77_SLIDE = `${M}/alu-col-big-doors.webp`;  // coulissant scène (cover)
 
-const VOLET_MONO     = `${M}/volet-monoblock.jpeg`;
-const VOLET_APPLIQUE = `${M}/volet-monoblock.jpeg`;  // image applique indisponible sur serveur
-const VOLET_COFFRE   = `${M}/volet-coffre.jpeg`;
-const VOLET_LINTEAU  = `${M}/volet-demi-linteau.jpeg`;
+const VOLET_MONO     = `${M}/volet-monoblock.webp`;
+const VOLET_APPLIQUE = `${M}/volet-monoblock.webp`;  // image applique indisponible sur serveur
+const VOLET_COFFRE   = `${M}/volet-coffre.webp`;
+const VOLET_LINTEAU  = `${M}/volet-demi-linteau.webp`;
 
-const GUILLOTINE     = `${M}/guillotine.jpg`;
+const GUILLOTINE     = `${M}/guillotine.webp`;
 
-const GARAGE_SECT    = `${M}/garage-sectionnel.jpeg`;
-const GARAGE_ENROUL  = `${M}/garage-enroulable.jpeg`;
+const GARAGE_SECT    = `${M}/garage-sectionnel.webp`;
+const GARAGE_ENROUL  = `${M}/garage-enroulable.webp`;
 
-const MOUST_PLISSE   = `${M}/moustiquaire-plisse.jpeg`;
-const MOUST_STORE    = `${M}/moustiquaire-store.jpeg`;
+const MOUST_PLISSE   = `${M}/moustiquaire-plisse.webp`;
+const MOUST_STORE    = `${M}/moustiquaire-store.webp`;
 
-const VERRE_CLASSIQUE  = `${M}/verre-isicam.jpeg`;    // double vitrage
-const VERRE_FEUILLETE  = `${M}/verre-lamine.jpeg`;    // verre feuilleté
-const VERRE_TREMPE     = `${M}/verre-trempe.jpeg`;    // verre trempé
-const VERRE_SOLAIRE    = `${M}/verre-lowe.jpeg`;      // contrôle solaire / Low-E
-const VERRE_DECORATIF  = `${M}/verre-reflekte.jpeg`;  // réfléchissant / décoratif
-const VERRE_ANTI       = `${M}/solutions-verre.png`;  // acoustique / anti-effraction
+const VERRE_CLASSIQUE  = `${M}/verre-isicam.webp`;    // double vitrage
+const VERRE_FEUILLETE  = `${M}/verre-lamine.webp`;    // verre feuilleté
+const VERRE_TREMPE     = `${M}/verre-trempe.webp`;    // verre trempé
+const VERRE_SOLAIRE    = `${M}/verre-lowe.webp`;      // contrôle solaire / Low-E
+const VERRE_DECORATIF  = `${M}/verre-reflekte.webp`;  // réfléchissant / décoratif
+const VERRE_ANTI       = `${M}/solutions-verre.webp`;  // acoustique / anti-effraction
 
 // Portes d'entrée — 52 modèles avec images produit réelles
-// image N → entree-N.jpg, nom basé sur codes mikapen.net
+// image N → entree-N.webp, nom basé sur codes mikapen.net
 const DOOR_DATA = [
   { n:  1, code: '1210'  },
   { n:  2, code: '1351'  },
@@ -360,7 +361,7 @@ Le système répond aux normes européennes et a été testé pour la perméabil
     name: `Modèle ${code}`,
     mainCategory: 'portes-entree',
     subCategory: "Portes d'Entrée",
-    image: `${M}/entree-${n}.jpg`,
+    image: `${M}/entree-${n}.webp`,
     description: `Porte d'entrée ${code} — finition premium, serrure multi-points`,
     specs: { Modèle: code, Fermeture: 'Multi-points', Finition: 'Laquée' },
   })),
