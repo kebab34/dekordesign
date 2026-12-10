@@ -6,6 +6,7 @@ import { roomCategoriesData } from '../../data/content';
 import './Header.css';
 import logo from '../../image/logo2.png';
 import { realisations } from '../../data/realisations';
+import { company } from '../../config/company';
 
 const NavDropdown = ({ label, to, children }) => {
   const [open, setOpen] = useState(false);
@@ -275,6 +276,18 @@ const Header = () => {
           <Link to="/catalogues" className="mobile-link" onClick={closeMenu}>{t('nav.catalogues')}</Link>
           {realisations.length > 0 && <Link to="/realisations" className="mobile-link" onClick={closeMenu}>{t('nav.realizations')}</Link>}
           <Link to="/contact" className="mobile-link" onClick={closeMenu}>{t('nav.contact')}</Link>
+
+          {/* Accès direct au showroom : ce que cherche d'abord un visiteur sur téléphone */}
+          <div className="mobile-contact">
+            <a href={`tel:${company.phoneHref}`} className="mobile-contact-btn mobile-contact-call" onClick={closeMenu}>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>{t('nav.call')} · {company.phone}</span>
+            </a>
+            <a href={company.mapsUrl} target="_blank" rel="noopener noreferrer" className="mobile-contact-btn" onClick={closeMenu}>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>{t('nav.directions')}</span>
+            </a>
+          </div>
 
           <div className="mobile-lang">
             <LangSwitcher />

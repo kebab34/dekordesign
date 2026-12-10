@@ -350,8 +350,6 @@
 
 .mobile-lang {
   padding: 16px 20px;
-  border-top: 1px solid rgba(212, 175, 55, 0.15);
-  margin-top: 4px;
 }
 
 .mobile-lang .lang-switcher {
@@ -362,6 +360,38 @@
 
 .mobile-lang .lang-btn {
   font-size: 13px;
+}
+
+/* Appel + itinéraire en bas du menu mobile */
+.mobile-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px 20px 6px;
+  border-top: 1px solid rgba(212, 175, 55, 0.15);
+  margin-top: 4px;
+}
+
+.mobile-contact-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 16px;
+  border: 1px solid rgba(212, 175, 55, 0.5);
+  color: #d4af37;
+  text-decoration: none;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.mobile-contact-call {
+  background: #d4af37;
+  border-color: #d4af37;
+  color: #0a0a0a;
+  font-weight: 600;
 }
 
 /* ── Recherche ─────────────────────────────────────────────────────────────── */

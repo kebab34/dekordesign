@@ -28,6 +28,8 @@ const fr = {
     sunProtection: 'Protection Solaire',
     catalogues: 'CATALOGUES',
     realizations: 'RÉALISATIONS',
+    call: 'Appeler',
+    directions: 'Itinéraire',
     contact: 'CONTACT',
   },
 

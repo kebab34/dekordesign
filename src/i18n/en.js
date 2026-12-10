@@ -28,6 +28,8 @@ const en = {
     sunProtection: 'Sun Protection',
     catalogues: 'CATALOGUES',
     realizations: 'PROJECTS',
+    call: 'Call',
+    directions: 'Directions',
     contact: 'CONTACT',
   },
 
