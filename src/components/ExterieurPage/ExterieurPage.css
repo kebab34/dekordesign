@@ -303,5 +303,7 @@
   .ext-page { padding: 36px 15px 50px; }
   .ext-title { font-size: 26px; letter-spacing: 4px; }
   .ext-grid { grid-template-columns: 1fr; gap: 16px; }
-  .ext-cat-btn { padding: 12px 14px; font-size: 10px; }
+  /* Trois onglets seulement : ils tiennent dans l'écran, sans défilement */
+  .ext-cats { min-width: 0; }
+  .ext-cat-btn { flex: 1 1 auto; padding: 12px 6px; font-size: 10px; letter-spacing: 1px; }
 }

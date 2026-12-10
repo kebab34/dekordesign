@@ -369,3 +369,12 @@
   .men-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
   .men-cat-btn { padding: 12px 14px; font-size: 10px; }
 }
+
+/* Mobile : fondu au bord droit pour signaler que la rangée de catégories défile */
+@media (max-width: 768px) {
+  .men-cats-wrap {
+    -webkit-mask-image: linear-gradient(to right, #000 82%, transparent);
+    mask-image: linear-gradient(to right, #000 82%, transparent);
+  }
+  .men-cats { padding-right: 48px; }
+}
