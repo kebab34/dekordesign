@@ -1,4 +1,6 @@
 const M = '/images/menuiserie';
+// Vignette de 600 px (fichier <nom>-sm.webp à côté de chaque image) pour les cartes des listes
+export const menThumb = url => url.replace(/\.webp$/, '-sm.webp');
 
 // Real product images from mikapen.net (hosted locally to avoid hotlink block),
 // re-encoded as WebP: the originals carried a 1.8 MB CMYK print profile each

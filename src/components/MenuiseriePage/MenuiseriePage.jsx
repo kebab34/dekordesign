@@ -1,7 +1,7 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import SEO from '../SEO/SEO';
-import { menuiserieCategories, menuiserieProducts } from '../../data/menuiserieData';
+import { menuiserieCategories, menuiserieProducts, menThumb } from '../../data/menuiserieData';
 import './MenuiseriePage.css';
 import { PAGE_SEO } from '../../config/seoPages';
 import { useTranslation } from 'react-i18next';
@@ -175,7 +175,7 @@ const MenuiseriePage = () => {
           <Link key={product.id} to={`/menuiserie/${product.id}`} className="men-card">
             <div className={`men-img-wrapper ${product.cover ? 'men-img-wrapper--cover' : ''}`}>
               <img
-                src={product.image}
+                src={menThumb(product.image)}
                 alt={product.name}
                 className="men-img"
                 loading="lazy"

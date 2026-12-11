@@ -10,7 +10,7 @@ import { tamamlayiciData } from './tamamlayiciData.js';
 import { kobosData } from './kobosData.js';
 import { sopranoData } from './sopranoData.js';
 import { cuisineData } from './cuisineData.js';
-import { menuiserieProducts, menuiserieCategories } from './menuiserieData.js';
+import { menuiserieProducts, menuiserieCategories, menThumb } from './menuiserieData.js';
 import { exterieurProducts, exterieurCategories } from './exterieurData.js';
 import { aderkaData } from './aderkaData.js';
 
@@ -53,7 +53,7 @@ export const searchIndex = [
     'cuisine', p.colors, p.category)),
   ...menuiserieProducts.map(p => {
     const cat = menuiserieCategories.find(c => c.slug === p.mainCategory)?.name;
-    return entry('joinery', p.name, cat, `/menuiserie/${p.id}`, p.image, 'menuiserie', p.subCategory);
+    return entry('joinery', p.name, cat, `/menuiserie/${p.id}`, menThumb(p.image), 'menuiserie', p.subCategory);
   }),
   ...exterieurProducts.map(p => {
     const cat = exterieurCategories.find(c => c.slug === p.mainCategory)?.name;

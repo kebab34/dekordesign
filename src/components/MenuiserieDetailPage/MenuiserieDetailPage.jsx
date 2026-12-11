@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { menuiserieProducts, menuiserieCategories } from '../../data/menuiserieData';
+import { menuiserieProducts, menuiserieCategories, menThumb } from '../../data/menuiserieData';
 import './MenuiserieDetailPage.css';
 import { quoteUrl } from '../../config/company';
 import SEO from '../SEO/SEO';
@@ -144,7 +144,7 @@ const MenuiserieDetailPage = () => {
               <Link key={p.id} to={`/menuiserie/${p.id}`} className="mdet-similar-card">
                 <div className="mdet-similar-img-wrap">
                   <img
-                    src={p.image}
+                    src={menThumb(p.image)}
                     alt=""
                     className="mdet-similar-img"
                     loading="lazy"
