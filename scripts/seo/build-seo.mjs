@@ -6,7 +6,7 @@
  *     Facebook… sans exécuter le JavaScript)
  *     Le <div id="root"> reçoit aussi le contenu de la page en HTML (titre, description, fil d'Ariane,
  *     liens vers les produits) : lisible par les robots sans JavaScript, remplacé par React au chargement
- *  3. Génère build/sitemap.xml avec toutes ces pages
+ *  3. Génère build/sitemap.xml avec toutes ces pages, datées (<lastmod>) d'après build/seo-lastmod.json
  *
  * Avec `--fingerprints <fichier.json>` : écrit seulement l'empreinte du contenu de chaque page (sans build
  * préalable), utilisée par scripts/seo/indexnow.mjs pour ne signaler aux moteurs que les pages modifiées.
@@ -243,13 +243,14 @@ const bodyFor = page => {
 };
 
 // Empreinte du contenu propre à chaque page (balises SEO + contenu pré-généré), indépendante des fichiers JS du build
+const fingerprint = page => crypto.createHash('sha1').update(headFor(page) + bodyFor(page)).digest('hex').slice(0, 16);
 const fingerprintsArg = process.argv.indexOf('--fingerprints');
 if (fingerprintsArg !== -1) {
   const out = process.argv[fingerprintsArg + 1];
   if (!out) throw new Error('Usage : build-seo.mjs --fingerprints <fichier.json>');
   const fingerprints = Object.fromEntries(unique.map(page => [
     `${SITE_URL}${page.canonical}`,
-    crypto.createHash('sha1').update(headFor(page) + bodyFor(page)).digest('hex').slice(0, 16),
+    fingerprint(page),
   ]));
   fs.mkdirSync(path.dirname(path.resolve(out)), { recursive: true });
   fs.writeFileSync(out, JSON.stringify(fingerprints, null, 1));
@@ -380,13 +381,35 @@ fs.mkdirSync(path.join(BUILD, 'recherche'), { recursive: true });
 fs.writeFileSync(path.join(BUILD, 'recherche', 'index.html'), noindexPage('Recherche', ''));
 
 // ── 3. Sitemap ─────────────────────────────────────────────────────────────────
-// Sans <lastmod> : une date identique pour toutes les pages à chaque build serait fausse, et Google
-// ignore les dates qu'il juge peu fiables. Les pages modifiées sont signalées par IndexNow.
+// <lastmod> n'a de valeur que s'il est exact (Google ignore les dates peu fiables) : chaque mise en
+// ligne publie seo-lastmod.json (empreinte et date de chaque page) ; le build suivant le relit sur le
+// site en ligne et ne change la date que des pages dont l'empreinte a changé (ou des pages nouvelles).
+// Date inconnue (premier passage, site injoignable) : pas de <lastmod> pour la page, comme avant.
+const LASTMOD_FILE = 'seo-lastmod.json';
+const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris' }).format(new Date()); // AAAA-MM-JJ
+let previous = null; // null : état précédent inconnu
+try {
+  const res = await fetch(`${SITE_URL}/${LASTMOD_FILE}`, { signal: AbortSignal.timeout(15000) });
+  if (res.ok) previous = await res.json();
+  else console.warn(`SEO : ${LASTMOD_FILE} absent du site en ligne (${res.status}) — dates inconnues pour ce build`);
+} catch (e) {
+  console.warn(`SEO : ${LASTMOD_FILE} illisible sur le site en ligne (${e.message}) — dates inconnues pour ce build`);
+}
+const lastmod = Object.fromEntries(unique.map(p => {
+  const url = SITE_URL + p.canonical, fp = fingerprint(p), prev = previous?.[url];
+  return [url, { fp, date: !previous ? null : !prev ? today : prev.fp === fp ? prev.date : today }];
+}));
+fs.writeFileSync(path.join(BUILD, LASTMOD_FILE), JSON.stringify(lastmod));
+const dated = Object.values(lastmod).filter(v => v.date).length;
+
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${unique.map(p => `  <url><loc>${esc(SITE_URL + p.canonical)}</loc><priority>${p.priority.toFixed(1)}</priority></url>`).join('\n')}
+${unique.map(p => {
+  const { date } = lastmod[SITE_URL + p.canonical];
+  return `  <url><loc>${esc(SITE_URL + p.canonical)}</loc>${date ? `<lastmod>${date}</lastmod>` : ''}<priority>${p.priority.toFixed(1)}</priority></url>`;
+}).join('\n')}
 </urlset>
 `;
 fs.writeFileSync(path.join(BUILD, 'sitemap.xml'), sitemap);
 
-console.log(`SEO : ${written} pages pré-générées, sitemap de ${unique.length} URLs`);
+console.log(`SEO : ${written} pages pré-générées, sitemap de ${unique.length} URLs (${dated} datées)`);
