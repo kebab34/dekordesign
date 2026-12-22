@@ -37,8 +37,21 @@ export const collectionSeo = (product, collData) => {
   };
 };
 
+// Le libellé (« Plaque de commande, noir mat ») distingue les déclinaisons d'une même série
+const bienVariant = p => p.fullName.split(' - ').slice(1).join(' - ');
+
+const bienBaseTitle = p => `${p.name} — ${bienVariant(p) || p.category}`;
+// Déclinaisons au libellé identique (tailles, finitions) : le titre précise la première caractéristique qui les distingue
+const bienTitle = (catalog, p) => {
+  const base = bienBaseTitle(p);
+  const twins = catalog.data.filter(o => o !== p && bienBaseTitle(o) === base);
+  if (!twins.length) return base;
+  const key = ['Dimensions', 'Couleur', 'Référence'].find(k => p.specs?.[k] && !p.specs[k].includes('(') && twins.every(o => o.specs?.[k] !== p.specs[k]));
+  return key ? `${base} (${p.specs[key]})` : base;
+};
+
 export const bienProductSeo = (catalog, p) => ({
-  title: `${p.name} — ${p.category}`,
+  title: bienTitle(catalog, p),
   description: `${p.fullName} — ${catalog.description}`,
   canonical: `${catalog.basePath}/${p.id}`,
   image: p.image,

@@ -5,7 +5,7 @@ export const armaturlerData = [
   {
     "id": 1,
     "name": "Claire",
-    "fullName": "Claire - Lavabo Bataryası Kısa",
+    "fullName": "Claire - Mitigeur lavabo bec court",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11051101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/claire-lavabo-bataryasi-kisa-bl11051101",
@@ -23,7 +23,7 @@ export const armaturlerData = [
   {
     "id": 2,
     "name": "Claire",
-    "fullName": "Claire - Kumandalı Lavabo Bataryası Kısa",
+    "fullName": "Claire - Mitigeur lavabo avec vidage, bec court",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl71051105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/claire-kumandali-lavabo-bataryasi-kisa-bl71051105",
@@ -41,7 +41,7 @@ export const armaturlerData = [
   {
     "id": 3,
     "name": "Claire",
-    "fullName": "Claire - Lavabo Bataryası Uzun",
+    "fullName": "Claire - Mitigeur lavabo bec long",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11051110.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/claire-lavabo-bataryasi-uzun-bl11051110",
@@ -59,7 +59,7 @@ export const armaturlerData = [
   {
     "id": 4,
     "name": "Claire",
-    "fullName": "Claire - Lavabo Bataryası Kumandalı Uzun",
+    "fullName": "Claire - Mitigeur lavabo avec vidage, bec long",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl71051111.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/claire-lavabo-bataryasi-kumandali-uzun-bl71051111",
@@ -77,7 +77,7 @@ export const armaturlerData = [
   {
     "id": 5,
     "name": "Claire",
-    "fullName": "Claire - Banyo Bataryası",
+    "fullName": "Claire - Mitigeur bain-douche",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01051102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/claire-banyo-bataryasi-bb01051102",
@@ -94,7 +94,7 @@ export const armaturlerData = [
   {
     "id": 6,
     "name": "Claire",
-    "fullName": "Claire - Kuğu Borulu Eviye Bataryası",
+    "fullName": "Claire - Mitigeur évier bec col de cygne",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11051108.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/claire-kugu-borulu-eviye-bataryasi-be11051108",
@@ -112,7 +112,7 @@ export const armaturlerData = [
   {
     "id": 7,
     "name": "Claire",
-    "fullName": "Claire - Kuğu Borulu Lavabo Bataryası",
+    "fullName": "Claire - Mitigeur lavabo bec col de cygne",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl31051109.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/claire-kugu-borulu-lavabo-bataryasi-bl31051109",
@@ -130,7 +130,7 @@ export const armaturlerData = [
   {
     "id": 8,
     "name": "Claire",
-    "fullName": "Claire - U Borulu Eviye Bataryası",
+    "fullName": "Claire - Mitigeur évier bec en U",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11051103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/claire-u-borulu-eviye-bataryasi-be11051103",
@@ -148,7 +148,7 @@ export const armaturlerData = [
   {
     "id": 9,
     "name": "Claire",
-    "fullName": "Claire - U Borulu Lavabo Bataryası",
+    "fullName": "Claire - Mitigeur lavabo bec en U",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl31051104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/claire-u-borulu-lavabo-bataryasi-bl31051104",
@@ -166,7 +166,7 @@ export const armaturlerData = [
   {
     "id": 10,
     "name": "Claire",
-    "fullName": "Claire - Bide Bataryası",
+    "fullName": "Claire - Mitigeur bidet",
     "category": "Robinets bidet",
     "image": `${ASSET_BASE}/ext/bienseramik/bc11051106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/claire-bide-bataryasi-bc11051106",
@@ -184,7 +184,7 @@ export const armaturlerData = [
   {
     "id": 11,
     "name": "Claire",
-    "fullName": "Claire - Duş Bataryası",
+    "fullName": "Claire - Mitigeur douche",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb11051107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/claire-dus-bataryasi-bb11051107",
@@ -200,7 +200,7 @@ export const armaturlerData = [
   {
     "id": 12,
     "name": "Jenny",
-    "fullName": "Jenny - Lavabo Bataryası",
+    "fullName": "Jenny - Mitigeur lavabo",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11050101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/jenny-lavabo-bataryasi-bl11050101",
@@ -218,7 +218,7 @@ export const armaturlerData = [
   {
     "id": 13,
     "name": "Jenny",
-    "fullName": "Jenny - Kumandalı Lavabo Bataryası",
+    "fullName": "Jenny - Mitigeur lavabo avec vidage",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl71050109.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/jenny-kumandali-lavabo-bataryasi-bl71050109",
@@ -236,7 +236,7 @@ export const armaturlerData = [
   {
     "id": 14,
     "name": "Jenny",
-    "fullName": "Jenny - Banyo Bataryası",
+    "fullName": "Jenny - Mitigeur bain-douche",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01050106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/jenny-banyo-bataryasi-bb01050106",
@@ -253,7 +253,7 @@ export const armaturlerData = [
   {
     "id": 15,
     "name": "Jenny",
-    "fullName": "Jenny - U Borulu Eviye Bataryası",
+    "fullName": "Jenny - Mitigeur évier bec en U",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11050103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/jenny-u-borulu-eviye-bataryasi-be11050103",
@@ -271,7 +271,7 @@ export const armaturlerData = [
   {
     "id": 16,
     "name": "Jenny",
-    "fullName": "Jenny - U Borulu Lavabo Bataryası",
+    "fullName": "Jenny - Mitigeur lavabo bec en U",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl31050104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/jenny-u-borulu-lavabo-bataryasi-bl31050104",
@@ -289,7 +289,7 @@ export const armaturlerData = [
   {
     "id": 17,
     "name": "Jenny",
-    "fullName": "Jenny - U Borulu Round Eviye Bataryası",
+    "fullName": "Jenny - Mitigeur évier bec en U, rond",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11050105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/jenny-u-borulu-round-eviye-bataryasi-be11050105",
@@ -307,7 +307,7 @@ export const armaturlerData = [
   {
     "id": 18,
     "name": "Jenny",
-    "fullName": "Jenny - Bide Bataryası",
+    "fullName": "Jenny - Mitigeur bidet",
     "category": "Robinets bidet",
     "image": `${ASSET_BASE}/ext/bienseramik/bc11050107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/jenny-bide-bataryasi-bc11050107",
@@ -325,7 +325,7 @@ export const armaturlerData = [
   {
     "id": 19,
     "name": "Jenny",
-    "fullName": "Jenny - Duş Bataryası",
+    "fullName": "Jenny - Mitigeur douche",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb11050108.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/jenny-dus-bataryasi-bb11050108",
@@ -341,7 +341,7 @@ export const armaturlerData = [
   {
     "id": 20,
     "name": "Leo",
-    "fullName": "Leo - Lavabo Bataryası",
+    "fullName": "Leo - Mitigeur lavabo",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11061101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/leo-lavabo-bataryasi-bl11061101",
@@ -359,7 +359,7 @@ export const armaturlerData = [
   {
     "id": 21,
     "name": "Leo",
-    "fullName": "Leo - Kumandalı Lavabo Bataryası",
+    "fullName": "Leo - Mitigeur lavabo avec vidage",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl71061108.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/leo-kumandali-lavabo-bataryasi-bl71061108",
@@ -377,7 +377,7 @@ export const armaturlerData = [
   {
     "id": 22,
     "name": "Leo",
-    "fullName": "Leo - Banyo Bataryası",
+    "fullName": "Leo - Mitigeur bain-douche",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01061102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/leo-banyo-bataryasi-bb01061102",
@@ -394,7 +394,7 @@ export const armaturlerData = [
   {
     "id": 23,
     "name": "Leo",
-    "fullName": "Leo - Kısa Konik Eviye Bataryası",
+    "fullName": "Leo - Mitigeur évier conique bas",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11061103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/leo-kisa-konik-eviye-bataryasi-be11061103",
@@ -412,7 +412,7 @@ export const armaturlerData = [
   {
     "id": 24,
     "name": "Leo",
-    "fullName": "Leo - Kısa Konik Lavabo Bataryası",
+    "fullName": "Leo - Mitigeur lavabo conique bas",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl31061104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/leo-kisa-konik-lavabo-bataryasi-bl31061104",
@@ -430,7 +430,7 @@ export const armaturlerData = [
   {
     "id": 25,
     "name": "Leo",
-    "fullName": "Leo - Round Eviye Bataryası",
+    "fullName": "Leo - Mitigeur évier rond",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11061105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/leo-round-eviye-bataryasi-be11061105",
@@ -448,7 +448,7 @@ export const armaturlerData = [
   {
     "id": 26,
     "name": "Leo",
-    "fullName": "Leo - Bide Bataryası",
+    "fullName": "Leo - Mitigeur bidet",
     "category": "Robinets bidet",
     "image": `${ASSET_BASE}/ext/bienseramik/bc11061106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/leo-bide-bataryasi-bc11061106",
@@ -466,7 +466,7 @@ export const armaturlerData = [
   {
     "id": 27,
     "name": "Leo",
-    "fullName": "Leo - Duş Bataryası",
+    "fullName": "Leo - Mitigeur douche",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb11061107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/leo-dus-bataryasi-bb11061107",
@@ -482,7 +482,7 @@ export const armaturlerData = [
   {
     "id": 28,
     "name": "Leo",
-    "fullName": "Leo - Lavabo Bataryası Mat Siyah",
+    "fullName": "Leo - Mitigeur lavabo, noir mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11061514.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/leo-lavabo-bataryasi-mat-siyah-bl11061514",
@@ -500,7 +500,7 @@ export const armaturlerData = [
   {
     "id": 29,
     "name": "Leo",
-    "fullName": "Leo - Banyo Bataryası Mat Siyah",
+    "fullName": "Leo - Mitigeur bain-douche, noir mat",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01061515.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/leo-banyo-bataryasi-mat-siyah-bb01061515",
@@ -517,7 +517,7 @@ export const armaturlerData = [
   {
     "id": 30,
     "name": "Leo",
-    "fullName": "Leo - Kısa Konik Eviye Bataryası Mat Siyah",
+    "fullName": "Leo - Mitigeur évier conique bas, noir mat",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11061516.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/leo-kisa-konik-eviye-bataryasi-mat-siyah-be11061516",
@@ -535,7 +535,7 @@ export const armaturlerData = [
   {
     "id": 31,
     "name": "Leo",
-    "fullName": "Leo - Kısa Konik Lavabo Bataryası Mat Siyah",
+    "fullName": "Leo - Mitigeur lavabo conique bas, noir mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl31061517.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/leo-kisa-konik-lavabo-bataryasi-mat-siyah-bl31061517",
@@ -553,7 +553,7 @@ export const armaturlerData = [
   {
     "id": 32,
     "name": "Leo",
-    "fullName": "Leo - Round Eviye Bataryası Mat Siyah",
+    "fullName": "Leo - Mitigeur évier rond, noir mat",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11061518.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/leo-round-eviye-bataryasi-mat-siyah-be11061518",
@@ -571,7 +571,7 @@ export const armaturlerData = [
   {
     "id": 33,
     "name": "Monet",
-    "fullName": "Monet - Lavabo Bataryası",
+    "fullName": "Monet - Mitigeur lavabo",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11076101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/monet-lavabo-bataryasi-bl11076101",
@@ -589,7 +589,7 @@ export const armaturlerData = [
   {
     "id": 34,
     "name": "Monet",
-    "fullName": "Monet - Banyo Bataryası",
+    "fullName": "Monet - Mitigeur bain-douche",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01076102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/monet-banyo-bataryasi-bb01076102",
@@ -606,7 +606,7 @@ export const armaturlerData = [
   {
     "id": 35,
     "name": "Monet",
-    "fullName": "Monet - Eviye Bataryası",
+    "fullName": "Monet - Mitigeur évier",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11076103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/monet-eviye-bataryasi-be11076103",
@@ -624,7 +624,7 @@ export const armaturlerData = [
   {
     "id": 36,
     "name": "Monet",
-    "fullName": "Monet - Kuğu Borulu Lavabo Bataryası",
+    "fullName": "Monet - Mitigeur lavabo bec col de cygne",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl31076104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/monet-kugu-borulu-lavabo-bataryasi-bl31076104",
@@ -642,7 +642,7 @@ export const armaturlerData = [
   {
     "id": 37,
     "name": "Capri",
-    "fullName": "Capri - Lavabo Bataryası Uzun",
+    "fullName": "Capri - Mitigeur lavabo bec long",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11042111.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/capri-lavabo-bataryasi-uzun-bl11042111",
@@ -660,7 +660,7 @@ export const armaturlerData = [
   {
     "id": 38,
     "name": "Capri",
-    "fullName": "Capri - Kumandalı Lavabo Bataryası Uzun",
+    "fullName": "Capri - Mitigeur lavabo avec vidage, bec long",
     "category": "Robinets lavabo",
     "image": "https://bienseramik.b-cdn.net/uploads/BL71042112.png?width=800&height=800",
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/capri-kumandali-lavabo-bataryasi-uzun-bl71042112",
@@ -678,7 +678,7 @@ export const armaturlerData = [
   {
     "id": 39,
     "name": "Capri",
-    "fullName": "Capri - Banyo Bataryası",
+    "fullName": "Capri - Mitigeur bain-douche",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01042102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/capri-banyo-bataryasi-bb01042102",
@@ -695,7 +695,7 @@ export const armaturlerData = [
   {
     "id": 40,
     "name": "Capri",
-    "fullName": "Capri - U Borulu Round Lavabo Bataryası",
+    "fullName": "Capri - Mitigeur lavabo bec en U, rond",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl31042104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/capri-u-borulu-round-lavabo-bataryasi-bl31042104",
@@ -713,7 +713,7 @@ export const armaturlerData = [
   {
     "id": 41,
     "name": "Capri",
-    "fullName": "Capri - U Borulu Round Eviye Bataryası",
+    "fullName": "Capri - Mitigeur évier bec en U, rond",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11042105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/capri-u-borulu-round-eviye-bataryasi-be11042105",
@@ -731,7 +731,7 @@ export const armaturlerData = [
   {
     "id": 42,
     "name": "Capri",
-    "fullName": "Capri - U Borulu Konik Eviye Bataryası",
+    "fullName": "Capri - Mitigeur évier conique bec en U",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11042106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/capri-u-borulu-konik-eviye-bataryasi-be11042106",
@@ -749,7 +749,7 @@ export const armaturlerData = [
   {
     "id": 43,
     "name": "Capri",
-    "fullName": "Capri - U Borulu Konik Lavabo Bataryası",
+    "fullName": "Capri - Mitigeur lavabo conique bec en U",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl31042107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/capri-u-borulu-konik-lavabo-bataryasi-bl31042107",
@@ -767,7 +767,7 @@ export const armaturlerData = [
   {
     "id": 44,
     "name": "Capri",
-    "fullName": "Capri - Bide Bataryası",
+    "fullName": "Capri - Mitigeur bidet",
     "category": "Robinets bidet",
     "image": `${ASSET_BASE}/ext/bienseramik/bc11042108.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/capri-bide-bataryasi-bc11042108",
@@ -785,7 +785,7 @@ export const armaturlerData = [
   {
     "id": 45,
     "name": "Capri",
-    "fullName": "Capri - Duş Bataryası",
+    "fullName": "Capri - Mitigeur douche",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb11042109.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/capri-dus-bataryasi-bb11042109",
@@ -801,7 +801,7 @@ export const armaturlerData = [
   {
     "id": 46,
     "name": "Goya",
-    "fullName": "Goya - Lavabo Bataryası Uzun",
+    "fullName": "Goya - Mitigeur lavabo bec long",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11062107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/goya-lavabo-bataryasi-uzun-bl11062107",
@@ -819,7 +819,7 @@ export const armaturlerData = [
   {
     "id": 47,
     "name": "Goya",
-    "fullName": "Goya - Kumandalı Lavabo Bataryası Uzun",
+    "fullName": "Goya - Mitigeur lavabo avec vidage, bec long",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl71062108.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/goya-kumandali-lavabo-bataryasi-uzun-bl71062108",
@@ -837,7 +837,7 @@ export const armaturlerData = [
   {
     "id": 48,
     "name": "Goya",
-    "fullName": "Goya - Banyo Bataryası",
+    "fullName": "Goya - Mitigeur bain-douche",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01062102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/goya-banyo-bataryasi-bb01062102",
@@ -854,7 +854,7 @@ export const armaturlerData = [
   {
     "id": 49,
     "name": "Goya",
-    "fullName": "Goya - U Borulu Eviye Bataryası",
+    "fullName": "Goya - Mitigeur évier bec en U",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11062103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/goya-u-borulu-eviye-bataryasi-be11062103",
@@ -872,7 +872,7 @@ export const armaturlerData = [
   {
     "id": 50,
     "name": "Goya",
-    "fullName": "Goya - U Borulu Lavabo Bataryası",
+    "fullName": "Goya - Mitigeur lavabo bec en U",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl31062104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/goya-u-borulu-lavabo-bataryasi-bl31062104",
@@ -890,7 +890,7 @@ export const armaturlerData = [
   {
     "id": 51,
     "name": "Goya",
-    "fullName": "Goya - Square U Borulu Eviye Bataryası",
+    "fullName": "Goya - Mitigeur évier bec en U, carré",
     "category": "Robinets évier",
     "image": "https://www.bienseramik.com.tr/cms/phpThumb.php?src=",
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/goya-square-u-borulu-eviye-bataryasi-be11062105",
@@ -908,7 +908,7 @@ export const armaturlerData = [
   {
     "id": 52,
     "name": "Ferra",
-    "fullName": "Ferra - Lavabo Bataryası",
+    "fullName": "Ferra - Mitigeur lavabo",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11058101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-lavabo-bataryasi-bl11058101",
@@ -926,7 +926,7 @@ export const armaturlerData = [
   {
     "id": 53,
     "name": "Ferra",
-    "fullName": "Ferra - Kumandalı Lavabo Bataryası",
+    "fullName": "Ferra - Mitigeur lavabo avec vidage",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl71058112.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-kumandali-lavabo-bataryasi-bl71058112",
@@ -944,7 +944,7 @@ export const armaturlerData = [
   {
     "id": 54,
     "name": "Ferra",
-    "fullName": "Ferra - Banyo Bataryası",
+    "fullName": "Ferra - Mitigeur bain-douche",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01058102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-banyo-bataryasi-bb01058102",
@@ -961,7 +961,7 @@ export const armaturlerData = [
   {
     "id": 55,
     "name": "Ferra",
-    "fullName": "Ferra - Eviye Bataryası",
+    "fullName": "Ferra - Mitigeur évier",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11058103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-eviye-bataryasi-be11058103",
@@ -979,7 +979,7 @@ export const armaturlerData = [
   {
     "id": 56,
     "name": "Ferra",
-    "fullName": "Ferra - Kuğu Borulu Lavabo Bataryası",
+    "fullName": "Ferra - Mitigeur lavabo bec col de cygne",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl31058104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-kugu-borulu-lavabo-bataryasi-bl31058104",
@@ -997,7 +997,7 @@ export const armaturlerData = [
   {
     "id": 57,
     "name": "Ferra",
-    "fullName": "Ferra - Eviye Bataryası",
+    "fullName": "Ferra - Mitigeur évier",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11058108.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-eviye-bataryasi-be11058108",
@@ -1015,7 +1015,7 @@ export const armaturlerData = [
   {
     "id": 58,
     "name": "Ferra",
-    "fullName": "Ferra - Kuğu Borulu Lavabo Bataryası",
+    "fullName": "Ferra - Mitigeur lavabo bec col de cygne",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl31058109.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-kugu-borulu-lavabo-bataryasi-bl31058109",
@@ -1033,7 +1033,7 @@ export const armaturlerData = [
   {
     "id": 59,
     "name": "Ferra",
-    "fullName": "Ferra - Round L Borulu Mafsallı Eviye Bataryası",
+    "fullName": "Ferra - Mitigeur évier bec en L articulé, rond",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11058117.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-round-l-borulu-mafsalli-eviye-bataryasi-be11058117",
@@ -1051,7 +1051,7 @@ export const armaturlerData = [
   {
     "id": 60,
     "name": "Ferra",
-    "fullName": "Ferra - Yüksek Tip Lavabo Bataryası Krom",
+    "fullName": "Ferra - Mitigeur lavabo surélevé, chrome",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21058105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-yuksek-tip-lavabo-bataryasi-krom-bl21058105",
@@ -1069,7 +1069,7 @@ export const armaturlerData = [
   {
     "id": 61,
     "name": "Ferra",
-    "fullName": "Ferra - Yüksek Tip Lavabo Bataryası Altın",
+    "fullName": "Ferra - Mitigeur lavabo surélevé, or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21058306.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-yuksek-tip-lavabo-bataryasi-altin-bl21058306",
@@ -1087,7 +1087,7 @@ export const armaturlerData = [
   {
     "id": 62,
     "name": "Ferra",
-    "fullName": "Ferra - Yüskek Tip Lavabo Bataryası Rose Gold",
+    "fullName": "Ferra - Mitigeur lavabo surélevé, rose gold",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21058207.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-yuskek-tip-lavabo-bataryasi-rose-gold-bl21058207",
@@ -1105,7 +1105,7 @@ export const armaturlerData = [
   {
     "id": 63,
     "name": "Ferra",
-    "fullName": "Ferra - Yüskek Tip Lavabo Bataryası Mat Siyah-Krom",
+    "fullName": "Ferra - Mitigeur lavabo surélevé, noir mat et chrome",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21058536.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-yuskek-tip-lavabo-bataryasi-mat-siyah-krom-bl21058536",
@@ -1123,7 +1123,7 @@ export const armaturlerData = [
   {
     "id": 64,
     "name": "Ferra",
-    "fullName": "Ferra - Lavabo Bataryası Özel İhtiyaçlar İçin",
+    "fullName": "Ferra - Mitigeur lavabo PMR",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11058114.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-lavabo-bataryasi-ozel-ihtiyaclar-icin-bl11058114",
@@ -1141,7 +1141,7 @@ export const armaturlerData = [
   {
     "id": 65,
     "name": "Ferra",
-    "fullName": "Ferra - Banyo Bataryası Özel İhtiyaçlar İçin",
+    "fullName": "Ferra - Mitigeur bain-douche PMR",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01058115.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-banyo-bataryasi-ozel-ihtiyaclar-icin-bb01058115",
@@ -1158,7 +1158,7 @@ export const armaturlerData = [
   {
     "id": 66,
     "name": "Ferra",
-    "fullName": "Ferra - Küvet Doldurucu ve Abdest Bataryası",
+    "fullName": "Ferra - Mitigeur remplisseur de baignoire et ablutions",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01058116.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-kuvet-doldurucu-ve-abdest-bataryasi-bb01058116",
@@ -1175,7 +1175,7 @@ export const armaturlerData = [
   {
     "id": 67,
     "name": "Ferra",
-    "fullName": "Ferra - Bide Bataryası",
+    "fullName": "Ferra - Mitigeur bidet",
     "category": "Robinets bidet",
     "image": `${ASSET_BASE}/ext/bienseramik/bc11058110.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-bide-bataryasi-bc11058110",
@@ -1193,7 +1193,7 @@ export const armaturlerData = [
   {
     "id": 68,
     "name": "Ferra",
-    "fullName": "Ferra - Duş Bataryası",
+    "fullName": "Ferra - Mitigeur douche",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb11058111.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ferra-dus-bataryasi-bb11058111",
@@ -1209,7 +1209,7 @@ export const armaturlerData = [
   {
     "id": 69,
     "name": "Salvo",
-    "fullName": "Salvo - Lavabo Bataryası",
+    "fullName": "Salvo - Mitigeur lavabo",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11044101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-lavabo-bataryasi-bl11044101",
@@ -1227,7 +1227,7 @@ export const armaturlerData = [
   {
     "id": 70,
     "name": "Salvo",
-    "fullName": "Salvo - Kumandalı Lavabo Bataryası",
+    "fullName": "Salvo - Mitigeur lavabo avec vidage",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl71044108.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-kumandali-lavabo-bataryasi-bl71044108",
@@ -1245,7 +1245,7 @@ export const armaturlerData = [
   {
     "id": 71,
     "name": "Salvo",
-    "fullName": "Salvo - Banyo Bataryası",
+    "fullName": "Salvo - Mitigeur bain-douche",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01044102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-banyo-bataryasi-bb01044102",
@@ -1262,7 +1262,7 @@ export const armaturlerData = [
   {
     "id": 72,
     "name": "Salvo",
-    "fullName": "Salvo - Eviye Bataryası",
+    "fullName": "Salvo - Mitigeur évier",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11044103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-eviye-bataryasi-be11044103",
@@ -1280,7 +1280,7 @@ export const armaturlerData = [
   {
     "id": 73,
     "name": "Salvo",
-    "fullName": "Salvo - Kuğu Borulu Lavabo Bataryası",
+    "fullName": "Salvo - Mitigeur lavabo bec col de cygne",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl31044105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-kugu-borulu-lavabo-bataryasi-bl31044105",
@@ -1298,7 +1298,7 @@ export const armaturlerData = [
   {
     "id": 74,
     "name": "Salvo",
-    "fullName": "Salvo - L Profil Borulu Eviye Bataryası",
+    "fullName": "Salvo - Mitigeur évier bec profilé en L",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11044104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-l-profil-borulu-eviye-bataryasi-be11044104",
@@ -1316,7 +1316,7 @@ export const armaturlerData = [
   {
     "id": 75,
     "name": "Salvo",
-    "fullName": "Salvo - Yüksek Tip Lavabo Bataryası Krom",
+    "fullName": "Salvo - Mitigeur lavabo surélevé, chrome",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21044123.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-yuksek-tip-lavabo-bataryasi-krom-bl21044123",
@@ -1334,7 +1334,7 @@ export const armaturlerData = [
   {
     "id": 76,
     "name": "Salvo",
-    "fullName": "Salvo - Orta Boy Yüksek Tip Lavabo Bataryası Krom",
+    "fullName": "Salvo - Mitigeur lavabo mi-haut, chrome",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21044127.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-orta-boy-yuksek-tip-lavabo-bataryasi-krom-bl21044127",
@@ -1352,7 +1352,7 @@ export const armaturlerData = [
   {
     "id": 77,
     "name": "Salvo",
-    "fullName": "Salvo - Döküm Çıkış Uçlu Eviye Bataryası - Krom",
+    "fullName": "Salvo - Mitigeur évier bec moulé, chrome",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11044131.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-dokum-cikis-uclu-eviye-bataryasi-krom-be11044131",
@@ -1370,7 +1370,7 @@ export const armaturlerData = [
   {
     "id": 78,
     "name": "Salvo",
-    "fullName": "Salvo - Bide Bataryası",
+    "fullName": "Salvo - Mitigeur bidet",
     "category": "Robinets bidet",
     "image": `${ASSET_BASE}/ext/bienseramik/bc11044106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-bide-bataryasi-bc11044106",
@@ -1388,7 +1388,7 @@ export const armaturlerData = [
   {
     "id": 79,
     "name": "Salvo",
-    "fullName": "Salvo - Duş Bataryası",
+    "fullName": "Salvo - Mitigeur douche",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb11044107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-dus-bataryasi-bb11044107",
@@ -1404,7 +1404,7 @@ export const armaturlerData = [
   {
     "id": 80,
     "name": "Salvo",
-    "fullName": "Salvo - Lavabo Bataryası Altın",
+    "fullName": "Salvo - Mitigeur lavabo, or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11044318.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-lavabo-bataryasi-altin-bl11044318",
@@ -1422,7 +1422,7 @@ export const armaturlerData = [
   {
     "id": 81,
     "name": "Salvo",
-    "fullName": "Salvo - Banyo Bataryası Altın",
+    "fullName": "Salvo - Mitigeur bain-douche, or",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01044319.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-banyo-bataryasi-altin-bb01044319",
@@ -1439,7 +1439,7 @@ export const armaturlerData = [
   {
     "id": 82,
     "name": "Salvo",
-    "fullName": "Salvo - Eviye Bataryası Altın",
+    "fullName": "Salvo - Mitigeur évier, or",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11044320.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-eviye-bataryasi-altin-be11044320",
@@ -1457,7 +1457,7 @@ export const armaturlerData = [
   {
     "id": 83,
     "name": "Salvo",
-    "fullName": "Salvo - Kuğu Borulu Lavabo Bataryası Altın",
+    "fullName": "Salvo - Mitigeur lavabo bec col de cygne, or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl31044321.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-kugu-borulu-lavabo-bataryasi-altin-bl31044321",
@@ -1475,7 +1475,7 @@ export const armaturlerData = [
   {
     "id": 84,
     "name": "Salvo",
-    "fullName": "Salvo - Yüksek Tip Lavabo Bataryası Altın",
+    "fullName": "Salvo - Mitigeur lavabo surélevé, or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21044326.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-yuksek-tip-lavabo-bataryasi-altin-bl21044326",
@@ -1493,7 +1493,7 @@ export const armaturlerData = [
   {
     "id": 85,
     "name": "Salvo",
-    "fullName": "Salvo - Orta Boy Yüksek Tip Lavabo Bataryası Altın",
+    "fullName": "Salvo - Mitigeur lavabo mi-haut, or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21044330.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-orta-boy-yuksek-tip-lavabo-bataryasi-altin-bl21044330",
@@ -1511,7 +1511,7 @@ export const armaturlerData = [
   {
     "id": 86,
     "name": "Salvo",
-    "fullName": "Salvo - Döküm Çıkış Uçlu Eviye Bataryası Altın",
+    "fullName": "Salvo - Mitigeur évier bec moulé, or",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11044334.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-dokum-cikis-uclu-eviye-bataryasi-altin-be11044334",
@@ -1529,7 +1529,7 @@ export const armaturlerData = [
   {
     "id": 87,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Lavabo Bataryası Krom-Rose Gold",
+    "fullName": "Salvo Plus Colours - Mitigeur lavabo, chrome et rose gold",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11065401.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-lavabo-bataryasi-krom-rose-gold-bl11065401",
@@ -1547,7 +1547,7 @@ export const armaturlerData = [
   {
     "id": 88,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Banyo Bataryası Krom-Rose Gold",
+    "fullName": "Salvo Plus Colours - Mitigeur bain-douche, chrome et rose gold",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01065402.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-banyo-bataryasi-krom-rose-gold-bb01065402",
@@ -1564,7 +1564,7 @@ export const armaturlerData = [
   {
     "id": 89,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Döküm Çıkış Uçlu Eviye Bataryası Krom-Rose Gold",
+    "fullName": "Salvo Plus Colours - Mitigeur évier bec moulé, chrome et rose gold",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11065403.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-dokum-cikis-uclu-eviye-bataryasi-krom-rose-gold-be11065403",
@@ -1582,7 +1582,7 @@ export const armaturlerData = [
   {
     "id": 90,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Yüksek Tip Lavabo Bataryası Krom-Rose Gold",
+    "fullName": "Salvo Plus Colours - Mitigeur lavabo surélevé, chrome et rose gold",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21065404.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-yuksek-tip-lavabo-bataryasi-krom-rose-gold-bl21065404",
@@ -1600,7 +1600,7 @@ export const armaturlerData = [
   {
     "id": 91,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Orta Boy Yüksek Tip Lavabo Bataryası Krom-Rose Gold",
+    "fullName": "Salvo Plus Colours - Mitigeur lavabo mi-haut, chrome et rose gold",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21065405.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-orta-boy-yuksek-tip-lavabo-bataryasi-krom-rose-gold-bl21065405",
@@ -1618,7 +1618,7 @@ export const armaturlerData = [
   {
     "id": 92,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Lavabo Bataryası Siyah-Rose Gold",
+    "fullName": "Salvo Plus Colours - Mitigeur lavabo, noir et rose gold",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11065406.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-lavabo-bataryasi-siyah-rose-gold-bl11065406",
@@ -1636,7 +1636,7 @@ export const armaturlerData = [
   {
     "id": 93,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Banyo Bataryası Siyah-Rose Gold",
+    "fullName": "Salvo Plus Colours - Mitigeur bain-douche, noir et rose gold",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01065407.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-banyo-bataryasi-siyah-rose-gold-bb01065407",
@@ -1653,7 +1653,7 @@ export const armaturlerData = [
   {
     "id": 94,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Döküm Çıkış Uçlu Eviye Bataryası Siyah-Rose Gold",
+    "fullName": "Salvo Plus Colours - Mitigeur évier bec moulé, noir et rose gold",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11065408.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-dokum-cikis-uclu-eviye-bataryasi-siyah-rose-gold-be11065408",
@@ -1671,7 +1671,7 @@ export const armaturlerData = [
   {
     "id": 95,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Yüksek Tip Lavabo Bataryası Siyah-Rose Gold",
+    "fullName": "Salvo Plus Colours - Mitigeur lavabo surélevé, noir et rose gold",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21065409.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-yuksek-tip-lavabo-bataryasi-siyah-rose-gold-bl21065409",
@@ -1689,7 +1689,7 @@ export const armaturlerData = [
   {
     "id": 96,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Orta Boy Yüksek Tip Lavabo Bataryası Siyah-Rose Gold",
+    "fullName": "Salvo Plus Colours - Mitigeur lavabo mi-haut, noir et rose gold",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21065410.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-orta-boy-yuksek-tip-lavabo-bataryasi-siyah-rose-gold-bl21065410",
@@ -1707,7 +1707,7 @@ export const armaturlerData = [
   {
     "id": 97,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Lavabo Bataryası Rose Gold",
+    "fullName": "Salvo Plus Colours - Mitigeur lavabo, rose gold",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11065216.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-lavabo-bataryasi-rose-gold-bl11065216",
@@ -1725,7 +1725,7 @@ export const armaturlerData = [
   {
     "id": 98,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Banyo Bataryası Rose Gold",
+    "fullName": "Salvo Plus Colours - Mitigeur bain-douche, rose gold",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01065217.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-banyo-bataryasi-rose-gold-bb01065217",
@@ -1742,7 +1742,7 @@ export const armaturlerData = [
   {
     "id": 99,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Döküm Çıkış Uçlu Eviye Bataryası Rose Gold",
+    "fullName": "Salvo Plus Colours - Mitigeur évier bec moulé, rose gold",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11065218.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-dokum-cikis-uclu-eviye-bataryasi-rose-gold-be11065218",
@@ -1760,7 +1760,7 @@ export const armaturlerData = [
   {
     "id": 100,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Yüksek Tip Lavabo Bataryası Rose Gold",
+    "fullName": "Salvo Plus Colours - Mitigeur lavabo surélevé, rose gold",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21065219.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-yuksek-tip-lavabo-bataryasi-rose-gold-bl21065219",
@@ -1778,7 +1778,7 @@ export const armaturlerData = [
   {
     "id": 101,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Orta Boy Yüksek Tip Lavabo Bataryası Rose Gold",
+    "fullName": "Salvo Plus Colours - Mitigeur lavabo mi-haut, rose gold",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21065220.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-orta-boy-yuksek-tip-lavabo-bataryasi-rose-gold-bl21065220",
@@ -1796,7 +1796,7 @@ export const armaturlerData = [
   {
     "id": 102,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Lavabo Bataryası Mat Siyah",
+    "fullName": "Salvo Plus Colours - Mitigeur lavabo, noir mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11065521.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-lavabo-bataryasi-mat-siyah-bl11065521",
@@ -1814,7 +1814,7 @@ export const armaturlerData = [
   {
     "id": 103,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Banyo Bataryası Mat Siyah",
+    "fullName": "Salvo Plus Colours - Mitigeur bain-douche, noir mat",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01065522.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-banyo-bataryasi-mat-siyah-bb01065522",
@@ -1831,7 +1831,7 @@ export const armaturlerData = [
   {
     "id": 104,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Döküm Çıkış Uçlu Eviye Bataryası Mat Siyah",
+    "fullName": "Salvo Plus Colours - Mitigeur évier bec moulé, noir mat",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11065523.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-dokum-cikis-uclu-eviye-bataryasi-mat-siyah-be11065523",
@@ -1849,7 +1849,7 @@ export const armaturlerData = [
   {
     "id": 105,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Yüksek Tip Lavabo Bataryası Mat Siyah",
+    "fullName": "Salvo Plus Colours - Mitigeur lavabo surélevé, noir mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21065524.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-yuksek-tip-lavabo-bataryasi-mat-siyah-bl21065524",
@@ -1867,7 +1867,7 @@ export const armaturlerData = [
   {
     "id": 106,
     "name": "Salvo Plus Colours",
-    "fullName": "Salvo Plus Colours - Orta Boy Yüksek Tip Lavabo Bataryası Mat Siyah",
+    "fullName": "Salvo Plus Colours - Mitigeur lavabo mi-haut, noir mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21065525.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/salvo-plus-colours-orta-boy-yuksek-tip-lavabo-bataryasi-mat-siyah-bl21065525",
@@ -1885,7 +1885,7 @@ export const armaturlerData = [
   {
     "id": 107,
     "name": "Pruva",
-    "fullName": "Pruva - Lavabo Bataryası Krom",
+    "fullName": "Pruva - Mitigeur lavabo, chrome",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11067101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-lavabo-bataryasi-krom-bl11067101",
@@ -1903,7 +1903,7 @@ export const armaturlerData = [
   {
     "id": 108,
     "name": "Pruva",
-    "fullName": "Pruva - Banyo Bataryası Krom",
+    "fullName": "Pruva - Mitigeur bain-douche, chrome",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01067103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-banyo-bataryasi-krom-bb01067103",
@@ -1920,7 +1920,7 @@ export const armaturlerData = [
   {
     "id": 109,
     "name": "Pruva",
-    "fullName": "Pruva - Yandan Kollu Lavabo Bataryası Krom",
+    "fullName": "Pruva - Mitigeur lavabo à manette latérale, chrome",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11067102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-yandan-kollu-lavabo-bataryasi-krom-bl11067102",
@@ -1938,7 +1938,7 @@ export const armaturlerData = [
   {
     "id": 110,
     "name": "Pruva",
-    "fullName": "Pruva - Yüksek Tip ve Eviye Bataryası Krom",
+    "fullName": "Pruva - Mitigeur surélevé lavabo et évier, chrome",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21067105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-yuksek-tip-ve-eviye-bataryasi-krom-bl21067105",
@@ -1956,7 +1956,7 @@ export const armaturlerData = [
   {
     "id": 111,
     "name": "Pruva",
-    "fullName": "Pruva - Eviye Bataryası Krom",
+    "fullName": "Pruva - Mitigeur évier, chrome",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11067104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-eviye-bataryasi-krom-be11067104",
@@ -1974,7 +1974,7 @@ export const armaturlerData = [
   {
     "id": 112,
     "name": "Pruva",
-    "fullName": "Pruva - Lavabo Bataryası Krom-Altın",
+    "fullName": "Pruva - Mitigeur lavabo, chrome et or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11067406.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-lavabo-bataryasi-krom-altin-bl11067406",
@@ -1992,7 +1992,7 @@ export const armaturlerData = [
   {
     "id": 113,
     "name": "Pruva",
-    "fullName": "Pruva - Yandan Kollu Lavabo Bataryası Krom-Altın",
+    "fullName": "Pruva - Mitigeur lavabo à manette latérale, chrome et or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11067407.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-yandan-kollu-lavabo-bataryasi-krom-altin-bl11067407",
@@ -2010,7 +2010,7 @@ export const armaturlerData = [
   {
     "id": 114,
     "name": "Pruva",
-    "fullName": "Pruva - Banyo Bataryası Krom-Altın",
+    "fullName": "Pruva - Mitigeur bain-douche, chrome et or",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01067408.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-banyo-bataryasi-krom-altin-bb01067408",
@@ -2027,7 +2027,7 @@ export const armaturlerData = [
   {
     "id": 115,
     "name": "Pruva",
-    "fullName": "Pruva - Yüksek Tip ve Eviye Bataryası Krom-Altın",
+    "fullName": "Pruva - Mitigeur surélevé lavabo et évier, chrome et or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21067410.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-yuksek-tip-ve-eviye-bataryasi-krom-altin-bl21067410",
@@ -2045,7 +2045,7 @@ export const armaturlerData = [
   {
     "id": 116,
     "name": "Pruva",
-    "fullName": "Pruva - Lavabo Bataryası Siyah-Altın",
+    "fullName": "Pruva - Mitigeur lavabo, noir et or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11067411.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-lavabo-bataryasi-siyah-altin-bl11067411",
@@ -2063,7 +2063,7 @@ export const armaturlerData = [
   {
     "id": 117,
     "name": "Pruva",
-    "fullName": "Pruva - Yandan Kollu Lavabo Bataryası Siyah-Altın",
+    "fullName": "Pruva - Mitigeur lavabo à manette latérale, noir et or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11067412.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-yandan-kollu-lavabo-bataryasi-siyah-altin-bl11067412",
@@ -2081,7 +2081,7 @@ export const armaturlerData = [
   {
     "id": 118,
     "name": "Pruva",
-    "fullName": "Pruva - Banyo Bataryası Siyah-Altın",
+    "fullName": "Pruva - Mitigeur bain-douche, noir et or",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01067413.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-banyo-bataryasi-siyah-altin-bb01067413",
@@ -2098,7 +2098,7 @@ export const armaturlerData = [
   {
     "id": 119,
     "name": "Pruva",
-    "fullName": "Pruva - Yüksek Tip ve Eviye Bataryası Siyah-Altın",
+    "fullName": "Pruva - Mitigeur surélevé lavabo et évier, noir et or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21067415.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-yuksek-tip-ve-eviye-bataryasi-siyah-altin-bl21067415",
@@ -2116,7 +2116,7 @@ export const armaturlerData = [
   {
     "id": 120,
     "name": "Pruva",
-    "fullName": "Pruva - Lavabo Bataryası Altın",
+    "fullName": "Pruva - Mitigeur lavabo, or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11067321.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-lavabo-bataryasi-altin-bl11067321",
@@ -2134,7 +2134,7 @@ export const armaturlerData = [
   {
     "id": 121,
     "name": "Pruva",
-    "fullName": "Pruva - Yandan Kollu Lavabo Bataryası Altın",
+    "fullName": "Pruva - Mitigeur lavabo à manette latérale, or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11067322.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-yandan-kollu-lavabo-bataryasi-altin-bl11067322",
@@ -2152,7 +2152,7 @@ export const armaturlerData = [
   {
     "id": 122,
     "name": "Pruva",
-    "fullName": "Pruva - Banyo Bataryası Altın",
+    "fullName": "Pruva - Mitigeur bain-douche, or",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01067323.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-banyo-bataryasi-altin-bb01067323",
@@ -2169,7 +2169,7 @@ export const armaturlerData = [
   {
     "id": 123,
     "name": "Pruva",
-    "fullName": "Pruva - Yüksek Tip ve Eviye Bataryası Altın",
+    "fullName": "Pruva - Mitigeur surélevé lavabo et évier, or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21067325.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pruva-yuksek-tip-ve-eviye-bataryasi-altin-bl21067325",
@@ -2187,7 +2187,7 @@ export const armaturlerData = [
   {
     "id": 124,
     "name": "Dante",
-    "fullName": "Dante - Lavabo Bataryası Krom",
+    "fullName": "Dante - Mitigeur lavabo, chrome",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11070101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-lavabo-bataryasi-krom-bl11070101",
@@ -2205,7 +2205,7 @@ export const armaturlerData = [
   {
     "id": 125,
     "name": "Dante",
-    "fullName": "Dante - Banyo Bataryası Krom",
+    "fullName": "Dante - Mitigeur bain-douche, chrome",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01070102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-banyo-bataryasi-krom-bb01070102",
@@ -2222,7 +2222,7 @@ export const armaturlerData = [
   {
     "id": 126,
     "name": "Dante",
-    "fullName": "Dante - Eviye Bataryası Krom",
+    "fullName": "Dante - Mitigeur évier, chrome",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11070103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-eviye-bataryasi-krom-be11070103",
@@ -2240,7 +2240,7 @@ export const armaturlerData = [
   {
     "id": 127,
     "name": "Dante",
-    "fullName": "Dante - Yüksek Tip Lavabo Bataryası Krom",
+    "fullName": "Dante - Mitigeur lavabo surélevé, chrome",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21070104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-yuksek-tip-lavabo-bataryasi-krom-bl21070104",
@@ -2258,7 +2258,7 @@ export const armaturlerData = [
   {
     "id": 128,
     "name": "Dante",
-    "fullName": "Dante - Lavabo Bataryası Mat Siyah",
+    "fullName": "Dante - Mitigeur lavabo, noir mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11070505.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-lavabo-bataryasi-mat-siyah-bl11070505",
@@ -2276,7 +2276,7 @@ export const armaturlerData = [
   {
     "id": 129,
     "name": "Dante",
-    "fullName": "Dante - Banyo Bataryası Mat Siyah",
+    "fullName": "Dante - Mitigeur bain-douche, noir mat",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01070506.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-banyo-bataryasi-mat-siyah-bb01070506",
@@ -2293,7 +2293,7 @@ export const armaturlerData = [
   {
     "id": 130,
     "name": "Dante",
-    "fullName": "Dante - Eviye Bataryası Mat Siyah",
+    "fullName": "Dante - Mitigeur évier, noir mat",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11070507.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-eviye-bataryasi-mat-siyah-be11070507",
@@ -2311,7 +2311,7 @@ export const armaturlerData = [
   {
     "id": 131,
     "name": "Dante",
-    "fullName": "Dante - Yüksek Tip Lavabo Bataryası Mat Siyah",
+    "fullName": "Dante - Mitigeur lavabo surélevé, noir mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21070508.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-yuksek-tip-lavabo-bataryasi-mat-siyah-bl21070508",
@@ -2329,7 +2329,7 @@ export const armaturlerData = [
   {
     "id": 132,
     "name": "Dante",
-    "fullName": "Dante - Lavabo Bataryası Mat Bronz",
+    "fullName": "Dante - Mitigeur lavabo, bronze mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11070509.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-lavabo-bataryasi-mat-bronz-bl11070509",
@@ -2347,7 +2347,7 @@ export const armaturlerData = [
   {
     "id": 133,
     "name": "Dante",
-    "fullName": "Dante - Banyo Bataryası Mat Bronz",
+    "fullName": "Dante - Mitigeur bain-douche, bronze mat",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01070510.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-banyo-bataryasi-mat-bronz-bb01070510",
@@ -2364,7 +2364,7 @@ export const armaturlerData = [
   {
     "id": 134,
     "name": "Dante",
-    "fullName": "Dante - Eviye Bataryası Mat Bronz",
+    "fullName": "Dante - Mitigeur évier, bronze mat",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11070511.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-eviye-bataryasi-mat-bronz-be11070511",
@@ -2382,7 +2382,7 @@ export const armaturlerData = [
   {
     "id": 135,
     "name": "Dante",
-    "fullName": "Dante - Yüksek Tip Lavabo Bataryası Mat Bronz",
+    "fullName": "Dante - Mitigeur lavabo surélevé, bronze mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21070512.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-yuksek-tip-lavabo-bataryasi-mat-bronz-bl21070512",
@@ -2400,7 +2400,7 @@ export const armaturlerData = [
   {
     "id": 136,
     "name": "Dante",
-    "fullName": "Dante - Lavabo Bataryası Gun Metal",
+    "fullName": "Dante - Mitigeur lavabo, gun metal",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11070513.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-lavabo-bataryasi-gun-metal-bl11070513",
@@ -2418,7 +2418,7 @@ export const armaturlerData = [
   {
     "id": 137,
     "name": "Dante",
-    "fullName": "Dante - Banyo Bataryası Gun Metal",
+    "fullName": "Dante - Mitigeur bain-douche, gun metal",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01070514.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-banyo-bataryasi-gun-metal-bb01070514",
@@ -2435,7 +2435,7 @@ export const armaturlerData = [
   {
     "id": 138,
     "name": "Dante",
-    "fullName": "Dante - Eviye Bataryası Gun Metal",
+    "fullName": "Dante - Mitigeur évier, gun metal",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11070515.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-eviye-bataryasi-gun-metal-be11070515",
@@ -2453,7 +2453,7 @@ export const armaturlerData = [
   {
     "id": 139,
     "name": "Dante",
-    "fullName": "Dante - Yüksek Tip Lavabo Bataryası Gun Metal",
+    "fullName": "Dante - Mitigeur lavabo surélevé, gun metal",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21070516.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-yuksek-tip-lavabo-bataryasi-gun-metal-bl21070516",
@@ -2471,7 +2471,7 @@ export const armaturlerData = [
   {
     "id": 140,
     "name": "Dante",
-    "fullName": "Dante - Lavabo Bataryası Mat Fırçalı Altın",
+    "fullName": "Dante - Mitigeur lavabo, or brossé mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11070317.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-lavabo-bataryasi-mat-fircali-altin-bl11070317",
@@ -2489,7 +2489,7 @@ export const armaturlerData = [
   {
     "id": 141,
     "name": "Dante",
-    "fullName": "Dante - Banyo Bataryası Mat Fırçalı Altın",
+    "fullName": "Dante - Mitigeur bain-douche, or brossé mat",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01070318.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-banyo-bataryasi-mat-fircali-altin-bb01070318",
@@ -2506,7 +2506,7 @@ export const armaturlerData = [
   {
     "id": 142,
     "name": "Dante",
-    "fullName": "Dante - Eviye Bataryası Mat Fırçalı Altın",
+    "fullName": "Dante - Mitigeur évier, or brossé mat",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11070319.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-eviye-bataryasi-mat-fircali-altin-be11070319",
@@ -2524,7 +2524,7 @@ export const armaturlerData = [
   {
     "id": 143,
     "name": "Dante",
-    "fullName": "Dante - Yüksek Tip Lavabo Bataryası Mat Fırçalı Altın",
+    "fullName": "Dante - Mitigeur lavabo surélevé, or brossé mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21070320.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-yuksek-tip-lavabo-bataryasi-mat-fircali-altin-bl21070320",
@@ -2542,7 +2542,7 @@ export const armaturlerData = [
   {
     "id": 144,
     "name": "Dante",
-    "fullName": "Dante - Lavabo Bataryası Mat Fırçalı Rose Gold",
+    "fullName": "Dante - Mitigeur lavabo, rose gold brossé mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11070221.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-lavabo-bataryasi-mat-fircali-rose-gold-bl11070221",
@@ -2560,7 +2560,7 @@ export const armaturlerData = [
   {
     "id": 145,
     "name": "Dante",
-    "fullName": "Dante - Banyo Bataryası Mat Fırçalı Rose Gold",
+    "fullName": "Dante - Mitigeur bain-douche, rose gold brossé mat",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01070222.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-banyo-bataryasi-mat-fircali-rose-gold-bb01070222",
@@ -2577,7 +2577,7 @@ export const armaturlerData = [
   {
     "id": 146,
     "name": "Dante",
-    "fullName": "Dante - Eviye Bataryası Mat Fırçalı Rose Gold",
+    "fullName": "Dante - Mitigeur évier, rose gold brossé mat",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11070223.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-eviye-bataryasi-mat-fircali-rose-gold-be11070223",
@@ -2595,7 +2595,7 @@ export const armaturlerData = [
   {
     "id": 147,
     "name": "Dante",
-    "fullName": "Dante - Yüksek Tip Lavabo Bataryası Mat Fırçalı Rose Gold",
+    "fullName": "Dante - Mitigeur lavabo surélevé, rose gold brossé mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21070224.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-yuksek-tip-lavabo-bataryasi-mat-fircali-rose-gold-bl21070224",
@@ -2613,7 +2613,7 @@ export const armaturlerData = [
   {
     "id": 148,
     "name": "Dante",
-    "fullName": "Dante - Lavabo Bataryası Mat Fırçalı Nikel",
+    "fullName": "Dante - Mitigeur lavabo, nickel brossé mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl11070629.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-lavabo-bataryasi-mat-fircali-nikel-bl11070629",
@@ -2631,7 +2631,7 @@ export const armaturlerData = [
   {
     "id": 149,
     "name": "Dante",
-    "fullName": "Dante - Banyo Bataryası Mat Fırçalı Nikel",
+    "fullName": "Dante - Mitigeur bain-douche, nickel brossé mat",
     "category": "Robinets baignoire / douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb01070630.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-banyo-bataryasi-mat-fircali-nikel-bb01070630",
@@ -2648,7 +2648,7 @@ export const armaturlerData = [
   {
     "id": 150,
     "name": "Dante",
-    "fullName": "Dante - Eviye Bataryası Mat Fırçalı Nikel",
+    "fullName": "Dante - Mitigeur évier, nickel brossé mat",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be11070631.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-eviye-bataryasi-mat-fircali-nikel-be11070631",
@@ -2666,7 +2666,7 @@ export const armaturlerData = [
   {
     "id": 151,
     "name": "Dante",
-    "fullName": "Dante - Yüksek Tip Lavabo Bataryası Mat Fırçalı Nikel",
+    "fullName": "Dante - Mitigeur lavabo surélevé, nickel brossé mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl21070632.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dante-yuksek-tip-lavabo-bataryasi-mat-fircali-nikel-bl21070632",
@@ -2683,8 +2683,8 @@ export const armaturlerData = [
   },
   {
     "id": 152,
-    "name": "Sensor Flow Sistemleri",
-    "fullName": "Sensor Flow Sistemleri - Fotoselli Yüksek Tip Lavabo Musluğu",
+    "name": "Sensor Flow",
+    "fullName": "Sensor Flow - Robinet lavabo surélevé à capteur",
     "category": "Robinets à capteur",
     "image": `${ASSET_BASE}/ext/bienseramik/bf25023109.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/sensor-flow-sistemleri-fotoselli-yuksek-tip-lavabo-muslugu-bf25023109",
@@ -2701,8 +2701,8 @@ export const armaturlerData = [
   },
   {
     "id": 153,
-    "name": "Sensor Flow Sistemleri",
-    "fullName": "Sensor Flow Sistemleri - Fotoselli Lavabo Bataryası Square",
+    "name": "Sensor Flow",
+    "fullName": "Sensor Flow - Mitigeur lavabo à capteur, carré",
     "category": "Robinets à capteur",
     "image": `${ASSET_BASE}/ext/bienseramik/bf15023110.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/sensor-flow-sistemleri-fotoselli-lavabo-bataryasi-square-bf15023110",
@@ -2719,8 +2719,8 @@ export const armaturlerData = [
   },
   {
     "id": 154,
-    "name": "Sensor Flow Sistemleri",
-    "fullName": "Sensor Flow Sistemleri - Fotoselli Lavabo Musluğu Square",
+    "name": "Sensor Flow",
+    "fullName": "Sensor Flow - Robinet lavabo à capteur, carré",
     "category": "Robinets à capteur",
     "image": `${ASSET_BASE}/ext/bienseramik/bf25023111.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/sensor-flow-sistemleri-fotoselli-lavabo-muslugu-square-bf25023111",
@@ -2737,8 +2737,8 @@ export const armaturlerData = [
   },
   {
     "id": 155,
-    "name": "Sensor Flow Sistemleri",
-    "fullName": "Sensor Flow Sistemleri - Fotoselli Lavabo Bataryası Round",
+    "name": "Sensor Flow",
+    "fullName": "Sensor Flow - Mitigeur lavabo à capteur, rond",
     "category": "Robinets à capteur",
     "image": `${ASSET_BASE}/ext/bienseramik/bf15023112.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/sensor-flow-sistemleri-fotoselli-lavabo-bataryasi-round-bf15023112",
@@ -2755,8 +2755,8 @@ export const armaturlerData = [
   },
   {
     "id": 156,
-    "name": "Sensor Flow Sistemleri",
-    "fullName": "Sensor Flow Sistemleri - Fotoselli Lavabo Musluğu Round",
+    "name": "Sensor Flow",
+    "fullName": "Sensor Flow - Robinet lavabo à capteur, rond",
     "category": "Robinets à capteur",
     "image": `${ASSET_BASE}/ext/bienseramik/bf25023113.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/sensor-flow-sistemleri-fotoselli-lavabo-muslugu-round-bf25023113",
@@ -2773,8 +2773,8 @@ export const armaturlerData = [
   },
   {
     "id": 157,
-    "name": "Sensor Flow Sistemleri",
-    "fullName": "Sensor Flow Sistemleri - Fotoselli Ankastre Lavabo Bataryası Square",
+    "name": "Sensor Flow",
+    "fullName": "Sensor Flow - Mitigeur lavabo encastré à capteur, carré",
     "category": "Robinets à capteur",
     "image": `${ASSET_BASE}/ext/bienseramik/bf55023116.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/sensor-flow-sistemleri-fotoselli-ankastre-lavabo-bataryasi-square-bf55023116",
@@ -2790,8 +2790,8 @@ export const armaturlerData = [
   },
   {
     "id": 158,
-    "name": "Sensor Flow Sistemleri",
-    "fullName": "Sensor Flow Sistemleri - Fotoselli Lavabo Bataryası Round",
+    "name": "Sensor Flow",
+    "fullName": "Sensor Flow - Mitigeur lavabo à capteur, rond",
     "category": "Robinets à capteur",
     "image": `${ASSET_BASE}/ext/bienseramik/bf55023117.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/sensor-flow-sistemleri-fotoselli-lavabo-bataryasi-round-bf55023117",
@@ -2807,8 +2807,8 @@ export const armaturlerData = [
   },
   {
     "id": 159,
-    "name": "Sensor Flow Sistemleri",
-    "fullName": "Sensor Flow Sistemleri - Fotoselli Pisuar Musluğu Sıva Altı",
+    "name": "Sensor Flow",
+    "fullName": "Sensor Flow - Robinet d'urinoir à capteur, encastré",
     "category": "Robinets à capteur",
     "image": `${ASSET_BASE}/ext/bienseramik/bf45023118.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/sensor-flow-sistemleri-fotoselli-pisuar-muslugu-siva-alti-bf45023118",
@@ -2823,8 +2823,8 @@ export const armaturlerData = [
   },
   {
     "id": 160,
-    "name": "Sensor Flow Sistemleri",
-    "fullName": "Sensor Flow Sistemleri - Fotoselli Pisuar Musluğu Sıva Üstü Square",
+    "name": "Sensor Flow",
+    "fullName": "Sensor Flow - Robinet d'urinoir à capteur, apparent, carré",
     "category": "Robinets à capteur",
     "image": `${ASSET_BASE}/ext/bienseramik/bf35023114.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/sensor-flow-sistemleri-fotoselli-pisuar-muslugu-siva-ustu-square-bf35023114",
@@ -2839,8 +2839,8 @@ export const armaturlerData = [
   },
   {
     "id": 161,
-    "name": "Sensor Flow Sistemleri",
-    "fullName": "Sensor Flow Sistemleri - Fotoselli Pisuar Musluğu Round",
+    "name": "Sensor Flow",
+    "fullName": "Sensor Flow - Robinet d'urinoir à capteur, rond",
     "category": "Robinets à capteur",
     "image": `${ASSET_BASE}/ext/bienseramik/bf35023115.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/sensor-flow-sistemleri-fotoselli-pisuar-muslugu-round-bf35023115",
@@ -2855,14 +2855,14 @@ export const armaturlerData = [
   },
   {
     "id": 162,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Round Sıva Üstü Parça",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Façade de finition ronde",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-round-siva-ustu-parca-bl45020104",
     "specs": {
       "Référence": "BL45020104",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Chromé",
       "Longueur bec (mm)": "176",
       "Quantité par carton": "1",
@@ -2872,14 +2872,14 @@ export const armaturlerData = [
   },
   {
     "id": 163,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Round Sıva Altı Parça",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Corps à encastrer, rond",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-round-siva-alti-parca-bl45020105",
     "specs": {
       "Référence": "BL45020105",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Chromé",
       "Quantité par carton": "1",
       "Type": "Robinet lavabo encastré"
@@ -2888,14 +2888,14 @@ export const armaturlerData = [
   },
   {
     "id": 164,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Round Sıva Üstü Parça Altın",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Façade de finition ronde, or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020308.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-round-siva-ustu-parca-altin-bl45020308",
     "specs": {
       "Référence": "BL45020308",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Or",
       "Longueur bec (mm)": "176",
       "Quantité par carton": "1",
@@ -2905,14 +2905,14 @@ export const armaturlerData = [
   },
   {
     "id": 165,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Round Sıva Altı Parça Altın",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Corps à encastrer, rond, or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020309.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-round-siva-alti-parca-altin-bl45020309",
     "specs": {
       "Référence": "BL45020309",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Or",
       "Quantité par carton": "1",
       "Type": "Robinet lavabo encastré"
@@ -2921,14 +2921,14 @@ export const armaturlerData = [
   },
   {
     "id": 166,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Round Sıva Üstü Parça Rose Gold",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Façade de finition ronde, rose gold",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020212.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-round-siva-ustu-parca-rose-gold-bl45020212",
     "specs": {
       "Référence": "BL45020212",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Or rose",
       "Longueur bec (mm)": "176",
       "Quantité par carton": "1",
@@ -2938,14 +2938,14 @@ export const armaturlerData = [
   },
   {
     "id": 167,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Round Sıva Altı Parça Rose Gold",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Corps à encastrer, rond, rose gold",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020213.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-round-siva-alti-parca-rose-gold-bl45020213",
     "specs": {
       "Référence": "BL45020213",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Or rose",
       "Quantité par carton": "1",
       "Type": "Robinet lavabo encastré"
@@ -2954,14 +2954,14 @@ export const armaturlerData = [
   },
   {
     "id": 168,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Round Sıva Üstü Parça Mat Siyah",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Façade de finition ronde, noir mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020516.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-round-siva-ustu-parca-mat-siyah-bl45020516",
     "specs": {
       "Référence": "BL45020516",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Noir mat",
       "Longueur bec (mm)": "176",
       "Quantité par carton": "1",
@@ -2971,14 +2971,14 @@ export const armaturlerData = [
   },
   {
     "id": 169,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Round Sıva Altı Parça Mat Siyah",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Corps à encastrer, rond, noir mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020517.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-round-siva-alti-parca-mat-siyah-bl45020517",
     "specs": {
       "Référence": "BL45020517",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Noir mat",
       "Quantité par carton": "1",
       "Type": "Robinet lavabo encastré"
@@ -2987,14 +2987,14 @@ export const armaturlerData = [
   },
   {
     "id": 170,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Square Sıva Üstü Parça",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Façade de finition carrée",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-square-siva-ustu-parca-bl45020106",
     "specs": {
       "Référence": "BL45020106",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Chromé",
       "Longueur bec (mm)": "187",
       "Quantité par carton": "1",
@@ -3004,14 +3004,14 @@ export const armaturlerData = [
   },
   {
     "id": 171,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Square Sıva Altı Parça",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Corps à encastrer, carré",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-square-siva-alti-parca-bl45020107",
     "specs": {
       "Référence": "BL45020107",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Chromé",
       "Quantité par carton": "1",
       "Type": "Robinet lavabo encastré"
@@ -3020,14 +3020,14 @@ export const armaturlerData = [
   },
   {
     "id": 172,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Square Sıva Üstü Parça Altın",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Façade de finition carrée, or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020310.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-square-siva-ustu-parca-altin-bl45020310",
     "specs": {
       "Référence": "BL45020310",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Or",
       "Longueur bec (mm)": "187",
       "Quantité par carton": "1",
@@ -3037,14 +3037,14 @@ export const armaturlerData = [
   },
   {
     "id": 173,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Square Sıva Altı Parça Altın",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Corps à encastrer, carré, or",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020311.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-square-siva-alti-parca-altin-bl45020311",
     "specs": {
       "Référence": "BL45020311",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Or",
       "Quantité par carton": "1",
       "Type": "Robinet lavabo encastré"
@@ -3053,14 +3053,14 @@ export const armaturlerData = [
   },
   {
     "id": 174,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Square Sıva Üstü Parça Rose Gold",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Façade de finition carrée, rose gold",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020214.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-square-siva-ustu-parca-rose-gold-bl45020214",
     "specs": {
       "Référence": "BL45020214",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Or rose",
       "Longueur bec (mm)": "187",
       "Quantité par carton": "1",
@@ -3070,14 +3070,14 @@ export const armaturlerData = [
   },
   {
     "id": 175,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Square Sıva Altı Parça Rose Gold",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Corps à encastrer, carré, rose gold",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020215.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-square-siva-alti-parca-rose-gold-bl45020215",
     "specs": {
       "Référence": "BL45020215",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Or rose",
       "Quantité par carton": "1",
       "Type": "Robinet lavabo encastré"
@@ -3086,14 +3086,14 @@ export const armaturlerData = [
   },
   {
     "id": 176,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Square Sıva Üstü Parça Mat Siyah",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Façade de finition carrée, noir mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020518.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-square-siva-ustu-parca-mat-siyah-bl45020518",
     "specs": {
       "Référence": "BL45020518",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Noir mat",
       "Longueur bec (mm)": "187",
       "Quantité par carton": "1",
@@ -3103,14 +3103,14 @@ export const armaturlerData = [
   },
   {
     "id": 177,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Square Sıva Altı Parça Mat Siyah",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Corps à encastrer, carré, noir mat",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020519.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-square-siva-alti-parca-mat-siyah-bl45020519",
     "specs": {
       "Référence": "BL45020519",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Noir mat",
       "Longueur bec (mm)": "187",
       "Quantité par carton": "1",
@@ -3120,14 +3120,14 @@ export const armaturlerData = [
   },
   {
     "id": 178,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Square Sıva Üstü Parça Siyah Taşlı",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Façade de finition carrée, pierre noire",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020120.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-square-siva-ustu-parca-siyah-tasli-bl45020120",
     "specs": {
       "Référence": "BL45020120",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Pierre noire",
       "Longueur bec (mm)": "187",
       "Quantité par carton": "1",
@@ -3137,14 +3137,14 @@ export const armaturlerData = [
   },
   {
     "id": 179,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Square Sıva Üstü Parça Beyaz Taşlı",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Façade de finition carrée, pierre blanche",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020121.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-square-siva-ustu-parca-beyaz-tasli-bl45020121",
     "specs": {
       "Référence": "BL45020121",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Pierre blanche",
       "Longueur bec (mm)": "187",
       "Quantité par carton": "1",
@@ -3154,14 +3154,14 @@ export const armaturlerData = [
   },
   {
     "id": 180,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Square Sıva Üstü Parça Beyaz Camlı",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Façade de finition carrée, verre blanc",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020122.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-square-siva-ustu-parca-beyaz-camli-bl45020122",
     "specs": {
       "Référence": "BL45020122",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Verre blanc",
       "Longueur bec (mm)": "187",
       "Quantité par carton": "1",
@@ -3171,14 +3171,14 @@ export const armaturlerData = [
   },
   {
     "id": 181,
-    "name": "Ankastre Lavabo Bataryası",
-    "fullName": "Ankastre Lavabo Bataryası - Square Sıva Üstü Parça Siyah Camlı",
+    "name": "Mitigeur lavabo encastré",
+    "fullName": "Mitigeur lavabo encastré - Façade de finition carrée, verre noir",
     "category": "Robinets lavabo",
     "image": `${ASSET_BASE}/ext/bienseramik/bl45020525.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ankastre-lavabo-bataryasi-square-siva-ustu-parca-siyah-camli-bl45020525",
     "specs": {
       "Référence": "BL45020525",
-      "Série": "Ankastre Lavabo Bataryası",
+      "Série": "Mitigeur lavabo encastré",
       "Couleur": "Verre noir",
       "Longueur bec (mm)": "187",
       "Quantité par carton": "1",
@@ -3188,8 +3188,8 @@ export const armaturlerData = [
   },
   {
     "id": 182,
-    "name": "Arıtmalı Eviye Bataryası",
-    "fullName": "Arıtmalı Eviye Bataryası",
+    "name": "Mitigeur évier pour eau filtrée",
+    "fullName": "Mitigeur évier pour eau filtrée",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be15034101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/aritmali-eviye-bataryasi-be15034101",
@@ -3206,7 +3206,7 @@ export const armaturlerData = [
   {
     "id": 183,
     "name": "Touch",
-    "fullName": "Touch - Kontrollü Spiralli Eviye Bataryası",
+    "fullName": "Touch - Mitigeur évier à ressort avec commande",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be25034104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/touch-kontrollu-spiralli-eviye-bataryasi-be25034104",
@@ -3224,7 +3224,7 @@ export const armaturlerData = [
   {
     "id": 184,
     "name": "Pull Down",
-    "fullName": "Pull Down - U Borulu Spiralli Eviye Bataryası",
+    "fullName": "Pull Down - Mitigeur évier à ressort, bec en U",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be25034105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pull-down-u-borulu-spiralli-eviye-bataryasi-be25034105",
@@ -3242,7 +3242,7 @@ export const armaturlerData = [
   {
     "id": 185,
     "name": "Pull Down",
-    "fullName": "Pull Down - U Borulu Spiralli Eviye Bataryası Siyah",
+    "fullName": "Pull Down - Mitigeur évier à ressort, bec en U, noir",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be25034507.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pull-down-u-borulu-spiralli-eviye-bataryasi-siyah-be25034507",
@@ -3260,7 +3260,7 @@ export const armaturlerData = [
   {
     "id": 186,
     "name": "Pull Down",
-    "fullName": "Pull Down - U Borulu Spiralli Eviye Bataryası Beyaz",
+    "fullName": "Pull Down - Mitigeur évier à ressort, bec en U, blanc",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be25034508.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pull-down-u-borulu-spiralli-eviye-bataryasi-beyaz-be25034508",
@@ -3278,7 +3278,7 @@ export const armaturlerData = [
   {
     "id": 187,
     "name": "Pull Down",
-    "fullName": "Pull Down - L Borulu Spiralli Eviye Bataryası",
+    "fullName": "Pull Down - Mitigeur évier à ressort, bec en L",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be25034106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pull-down-l-borulu-spiralli-eviye-bataryasi-be25034106",
@@ -3296,7 +3296,7 @@ export const armaturlerData = [
   {
     "id": 188,
     "name": "Pull Down",
-    "fullName": "Pull Down - L Borulu Spiralli Eviye Bataryası Siyah",
+    "fullName": "Pull Down - Mitigeur évier à ressort, bec en L, noir",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be25034509.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pull-down-l-borulu-spiralli-eviye-bataryasi-siyah-be25034509",
@@ -3314,7 +3314,7 @@ export const armaturlerData = [
   {
     "id": 189,
     "name": "Pull Down",
-    "fullName": "Pull Down - L Borulu Spiralli Eviye Bataryası Beyaz",
+    "fullName": "Pull Down - Mitigeur évier à ressort, bec en L, blanc",
     "category": "Robinets évier",
     "image": `${ASSET_BASE}/ext/bienseramik/be25034510.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pull-down-l-borulu-spiralli-eviye-bataryasi-beyaz-be25034510",
@@ -3331,8 +3331,8 @@ export const armaturlerData = [
   },
   {
     "id": 190,
-    "name": "Stop Valf",
-    "fullName": "Stop Valf - Ankastre",
+    "name": "Robinet d'arrêt",
+    "fullName": "Robinet d'arrêt - Encastré",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm33021101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/stop-valf-ankastre-bm33021101",
@@ -3347,8 +3347,8 @@ export const armaturlerData = [
   },
   {
     "id": 191,
-    "name": "Stop Valf",
-    "fullName": "Stop Valf - Ankastre",
+    "name": "Robinet d'arrêt",
+    "fullName": "Robinet d'arrêt - Encastré",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm33021103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/stop-valf-ankastre-bm33021103",
@@ -3364,7 +3364,7 @@ export const armaturlerData = [
   {
     "id": 192,
     "name": "New Square",
-    "fullName": "New Square - Ankastre Stop Valf 1/2 \" PPRC Gövde",
+    "fullName": "New Square - Robinet d'arrêt encastré 1/2\", corps PPR-C",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm33021126.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/new-square-ankastre-stop-valf-1-2--pprc-govde-bm33021126",
@@ -3380,7 +3380,7 @@ export const armaturlerData = [
   {
     "id": 193,
     "name": "New Square",
-    "fullName": "New Square - Ankastre Stop Valf 3/4 \" PPRC Gövde",
+    "fullName": "New Square - Robinet d'arrêt encastré 3/4\", corps PPR-C",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm33021127.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/new-square-ankastre-stop-valf-3-4--pprc-govde-bm33021127",
@@ -3396,7 +3396,7 @@ export const armaturlerData = [
   {
     "id": 194,
     "name": "New Plus",
-    "fullName": "New Plus - Ankastre Stop Valf 1/2 \" PPRC Gövde",
+    "fullName": "New Plus - Robinet d'arrêt encastré 1/2\", corps PPR-C",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm33021122.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/new-plus-ankastre-stop-valf-1-2--pprc-govde-bm33021122",
@@ -3412,7 +3412,7 @@ export const armaturlerData = [
   {
     "id": 195,
     "name": "New Plus",
-    "fullName": "New Plus - Ankastre Stop Valf 3/4 \" PPRC Gövde",
+    "fullName": "New Plus - Robinet d'arrêt encastré 3/4\", corps PPR-C",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm33021125.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/new-plus-ankastre-stop-valf-3-4--pprc-govde-bm33021125",
@@ -3428,7 +3428,7 @@ export const armaturlerData = [
   {
     "id": 196,
     "name": "Mini Stock",
-    "fullName": "Mini Stock - Ankastre Stop Valf 1/2 \" PPRC Gövde Mat Siyah",
+    "fullName": "Mini Stock - Robinet d'arrêt encastré 1/2\", corps PPR-C, noir mat",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm33021530.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/mini-stock-ankastre-stop-valf-1-2--pprc-govde-mat-siyah-bm33021530",
@@ -3444,7 +3444,7 @@ export const armaturlerData = [
   {
     "id": 197,
     "name": "Mini Stock",
-    "fullName": "Mini Stock - Ankastre Stop Valf 1/2 \" PPRC Gövde Rose Gold",
+    "fullName": "Mini Stock - Robinet d'arrêt encastré 1/2\", corps PPR-C, rose gold",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm33021231.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/mini-stock-ankastre-stop-valf-1-2--pprc-govde-rose-gold-bm33021231",
@@ -3460,7 +3460,7 @@ export const armaturlerData = [
   {
     "id": 198,
     "name": "Mini Stock",
-    "fullName": "Mini Stock - Ankastre Stop Valf 1/2 \" PPRC Gövde Altın",
+    "fullName": "Mini Stock - Robinet d'arrêt encastré 1/2\", corps PPR-C, or",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm33021332.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/mini-stock-ankastre-stop-valf-1-2--pprc-govde-altin-bm33021332",
@@ -3475,8 +3475,8 @@ export const armaturlerData = [
   },
   {
     "id": 199,
-    "name": "Ara-Taharet Musluğu",
-    "fullName": "Ara-Taharet Musluğu - Krom Volanlı",
+    "name": "Robinet d'arrêt pour douchette WC",
+    "fullName": "Robinet d'arrêt pour douchette WC - Tête à volant chromée",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm23022701.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ara-taharet-muslugu-krom-volanli-bm23022701",
@@ -3491,8 +3491,8 @@ export const armaturlerData = [
   },
   {
     "id": 200,
-    "name": "Ara-Taharet Musluğu",
-    "fullName": "Ara-Taharet Musluğu - Krom Volanlı",
+    "name": "Robinet d'arrêt pour douchette WC",
+    "fullName": "Robinet d'arrêt pour douchette WC - Tête à volant chromée",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm23022102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ara-taharet-muslugu-krom-volanli-bm23022102",
@@ -3507,8 +3507,8 @@ export const armaturlerData = [
   },
   {
     "id": 201,
-    "name": "Ara-Taharet Musluğu",
-    "fullName": "Ara-Taharet Musluğu - Kumlu",
+    "name": "Robinet d'arrêt pour douchette WC",
+    "fullName": "Robinet d'arrêt pour douchette WC - Finition sablée",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm23022703.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ara-taharet-muslugu-kumlu-bm23022703",
@@ -3523,8 +3523,8 @@ export const armaturlerData = [
   },
   {
     "id": 202,
-    "name": "Ara-Taharet Musluğu",
-    "fullName": "Ara-Taharet Musluğu - 3/8\" Round",
+    "name": "Robinet d'arrêt pour douchette WC",
+    "fullName": "Robinet d'arrêt pour douchette WC - 3/8\", rond",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm23022110.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ara-taharet-muslugu-3-8-round-bm23022110",
@@ -3539,8 +3539,8 @@ export const armaturlerData = [
   },
   {
     "id": 203,
-    "name": "Ara-Taharet Musluğu",
-    "fullName": "Ara-Taharet Musluğu - El Sprey Setli",
+    "name": "Robinet d'arrêt pour douchette WC",
+    "fullName": "Robinet d'arrêt pour douchette WC - Avec douchette",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm23022107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ara-taharet-muslugu-el-sprey-setli-bm23022107",
@@ -3555,8 +3555,8 @@ export const armaturlerData = [
   },
   {
     "id": 204,
-    "name": "Ara-Taharet Musluğu",
-    "fullName": "Ara-Taharet Musluğu - 3/8\"",
+    "name": "Robinet d'arrêt pour douchette WC",
+    "fullName": "Robinet d'arrêt pour douchette WC - 3/8\"",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm23022108.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ara-taharet-muslugu-3-8-bm23022108",
@@ -3571,8 +3571,8 @@ export const armaturlerData = [
   },
   {
     "id": 205,
-    "name": "Ara-Taharet Musluğu",
-    "fullName": "Ara-Taharet Musluğu - 3/8\" Square",
+    "name": "Robinet d'arrêt pour douchette WC",
+    "fullName": "Robinet d'arrêt pour douchette WC - 3/8\", carré",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm23022109.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/ara-taharet-muslugu-3-8-square-bm23022109",
@@ -3587,8 +3587,8 @@ export const armaturlerData = [
   },
   {
     "id": 206,
-    "name": "Çamaşır Musluğu",
-    "fullName": "Çamaşır Musluğu - Küresel",
+    "name": "Robinet machine à laver",
+    "fullName": "Robinet machine à laver - À boisseau sphérique",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm43026703.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/camasir-muslugu-kuresel-bm43026703",
@@ -3602,8 +3602,8 @@ export const armaturlerData = [
   },
   {
     "id": 207,
-    "name": "Filtreli Ara Musluk",
-    "fullName": "Filtreli Ara Musluk",
+    "name": "Robinet d'arrêt avec filtre",
+    "fullName": "Robinet d'arrêt avec filtre",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm13030704.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/filtreli-ara-musluk-bm13030704",
@@ -3617,8 +3617,8 @@ export const armaturlerData = [
   },
   {
     "id": 208,
-    "name": "Karışım Musluğu",
-    "fullName": "Karışım Musluğu",
+    "name": "Robinet mélangeur",
+    "fullName": "Robinet mélangeur",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm43026102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/karisim-muslugu-bm43026102",
@@ -3632,8 +3632,8 @@ export const armaturlerData = [
   },
   {
     "id": 209,
-    "name": "Uzun Musluk",
-    "fullName": "Uzun Musluk",
+    "name": "Robinet bec long",
+    "fullName": "Robinet bec long",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm43026104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/uzun-musluk-bm43026104",
@@ -3648,8 +3648,8 @@ export const armaturlerData = [
   },
   {
     "id": 210,
-    "name": "Kısa Musluk",
-    "fullName": "Kısa Musluk",
+    "name": "Robinet bec court",
+    "fullName": "Robinet bec court",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm43026105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/kisa-musluk-bm43026105",
@@ -3664,8 +3664,8 @@ export const armaturlerData = [
   },
   {
     "id": 211,
-    "name": "Çamaşır Musluğu",
-    "fullName": "Çamaşır Musluğu",
+    "name": "Robinet machine à laver",
+    "fullName": "Robinet machine à laver",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm43026106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/camasir-muslugu-bm43026106",
@@ -3680,8 +3680,8 @@ export const armaturlerData = [
   },
   {
     "id": 212,
-    "name": "Tek Kumandalı Musluk",
-    "fullName": "Tek Kumandalı Musluk",
+    "name": "Robinet monocommande",
+    "fullName": "Robinet monocommande",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm43026107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/tek-kumandali-musluk-bm43026107",
@@ -3696,8 +3696,8 @@ export const armaturlerData = [
   },
   {
     "id": 213,
-    "name": "Pisuar Musluğu",
-    "fullName": "Pisuar Musluğu",
+    "name": "Robinet d'urinoir",
+    "fullName": "Robinet d'urinoir",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm43026109.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/pisuar-muslugu-bm43026109",
@@ -3711,8 +3711,8 @@ export const armaturlerData = [
   },
   {
     "id": 214,
-    "name": "Antik Kurna Musluğu",
-    "fullName": "Antik Kurna Musluğu",
+    "name": "Robinet de vasque style ancien",
+    "fullName": "Robinet de vasque style ancien",
     "category": "Vannes encastrées",
     "image": `${ASSET_BASE}/ext/bienseramik/bm43026510.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/antik-kurna-muslugu-bm43026510",
@@ -3725,8 +3725,8 @@ export const armaturlerData = [
   },
   {
     "id": 215,
-    "name": "Yön Değiştiricili Çıkış Ucu",
-    "fullName": "Yön Değiştiricili Çıkış Ucu - Round",
+    "name": "Sortie murale avec inverseur",
+    "fullName": "Sortie murale avec inverseur - Rond",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt26028115.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/yon-degistiricili-cikis-ucu-round-bt26028115",
@@ -3741,8 +3741,8 @@ export const armaturlerData = [
   },
   {
     "id": 216,
-    "name": "Yön Değiştiricili Çıkış Ucu",
-    "fullName": "Yön Değiştiricili Çıkış Ucu - Round Altın",
+    "name": "Sortie murale avec inverseur",
+    "fullName": "Sortie murale avec inverseur - Rond, or",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt26028316.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/yon-degistiricili-cikis-ucu-round-altin-bt26028316",
@@ -3757,8 +3757,8 @@ export const armaturlerData = [
   },
   {
     "id": 217,
-    "name": "Çıkış Ucu",
-    "fullName": "Çıkış Ucu - Round",
+    "name": "Sortie murale",
+    "fullName": "Sortie murale - Rond",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt26028118.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/cikis-ucu-round-bt26028118",
@@ -3773,8 +3773,8 @@ export const armaturlerData = [
   },
   {
     "id": 218,
-    "name": "Çıkış Ucu",
-    "fullName": "Çıkış Ucu - Round Altın",
+    "name": "Sortie murale",
+    "fullName": "Sortie murale - Rond, or",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt26028319.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/cikis-ucu-round-altin-bt26028319",
@@ -3789,8 +3789,8 @@ export const armaturlerData = [
   },
   {
     "id": 219,
-    "name": "Çıkış Ucu",
-    "fullName": "Çıkış Ucu - Round Mat Siyah",
+    "name": "Sortie murale",
+    "fullName": "Sortie murale - Rond, noir mat",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt26028533.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/cikis-ucu-round-mat-siyah-bt26028533",
@@ -3805,8 +3805,8 @@ export const armaturlerData = [
   },
   {
     "id": 220,
-    "name": "Yön Değiştiricili Çıkış Ucu",
-    "fullName": "Yön Değiştiricili Çıkış Ucu - Square",
+    "name": "Sortie murale avec inverseur",
+    "fullName": "Sortie murale avec inverseur - Carré",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt26028121.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/yon-degistiricili-cikis-ucu-square-bt26028121",
@@ -3821,8 +3821,8 @@ export const armaturlerData = [
   },
   {
     "id": 221,
-    "name": "Yön Değiştiricili Çıkış Ucu",
-    "fullName": "Yön Değiştiricili Çıkış Ucu - Square Altın",
+    "name": "Sortie murale avec inverseur",
+    "fullName": "Sortie murale avec inverseur - Carré, or",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt26028322.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/yon-degistiricili-cikis-ucu-square-altin-bt26028322",
@@ -3837,8 +3837,8 @@ export const armaturlerData = [
   },
   {
     "id": 222,
-    "name": "Yön Değiştiricili Çıkış Ucu",
-    "fullName": "Yön Değiştiricili Çıkış Ucu - Square Mat Siyah",
+    "name": "Sortie murale avec inverseur",
+    "fullName": "Sortie murale avec inverseur - Carré, noir mat",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt26028534.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/yon-degistiricili-cikis-ucu-square-mat-siyah-bt26028534",
@@ -3853,8 +3853,8 @@ export const armaturlerData = [
   },
   {
     "id": 223,
-    "name": "Çıkış Ucu",
-    "fullName": "Çıkış Ucu - Square",
+    "name": "Sortie murale",
+    "fullName": "Sortie murale - Carré",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt26028124.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/cikis-ucu-square-bt26028124",
@@ -3869,8 +3869,8 @@ export const armaturlerData = [
   },
   {
     "id": 224,
-    "name": "Çıkış Ucu",
-    "fullName": "Çıkış Ucu - Square Altın",
+    "name": "Sortie murale",
+    "fullName": "Sortie murale - Carré, or",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt26028325.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/cikis-ucu-square-altin-bt26028325",
@@ -3885,8 +3885,8 @@ export const armaturlerData = [
   },
   {
     "id": 225,
-    "name": "Çıkış Ucu",
-    "fullName": "Çıkış Ucu - Square Mat Siyah",
+    "name": "Sortie murale",
+    "fullName": "Sortie murale - Carré, noir mat",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt26028535.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/cikis-ucu-square-mat-siyah-bt26028535",
@@ -3901,8 +3901,8 @@ export const armaturlerData = [
   },
   {
     "id": 226,
-    "name": "Duş Çıkış Adaptörü",
-    "fullName": "Duş Çıkış Adaptörü - Round",
+    "name": "Adaptateur de sortie de douche",
+    "fullName": "Adaptateur de sortie de douche - Rond",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt16028110.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dus-cikis-adaptoru-round-bt16028110",
@@ -3916,8 +3916,8 @@ export const armaturlerData = [
   },
   {
     "id": 227,
-    "name": "Duş Çıkış Adaptörü",
-    "fullName": "Duş Çıkış Adaptörü - Round Altın",
+    "name": "Adaptateur de sortie de douche",
+    "fullName": "Adaptateur de sortie de douche - Rond, or",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt16028313.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dus-cikis-adaptoru-round-altin-bt16028313",
@@ -3931,8 +3931,8 @@ export const armaturlerData = [
   },
   {
     "id": 228,
-    "name": "Duş Çıkış Adaptörü",
-    "fullName": "Duş Çıkış Adaptörü - Round Mat Siyah",
+    "name": "Adaptateur de sortie de douche",
+    "fullName": "Adaptateur de sortie de douche - Rond, noir mat",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt16028531.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dus-cikis-adaptoru-round-mat-siyah-bt16028531",
@@ -3946,8 +3946,8 @@ export const armaturlerData = [
   },
   {
     "id": 229,
-    "name": "Duş Çıkış Adaptörü",
-    "fullName": "Duş Çıkış Adaptörü - Square",
+    "name": "Adaptateur de sortie de douche",
+    "fullName": "Adaptateur de sortie de douche - Carré",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt16028109.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dus-cikis-adaptoru-square-bt16028109",
@@ -3961,8 +3961,8 @@ export const armaturlerData = [
   },
   {
     "id": 230,
-    "name": "Duş Çıkış Adaptörü",
-    "fullName": "Duş Çıkış Adaptörü - Square Altın",
+    "name": "Adaptateur de sortie de douche",
+    "fullName": "Adaptateur de sortie de douche - Carré, or",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt16028311.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dus-cikis-adaptoru-square-altin-bt16028311",
@@ -3976,8 +3976,8 @@ export const armaturlerData = [
   },
   {
     "id": 231,
-    "name": "Duş Çıkış Adaptörü",
-    "fullName": "Duş Çıkış Adaptörü - Square Mat Siyah",
+    "name": "Adaptateur de sortie de douche",
+    "fullName": "Adaptateur de sortie de douche - Carré, noir mat",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt16028530.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dus-cikis-adaptoru-square-mat-siyah-bt16028530",
@@ -3991,8 +3991,8 @@ export const armaturlerData = [
   },
   {
     "id": 232,
-    "name": "Lavabo Sifonu",
-    "fullName": "Lavabo Sifonu - S Borulu",
+    "name": "Siphon de lavabo",
+    "fullName": "Siphon de lavabo - Tube en S",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt46035101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/lavabo-sifonu-s-borulu-bt46035101",
@@ -4006,8 +4006,8 @@ export const armaturlerData = [
   },
   {
     "id": 233,
-    "name": "Lavabo Sifonu",
-    "fullName": "Lavabo Sifonu - T Borulu",
+    "name": "Siphon de lavabo",
+    "fullName": "Siphon de lavabo - Tube en T",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt46035102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/lavabo-sifonu-t-borulu-bt46035102",
@@ -4021,8 +4021,8 @@ export const armaturlerData = [
   },
   {
     "id": 234,
-    "name": "Basmalı Sifon Üst Grup",
-    "fullName": "Basmalı Sifon Üst Grup - Taşma Delikli",
+    "name": "Bonde clic-clac",
+    "fullName": "Bonde clic-clac - Avec trop-plein",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt46035103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/basmali-sifon-ust-grup-tasma-delikli-bt46035103",
@@ -4036,8 +4036,8 @@ export const armaturlerData = [
   },
   {
     "id": 235,
-    "name": "Basmalı Sifon Üst Grup",
-    "fullName": "Basmalı Sifon Üst Grup - Taşma Deliksiz",
+    "name": "Bonde clic-clac",
+    "fullName": "Bonde clic-clac - Sans trop-plein",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt46035104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/basmali-sifon-ust-grup-tasma-deliksiz-bt46035104",
@@ -4051,8 +4051,8 @@ export const armaturlerData = [
   },
   {
     "id": 236,
-    "name": "Sabit Sifon Üst Grup",
-    "fullName": "Sabit Sifon Üst Grup",
+    "name": "Bonde fixe",
+    "fullName": "Bonde fixe",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt46035108.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/sabit-sifon-ust-grup-bt46035108",
@@ -4066,8 +4066,8 @@ export const armaturlerData = [
   },
   {
     "id": 237,
-    "name": "Süzgeç Sifon Üst Grup",
-    "fullName": "Süzgeç Sifon Üst Grup",
+    "name": "Bonde à grille",
+    "fullName": "Bonde à grille",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt46035105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/suzgec-sifon-ust-grup-bt46035105",
@@ -4081,8 +4081,8 @@ export const armaturlerData = [
   },
   {
     "id": 238,
-    "name": "Duş Kanalı",
-    "fullName": "Duş Kanalı - 360 Derece Ayarlı",
+    "name": "Caniveau de douche",
+    "fullName": "Caniveau de douche - Réglable à 360°",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt56069101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dus-kanali-360-derece-ayarli-bt56069101",
@@ -4097,8 +4097,8 @@ export const armaturlerData = [
   },
   {
     "id": 239,
-    "name": "Duş Kanalı",
-    "fullName": "Duş Kanalı - 360 Derece Ayarlı",
+    "name": "Caniveau de douche",
+    "fullName": "Caniveau de douche - Réglable à 360°",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt56069102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dus-kanali-360-derece-ayarli-bt56069102",
@@ -4113,8 +4113,8 @@ export const armaturlerData = [
   },
   {
     "id": 240,
-    "name": "Duş Kanalı",
-    "fullName": "Duş Kanalı - 360 Derece Ayarlı",
+    "name": "Caniveau de douche",
+    "fullName": "Caniveau de douche - Réglable à 360°",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt56069103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dus-kanali-360-derece-ayarli-bt56069103",
@@ -4129,8 +4129,8 @@ export const armaturlerData = [
   },
   {
     "id": 241,
-    "name": "Duş Kanalı",
-    "fullName": "Duş Kanalı - 360 Derece Ayarlı",
+    "name": "Caniveau de douche",
+    "fullName": "Caniveau de douche - Réglable à 360°",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt56069104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/dus-kanali-360-derece-ayarli-bt56069104",
@@ -4145,8 +4145,8 @@ export const armaturlerData = [
   },
   {
     "id": 242,
-    "name": "Yer Süzgeci",
-    "fullName": "Yer Süzgeci - 360 Derece Yandan Ayarlı",
+    "name": "Siphon de sol",
+    "fullName": "Siphon de sol - Sortie latérale réglable à 360°",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt56069105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/yer-suzgeci-360-derece-yandan-ayarli-bt56069105",
@@ -4161,8 +4161,8 @@ export const armaturlerData = [
   },
   {
     "id": 243,
-    "name": "Yer Süzgeci",
-    "fullName": "Yer Süzgeci - 360 Derece Yandan Ayarlı",
+    "name": "Siphon de sol",
+    "fullName": "Siphon de sol - Sortie latérale réglable à 360°",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt56069107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/yer-suzgeci-360-derece-yandan-ayarli-bt56069107",
@@ -4177,8 +4177,8 @@ export const armaturlerData = [
   },
   {
     "id": 244,
-    "name": "Yer Süzgeci",
-    "fullName": "Yer Süzgeci - Alttan Çıkışlı",
+    "name": "Siphon de sol",
+    "fullName": "Siphon de sol - Sortie verticale",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt56069106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/yer-suzgeci-alttan-cikisli-bt56069106",
@@ -4193,8 +4193,8 @@ export const armaturlerData = [
   },
   {
     "id": 245,
-    "name": "Yer Süzgeci",
-    "fullName": "Yer Süzgeci - Alttan Çıkışlı",
+    "name": "Siphon de sol",
+    "fullName": "Siphon de sol - Sortie verticale",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt56069108.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/yer-suzgeci-alttan-cikisli-bt56069108",
@@ -4209,8 +4209,8 @@ export const armaturlerData = [
   },
   {
     "id": 246,
-    "name": "Uzatma",
-    "fullName": "Uzatma",
+    "name": "Rallonge",
+    "fullName": "Rallonge",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt36036101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/uzatma-bt36036101",
@@ -4225,8 +4225,8 @@ export const armaturlerData = [
   },
   {
     "id": 247,
-    "name": "Uzatma",
-    "fullName": "Uzatma",
+    "name": "Rallonge",
+    "fullName": "Rallonge",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt36036102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/uzatma-bt36036102",
@@ -4241,8 +4241,8 @@ export const armaturlerData = [
   },
   {
     "id": 248,
-    "name": "Uzatma",
-    "fullName": "Uzatma",
+    "name": "Rallonge",
+    "fullName": "Rallonge",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt36036103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/uzatma-bt36036103",
@@ -4257,8 +4257,8 @@ export const armaturlerData = [
   },
   {
     "id": 249,
-    "name": "Uzatma",
-    "fullName": "Uzatma",
+    "name": "Rallonge",
+    "fullName": "Rallonge",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt36036104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/uzatma-bt36036104",
@@ -4273,8 +4273,8 @@ export const armaturlerData = [
   },
   {
     "id": 250,
-    "name": "Uzatma",
-    "fullName": "Uzatma",
+    "name": "Rallonge",
+    "fullName": "Rallonge",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt36036105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/uzatma-bt36036105",
@@ -4289,8 +4289,8 @@ export const armaturlerData = [
   },
   {
     "id": 251,
-    "name": "Uzatma",
-    "fullName": "Uzatma",
+    "name": "Rallonge",
+    "fullName": "Rallonge",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt36036106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/uzatma-bt36036106",
@@ -4305,8 +4305,8 @@ export const armaturlerData = [
   },
   {
     "id": 252,
-    "name": "Uzatma",
-    "fullName": "Uzatma",
+    "name": "Rallonge",
+    "fullName": "Rallonge",
     "category": "Accessoires douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt36036107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/armaturler/uzatma-bt36036107",

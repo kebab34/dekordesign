@@ -170,7 +170,7 @@ const BienListPage = ({ catalog }) => {
                 <div className="bc-img-wrapper">
                   <img
                     src={product.image}
-                    alt={product.name}
+                    alt={product.fullName}
                     className="bc-img"
                     loading="lazy"
                     onError={e => { e.target.style.opacity = '0.3'; }}

@@ -4,8 +4,8 @@ import { ASSET_BASE } from '../config/assets.js';
 export const dusData = [
   {
     "id": 1,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası Yatay 3F Krom",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré horizontal 3 voies, chrome",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb25037132.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-yatay-3f-krom-bb25037132",
@@ -20,8 +20,8 @@ export const dusData = [
   },
   {
     "id": 2,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası Yatay 3F Altın",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré horizontal 3 voies, or",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb25037333.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-yatay-3f-altin-bb25037333",
@@ -36,8 +36,8 @@ export const dusData = [
   },
   {
     "id": 3,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası Yatay 3F Rose Gold",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré horizontal 3 voies, rose gold",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb25037234.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-yatay-3f-rose-gold-bb25037234",
@@ -52,8 +52,8 @@ export const dusData = [
   },
   {
     "id": 4,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası Yatay 3F Mat Siyah",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré horizontal 3 voies, noir mat",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb25037535.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-yatay-3f-mat-siyah-bb25037535",
@@ -68,8 +68,8 @@ export const dusData = [
   },
   {
     "id": 5,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası Yatay 3F Siyah Taşlı",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré horizontal 3 voies, pierre noire",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb25037146.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-yatay-3f-siyah-tasli-bb25037146",
@@ -84,8 +84,8 @@ export const dusData = [
   },
   {
     "id": 6,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası Yatay 3F Beyaz Taşlı",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré horizontal 3 voies, pierre blanche",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb25037147.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-yatay-3f-beyaz-tasli-bb25037147",
@@ -100,8 +100,8 @@ export const dusData = [
   },
   {
     "id": 7,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası Yatay 3F Beyaz Camlı",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré horizontal 3 voies, verre blanc",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb25037148.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-yatay-3f-beyaz-camli-bb25037148",
@@ -116,8 +116,8 @@ export const dusData = [
   },
   {
     "id": 8,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası Yatay 3F Siyah Camlı",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré horizontal 3 voies, verre noir",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb25037549.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-yatay-3f-siyah-camli-bb25037549",
@@ -132,8 +132,8 @@ export const dusData = [
   },
   {
     "id": 9,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 3F Round Sıva Üstü",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré 3 voies, façade ronde",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb35037139.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-3f-round-siva-ustu-bb35037139",
@@ -148,8 +148,8 @@ export const dusData = [
   },
   {
     "id": 10,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 3F Square Sıva Üstü",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré 3 voies, façade carrée",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb35037140.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-3f-square-siva-ustu-bb35037140",
@@ -164,8 +164,8 @@ export const dusData = [
   },
   {
     "id": 11,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 3F Round Square Sıva Altı",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré 3 voies, corps à encastrer rond et carré",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb45037145.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-3f-round-square-siva-alti-bb45037145",
@@ -179,8 +179,8 @@ export const dusData = [
   },
   {
     "id": 12,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 2F Round Sıva Üstü",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré 2 voies, façade ronde",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb35037113.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-2f-round-siva-ustu-bb35037113",
@@ -195,8 +195,8 @@ export const dusData = [
   },
   {
     "id": 13,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 2F Round Sıva Üstü Altın",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré 2 voies, façade ronde, or",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb35037320.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-2f-round-siva-ustu-altin-bb35037320",
@@ -211,8 +211,8 @@ export const dusData = [
   },
   {
     "id": 14,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 2F Round Sıva Üstü Mat Siyah",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré 2 voies, façade ronde, noir mat",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb35037536.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-2f-round-siva-ustu-mat-siyah-bb35037536",
@@ -227,8 +227,8 @@ export const dusData = [
   },
   {
     "id": 15,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 2F Square Sıva Üstü",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré 2 voies, façade carrée",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb35037114.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-2f-square-siva-ustu-bb35037114",
@@ -243,8 +243,8 @@ export const dusData = [
   },
   {
     "id": 16,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 2F Square Sıva Üstü Altın",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré 2 voies, façade carrée, or",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb35037321.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-2f-square-siva-ustu-altin-bb35037321",
@@ -259,8 +259,8 @@ export const dusData = [
   },
   {
     "id": 17,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 2F Square Sıva Üstü Mat Siyah",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré 2 voies, façade carrée, noir mat",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb35037537.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-2f-square-siva-ustu-mat-siyah-bb35037537",
@@ -275,8 +275,8 @@ export const dusData = [
   },
   {
     "id": 18,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 2F Round Square Sıva Altı",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré 2 voies, corps à encastrer rond et carré",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb45037144.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-2f-round-square-siva-alti-bb45037144",
@@ -291,8 +291,8 @@ export const dusData = [
   },
   {
     "id": 19,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 2F Round Square Sıva Altı Altın",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré 2 voies, corps à encastrer rond et carré, or",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb45037350.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-2f-round-square-siva-alti-altin-bb45037350",
@@ -307,8 +307,8 @@ export const dusData = [
   },
   {
     "id": 20,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 2F Round Square Sıva Altı Mat Siyah",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur bain-douche encastré 2 voies, corps à encastrer rond et carré, noir mat",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb45037552.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-2f-round-square-siva-alti-mat-siyah-bb45037552",
@@ -323,8 +323,8 @@ export const dusData = [
   },
   {
     "id": 21,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Duş Bataryası Round Sıva Üstü",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur douche encastré, façade ronde",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb65037116.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-dus-bataryasi-round-siva-ustu-bb65037116",
@@ -339,8 +339,8 @@ export const dusData = [
   },
   {
     "id": 22,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Duş Bataryası Square Sıva Üstü",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur douche encastré, façade carrée",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb65037117.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-dus-bataryasi-square-siva-ustu-bb65037117",
@@ -355,8 +355,8 @@ export const dusData = [
   },
   {
     "id": 23,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Duş Bataryası Round Square Sıva Altı",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Mitigeur douche encastré, corps à encastrer rond et carré",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb75037118.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-dus-bataryasi-round-square-siva-alti-BB75037118",
@@ -371,8 +371,8 @@ export const dusData = [
   },
   {
     "id": 24,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 2F Round Seti",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Ensemble mitigeur bain-douche encastré 2 voies, rond",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb25037142.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-2f-round-seti-bb25037142",
@@ -387,8 +387,8 @@ export const dusData = [
   },
   {
     "id": 25,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 2F Round Seti Altın",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Ensemble mitigeur bain-douche encastré 2 voies, rond, or",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb25037364.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-2f-round-seti-altin-bb25037364",
@@ -403,8 +403,8 @@ export const dusData = [
   },
   {
     "id": 26,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 2F Round Seti Mat Siyah",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Ensemble mitigeur bain-douche encastré 2 voies, rond, noir mat",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb25037563.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-2f-round-seti-mat-siyah-bb25037563",
@@ -419,8 +419,8 @@ export const dusData = [
   },
   {
     "id": 27,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 2F Square Seti",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Ensemble mitigeur bain-douche encastré 2 voies, carré",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb25037143.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-2f-square-seti-bb25037143",
@@ -435,8 +435,8 @@ export const dusData = [
   },
   {
     "id": 28,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 2F Square Seti Altın",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Ensemble mitigeur bain-douche encastré 2 voies, carré, or",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb25037367.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-2f-square-seti-altin-bb25037367",
@@ -451,8 +451,8 @@ export const dusData = [
   },
   {
     "id": 29,
-    "name": "Water Flowbox Sistemleri",
-    "fullName": "Water Flowbox Sistemleri - Ankastre Banyo Bataryası 2F Square Seti Mat Siyah",
+    "name": "Water Flowbox",
+    "fullName": "Water Flowbox - Ensemble mitigeur bain-douche encastré 2 voies, carré, noir mat",
     "category": "Systèmes de douche complets",
     "image": `${ASSET_BASE}/ext/bienseramik/bb25037566.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/water-flowbox-sistemleri-ankastre-banyo-bataryasi-2f-square-seti-mat-siyah-bb25037566",
@@ -467,8 +467,8 @@ export const dusData = [
   },
   {
     "id": 30,
-    "name": "Comfort Rain Sistemleri",
-    "fullName": "Comfort Rain Sistemleri - Duş Kolonu Mat Siyah",
+    "name": "Comfort Rain",
+    "fullName": "Comfort Rain - Colonne de douche, noir mat",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb95024504.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/comfort-rain-sistemleri-dus-kolonu-mat-siyah-bb95024504",
@@ -483,8 +483,8 @@ export const dusData = [
   },
   {
     "id": 31,
-    "name": "Comfort Rain Sistemleri",
-    "fullName": "Comfort Rain Sistemleri - Duş Kolonu Beyaz",
+    "name": "Comfort Rain",
+    "fullName": "Comfort Rain - Colonne de douche, blanc",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb95024405.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/comfort-rain-sistemleri-dus-kolonu-beyaz-bb95024405",
@@ -499,8 +499,8 @@ export const dusData = [
   },
   {
     "id": 32,
-    "name": "Comfort Rain Sistemleri",
-    "fullName": "Comfort Rain Sistemleri - Duş Kolonu Krom",
+    "name": "Comfort Rain",
+    "fullName": "Comfort Rain - Colonne de douche, chrome",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bb95024106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/comfort-rain-sistemleri-dus-kolonu-krom-bb95024106",
@@ -516,7 +516,7 @@ export const dusData = [
   {
     "id": 33,
     "name": "Capri",
-    "fullName": "Capri - Mafsallı Üst Takım 3F",
+    "fullName": "Capri - Ensemble de douche articulé, douchette 3 jets",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033128.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/capri-mafsalli-ust-takim-3f-bd14033128",
@@ -533,7 +533,7 @@ export const dusData = [
   {
     "id": 34,
     "name": "Leo",
-    "fullName": "Leo - Mafsallı Üst Takım 1F",
+    "fullName": "Leo - Ensemble de douche articulé, douchette 1 jet",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033116.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/leo-mafsalli-ust-takim-1f-bd14033116",
@@ -550,7 +550,7 @@ export const dusData = [
   {
     "id": 35,
     "name": "Goya",
-    "fullName": "Goya - Mafsallı Üst Takım 1F",
+    "fullName": "Goya - Ensemble de douche articulé, douchette 1 jet",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033117.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/goya-mafsalli-ust-takim-1f-bd14033117",
@@ -567,7 +567,7 @@ export const dusData = [
   {
     "id": 36,
     "name": "Torres",
-    "fullName": "Torres - Mafsallı Üst Takım 5F",
+    "fullName": "Torres - Ensemble de douche articulé, douchette 5 jets",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/torres-mafsalli-ust-takim-5f-bd14033103",
@@ -584,7 +584,7 @@ export const dusData = [
   {
     "id": 37,
     "name": "Casso",
-    "fullName": "Casso - Mafsallı Üst Takım 1F",
+    "fullName": "Casso - Ensemble de douche articulé, douchette 1 jet",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/casso-mafsalli-ust-takim-1f-bd14033104",
@@ -600,7 +600,7 @@ export const dusData = [
   {
     "id": 38,
     "name": "Pruva",
-    "fullName": "Pruva - Mafsallı Üst Takım 3F",
+    "fullName": "Pruva - Ensemble de douche articulé, douchette 3 jets",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033118.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/pruva-mafsalli-ust-takim-3f-bd14033118",
@@ -617,7 +617,7 @@ export const dusData = [
   {
     "id": 39,
     "name": "Pruva",
-    "fullName": "Pruva - Mafsallı Üst Takım 3F Siyah",
+    "fullName": "Pruva - Ensemble de douche articulé, douchette 3 jets, noir",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033519.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/pruva-mafsalli-ust-takim-3f-siyah-bd14033519",
@@ -634,7 +634,7 @@ export const dusData = [
   {
     "id": 40,
     "name": "Pruva",
-    "fullName": "Pruva - Mafsallı Üst Takım 3F Siyah Altın",
+    "fullName": "Pruva - Ensemble de douche articulé, douchette 3 jets, noir et or",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033520.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/pruva-mafsalli-ust-takim-3f-siyah-altin-bd14033520",
@@ -651,7 +651,7 @@ export const dusData = [
   {
     "id": 41,
     "name": "Pruva",
-    "fullName": "Pruva - Mafsallı Üst Takım 3F Krom Altın",
+    "fullName": "Pruva - Ensemble de douche articulé, douchette 3 jets, chrome et or",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033522.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/pruva-mafsalli-ust-takim-3f-krom-altin-bd14033522",
@@ -668,7 +668,7 @@ export const dusData = [
   {
     "id": 42,
     "name": "Salvo Plus",
-    "fullName": "Salvo Plus - Mafsallı Üst Takım 3F",
+    "fullName": "Salvo Plus - Ensemble de douche articulé, douchette 3 jets",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033123.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/salvo-plus-mafsalli-ust-takim-3f-bd14033123",
@@ -685,7 +685,7 @@ export const dusData = [
   {
     "id": 43,
     "name": "Salvo Plus",
-    "fullName": "Salvo Plus - Mafsallı Üst Takım 3F Siyah",
+    "fullName": "Salvo Plus - Ensemble de douche articulé, douchette 3 jets, noir",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033524.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/salvo-plus-mafsalli-ust-takim-3f-siyah-bd14033524",
@@ -702,7 +702,7 @@ export const dusData = [
   {
     "id": 44,
     "name": "Salvo Plus",
-    "fullName": "Salvo Plus - Mafsallı Üst Takım 3F Siyah Bakır",
+    "fullName": "Salvo Plus - Ensemble de douche articulé, douchette 3 jets, noir et cuivre",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033525.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/salvo-plus-mafsalli-ust-takim-3f-siyah-bakir-bd14033525",
@@ -719,7 +719,7 @@ export const dusData = [
   {
     "id": 45,
     "name": "Salvo Plus",
-    "fullName": "Salvo Plus - Mafsallı Üst Takım 3F Krom Bakır",
+    "fullName": "Salvo Plus - Ensemble de douche articulé, douchette 3 jets, chrome et cuivre",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033527.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/salvo-plus-mafsalli-ust-takim-3f-krom-bakir-bd14033527",
@@ -736,7 +736,7 @@ export const dusData = [
   {
     "id": 46,
     "name": "Hermes",
-    "fullName": "Hermes - Mafsallı Üst Takım 3F",
+    "fullName": "Hermes - Ensemble de douche articulé, douchette 3 jets",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033109.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/hermes-mafsalli-ust-takim-3f-bd14033109",
@@ -753,7 +753,7 @@ export const dusData = [
   {
     "id": 47,
     "name": "Ferra Colours",
-    "fullName": "Ferra Colours - Mafsallı Üst Takım 3F",
+    "fullName": "Ferra Colours - Ensemble de douche articulé, douchette 3 jets",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033512.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ferra-colours-mafsalli-ust-takim-3f-bd14033512",
@@ -770,7 +770,7 @@ export const dusData = [
   {
     "id": 48,
     "name": "Flat Colours",
-    "fullName": "Flat Colours - Mafsallı Üst Takım 3F",
+    "fullName": "Flat Colours - Ensemble de douche articulé, douchette 3 jets",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033513.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/flat-colours-mafsalli-ust-takim-3f-bd14033513",
@@ -787,7 +787,7 @@ export const dusData = [
   {
     "id": 49,
     "name": "Hermes",
-    "fullName": "Hermes - Mafsallı Üst Takım 3F Altın",
+    "fullName": "Hermes - Ensemble de douche articulé, douchette 3 jets, or",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd14033315.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/hermes-mafsalli-ust-takim-3f-altin-bd14033315",
@@ -804,7 +804,7 @@ export const dusData = [
   {
     "id": 50,
     "name": "Capri",
-    "fullName": "Capri - Hareketli Üst Takım 3F",
+    "fullName": "Capri - Ensemble de douche sur barre, douchette 3 jets",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031130.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/capri-hareketli-ust-takim-3f-bd24031130",
@@ -820,7 +820,7 @@ export const dusData = [
   {
     "id": 51,
     "name": "Leo",
-    "fullName": "Leo - Hareketli Üst Takım 1F",
+    "fullName": "Leo - Ensemble de douche sur barre, douchette 1 jet",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031118.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/leo-hareketli-ust-takim-1f-bd24031118",
@@ -837,7 +837,7 @@ export const dusData = [
   {
     "id": 52,
     "name": "Goya",
-    "fullName": "Goya - Hareketli Üst Takım 1F",
+    "fullName": "Goya - Ensemble de douche sur barre, douchette 1 jet",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031119.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/goya-hareketli-ust-takim-1f-bd24031119",
@@ -854,7 +854,7 @@ export const dusData = [
   {
     "id": 53,
     "name": "Torres",
-    "fullName": "Torres - Hareketli Üst Takım 5F",
+    "fullName": "Torres - Ensemble de douche sur barre, douchette 5 jets",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/torres-hareketli-ust-takim-5f-bd24031103",
@@ -871,7 +871,7 @@ export const dusData = [
   {
     "id": 54,
     "name": "Casso",
-    "fullName": "Casso - Hareketli Üst Takım",
+    "fullName": "Casso - Ensemble de douche sur barre",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/casso-hareketli-ust-takim-bd24031104",
@@ -887,7 +887,7 @@ export const dusData = [
   {
     "id": 55,
     "name": "Pruva",
-    "fullName": "Pruva - Hareketli Üst Takım 3F",
+    "fullName": "Pruva - Ensemble de douche sur barre, douchette 3 jets",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031120.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/pruva-hareketli-ust-takim-3f-bd24031120",
@@ -904,7 +904,7 @@ export const dusData = [
   {
     "id": 56,
     "name": "Pruva",
-    "fullName": "Pruva - Hareketli Üst Takım 3F Siyah",
+    "fullName": "Pruva - Ensemble de douche sur barre, douchette 3 jets, noir",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031521.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/pruva-hareketli-ust-takim-3f-siyah-bd24031521",
@@ -921,7 +921,7 @@ export const dusData = [
   {
     "id": 57,
     "name": "Pruva",
-    "fullName": "Pruva - Hareketli Üst Takım 3F Siyah Altın",
+    "fullName": "Pruva - Ensemble de douche sur barre, douchette 3 jets, noir et or",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031522.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/pruva-hareketli-ust-takim-3f-siyah-altin-bd24031522",
@@ -938,7 +938,7 @@ export const dusData = [
   {
     "id": 58,
     "name": "Pruva",
-    "fullName": "Pruva - Hareketli Üst Takım 3F Krom Altın",
+    "fullName": "Pruva - Ensemble de douche sur barre, douchette 3 jets, chrome et or",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031524.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/pruva-hareketli-ust-takim-3f-krom-altin-bd24031524",
@@ -955,7 +955,7 @@ export const dusData = [
   {
     "id": 59,
     "name": "Salvo Plus",
-    "fullName": "Salvo Plus - Hareketli Üst Takım 3F",
+    "fullName": "Salvo Plus - Ensemble de douche sur barre, douchette 3 jets",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031125.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/salvo-plus-hareketli-ust-takim-3f-bd24031125",
@@ -972,7 +972,7 @@ export const dusData = [
   {
     "id": 60,
     "name": "Salvo Plus",
-    "fullName": "Salvo Plus - Hareketli Üst Takım 3F Siyah",
+    "fullName": "Salvo Plus - Ensemble de douche sur barre, douchette 3 jets, noir",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031526.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/salvo-plus-hareketli-ust-takim-3f-siyah-bd24031526",
@@ -989,7 +989,7 @@ export const dusData = [
   {
     "id": 61,
     "name": "Salvo Plus",
-    "fullName": "Salvo Plus - Hareketli Üst Takım 3F Siyah Bakır",
+    "fullName": "Salvo Plus - Ensemble de douche sur barre, douchette 3 jets, noir et cuivre",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031527.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/salvo-plus-hareketli-ust-takim-3f-siyah-bakir-bd24031527",
@@ -1006,7 +1006,7 @@ export const dusData = [
   {
     "id": 62,
     "name": "Salvo Plus",
-    "fullName": "Salvo Plus - Hareketli Üst Takım 3F Krom Bakır",
+    "fullName": "Salvo Plus - Ensemble de douche sur barre, douchette 3 jets, chrome et cuivre",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031529.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/salvo-plus-hareketli-ust-takim-3f-krom-bakir-bd24031529",
@@ -1023,7 +1023,7 @@ export const dusData = [
   {
     "id": 63,
     "name": "Hermes",
-    "fullName": "Hermes - Hareketli Üst Takım 3F",
+    "fullName": "Hermes - Ensemble de douche sur barre, douchette 3 jets",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031109.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/hermes-hareketli-ust-takim-3f-bd24031109",
@@ -1040,7 +1040,7 @@ export const dusData = [
   {
     "id": 64,
     "name": "Hermes",
-    "fullName": "Hermes - Hareketli Üst Takım 3F Rose Gold",
+    "fullName": "Hermes - Ensemble de douche sur barre, douchette 3 jets, rose gold",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031210.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/hermes-hareketli-ust-takim-3f-rose-gold-bd24031210",
@@ -1057,7 +1057,7 @@ export const dusData = [
   {
     "id": 65,
     "name": "Hermes",
-    "fullName": "Hermes - Hareketli Üst Takım 3F Altın",
+    "fullName": "Hermes - Ensemble de douche sur barre, douchette 3 jets, or",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031311.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/hermes-hareketli-ust-takim-3f-altin-bd24031311",
@@ -1074,7 +1074,7 @@ export const dusData = [
   {
     "id": 66,
     "name": "Hermes",
-    "fullName": "Hermes - Hareketli Üst Takım 3F Gun Metal",
+    "fullName": "Hermes - Ensemble de douche sur barre, douchette 3 jets, gun metal",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031531.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/hermes-hareketli-ust-takim-3f-gun-metal-bd24031531",
@@ -1091,7 +1091,7 @@ export const dusData = [
   {
     "id": 67,
     "name": "Hermes",
-    "fullName": "Hermes - Hareketli Üst Takım 3F Mat Bronz",
+    "fullName": "Hermes - Ensemble de douche sur barre, douchette 3 jets, bronze mat",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031532.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/hermes-hareketli-ust-takim-3f-mat-bronz-bd24031532",
@@ -1108,7 +1108,7 @@ export const dusData = [
   {
     "id": 68,
     "name": "Hermes",
-    "fullName": "Hermes - Hareketli Üst Takım 3F Mat Fırçalı Nikel",
+    "fullName": "Hermes - Ensemble de douche sur barre, douchette 3 jets, nickel brossé mat",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031633.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/hermes-hareketli-ust-takim-3f-mat-fircali-nikel-bd24031633",
@@ -1125,7 +1125,7 @@ export const dusData = [
   {
     "id": 69,
     "name": "Hermes",
-    "fullName": "Hermes - Hareketli Üst Takım 3F Mat Fırçalı Altın",
+    "fullName": "Hermes - Ensemble de douche sur barre, douchette 3 jets, or brossé mat",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031334.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/hermes-hareketli-ust-takim-3f-mat-fircali-altin-bd24031334",
@@ -1142,7 +1142,7 @@ export const dusData = [
   {
     "id": 70,
     "name": "Hermes",
-    "fullName": "Hermes - Hareketli Üst Takım 3F Mat Fırçalı Rose Gold",
+    "fullName": "Hermes - Ensemble de douche sur barre, douchette 3 jets, rose gold brossé mat",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031235.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/hermes-hareketli-ust-takim-3f-mat-fircali-rose-gold-bd24031235",
@@ -1159,7 +1159,7 @@ export const dusData = [
   {
     "id": 71,
     "name": "Ferra Colours",
-    "fullName": "Ferra Colours - Hareketli Üst Takım 3F",
+    "fullName": "Ferra Colours - Ensemble de douche sur barre, douchette 3 jets",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031516.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ferra-colours-hareketli-ust-takim-3f-bd24031516",
@@ -1176,7 +1176,7 @@ export const dusData = [
   {
     "id": 72,
     "name": "Flat Colours",
-    "fullName": "Flat Colours - Hareketli Üst Takım 3F",
+    "fullName": "Flat Colours - Ensemble de douche sur barre, douchette 3 jets",
     "category": "Ensembles de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd24031517.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/flat-colours-hareketli-ust-takim-3f-bd24031517",
@@ -1192,15 +1192,15 @@ export const dusData = [
   },
   {
     "id": 73,
-    "name": "Duş Paneli",
-    "fullName": "Duş Paneli - 5 Yollu Bambu",
+    "name": "Panneau de douche",
+    "fullName": "Panneau de douche - 5 fonctions, bambou",
     "category": "Panneaux de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd54057101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/dus-paneli-5-yollu-bambu-BD54057101",
     "specs": {
       "Référence": "BD54057101",
-      "Série": "Duş Paneli",
-      "Dimensions": "1400x200 cm",
+      "Série": "Panneau de douche",
+      "Dimensions": "1400x200 mm",
       "Couleur": "Bambou",
       "Quantité par carton": "1",
       "Type": "Panneau de douche"
@@ -1209,15 +1209,15 @@ export const dusData = [
   },
   {
     "id": 74,
-    "name": "Duş Paneli",
-    "fullName": "Duş Paneli - 5 Yollu Rose Gold",
+    "name": "Panneau de douche",
+    "fullName": "Panneau de douche - 5 fonctions, rose gold",
     "category": "Panneaux de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd54057104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/dus-paneli-5-yollu-rose-gold-bd54057104",
     "specs": {
       "Référence": "BD54057104",
-      "Série": "Duş Paneli",
-      "Dimensions": "1400x200 cm",
+      "Série": "Panneau de douche",
+      "Dimensions": "1400x200 mm",
       "Couleur": "Or rose",
       "Quantité par carton": "1",
       "Type": "Panneau de douche"
@@ -1226,15 +1226,15 @@ export const dusData = [
   },
   {
     "id": 75,
-    "name": "Duş Paneli",
-    "fullName": "Duş Paneli - 5 Yollu Black Mirror",
+    "name": "Panneau de douche",
+    "fullName": "Panneau de douche - 5 fonctions, miroir noir",
     "category": "Panneaux de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd54057105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/dus-paneli-5-yollu-black-mirror-bd54057105",
     "specs": {
       "Référence": "BD54057105",
-      "Série": "Duş Paneli",
-      "Dimensions": "1400x200 cm",
+      "Série": "Panneau de douche",
+      "Dimensions": "1400x200 mm",
       "Couleur": "Miroir noir",
       "Quantité par carton": "1",
       "Type": "Panneau de douche"
@@ -1243,15 +1243,15 @@ export const dusData = [
   },
   {
     "id": 76,
-    "name": "Duş Paneli",
-    "fullName": "Duş Paneli - 4 Yollu",
+    "name": "Panneau de douche",
+    "fullName": "Panneau de douche - 4 fonctions",
     "category": "Panneaux de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd54057103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/dus-paneli-4-yollu-bd54057103",
     "specs": {
       "Référence": "BD54057103",
-      "Série": "Duş Paneli",
-      "Dimensions": "1400x200 cm",
+      "Série": "Panneau de douche",
+      "Dimensions": "1400x200 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "1",
       "Type": "Panneau de douche"
@@ -1260,15 +1260,15 @@ export const dusData = [
   },
   {
     "id": 77,
-    "name": "Duş Paneli",
-    "fullName": "Duş Paneli - 3 Yollu",
+    "name": "Panneau de douche",
+    "fullName": "Panneau de douche - 3 fonctions",
     "category": "Panneaux de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd54057102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/dus-paneli-3-yollu-bd54057102",
     "specs": {
       "Référence": "BD54057102",
-      "Série": "Duş Paneli",
-      "Dimensions": "1400x200 cm",
+      "Série": "Panneau de douche",
+      "Dimensions": "1400x200 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "1",
       "Type": "Panneau de douche"
@@ -1278,7 +1278,7 @@ export const dusData = [
   {
     "id": 78,
     "name": "Sera",
-    "fullName": "Sera - Duş Kolonu",
+    "fullName": "Sera - Colonne de douche",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/sera-dus-kolonu-bd44029101",
@@ -1295,7 +1295,7 @@ export const dusData = [
   {
     "id": 79,
     "name": "Torres",
-    "fullName": "Torres - Duş Kolonu",
+    "fullName": "Torres - Colonne de douche",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/torres-dus-kolonu-bd44029102",
@@ -1312,7 +1312,7 @@ export const dusData = [
   {
     "id": 80,
     "name": "Alesta",
-    "fullName": "Alesta - Duş Kolonu",
+    "fullName": "Alesta - Colonne de douche",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/alesta-dus-kolonu-bd44029103",
@@ -1329,14 +1329,14 @@ export const dusData = [
   {
     "id": 81,
     "name": "Casso",
-    "fullName": "Casso - Duş Kolonu",
+    "fullName": "Casso - Colonne de douche",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/casso-dus-kolonu-bd44029104",
     "specs": {
       "Référence": "BD44029104",
       "Série": "Casso",
-      "Dimensions": "225x225 cm",
+      "Dimensions": "225x225 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "1",
       "Type": "Colonne de douche"
@@ -1346,7 +1346,7 @@ export const dusData = [
   {
     "id": 82,
     "name": "Ferra Colours",
-    "fullName": "Ferra Colours - Duş Kolonu",
+    "fullName": "Ferra Colours - Colonne de douche",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029505.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ferra-colours-dus-kolonu-bd44029505",
@@ -1363,14 +1363,14 @@ export const dusData = [
   {
     "id": 83,
     "name": "Flat Colours",
-    "fullName": "Flat Colours - Duş Kolonu",
+    "fullName": "Flat Colours - Colonne de douche",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029506.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/flat-colours-dus-kolonu-bd44029506",
     "specs": {
       "Référence": "BD44029506",
       "Série": "Flat Colours",
-      "Dimensions": "255x190 cm",
+      "Dimensions": "255x190 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "1",
       "Type": "Colonne de douche"
@@ -1380,7 +1380,7 @@ export const dusData = [
   {
     "id": 84,
     "name": "Ferra",
-    "fullName": "Ferra - Duş Kolonu Altın",
+    "fullName": "Ferra - Colonne de douche, or",
     "category": "Colonnes de douche",
     "image": "https://bienseramik.b-cdn.net/uploads/BD44029308.jpg?width=800&height=800",
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ferra-dus-kolonu-altin-bd44029308",
@@ -1397,7 +1397,7 @@ export const dusData = [
   {
     "id": 85,
     "name": "Jenny",
-    "fullName": "Jenny - Duş Kolonu",
+    "fullName": "Jenny - Colonne de douche",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/jenny-dus-kolonu-bd44029107",
@@ -1414,7 +1414,7 @@ export const dusData = [
   {
     "id": 86,
     "name": "Ferra",
-    "fullName": "Ferra - Duş Kolonu Rose Gold",
+    "fullName": "Ferra - Colonne de douche, rose gold",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029217.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ferra-dus-kolonu-rose-gold-bd44029217",
@@ -1431,7 +1431,7 @@ export const dusData = [
   {
     "id": 87,
     "name": "Ferra",
-    "fullName": "Ferra - Duş Kolonu Gun Metal",
+    "fullName": "Ferra - Colonne de douche, gun metal",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029518.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ferra-dus-kolonu-gun-metal-bd44029518",
@@ -1448,7 +1448,7 @@ export const dusData = [
   {
     "id": 88,
     "name": "Ferra",
-    "fullName": "Ferra - Duş Kolonu Mat Bronz",
+    "fullName": "Ferra - Colonne de douche, bronze mat",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029519.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ferra-dus-kolonu-mat-bronz-bd44029519",
@@ -1465,7 +1465,7 @@ export const dusData = [
   {
     "id": 89,
     "name": "Ferra",
-    "fullName": "Ferra - Duş Kolonu Mat Fırçalı Nikel",
+    "fullName": "Ferra - Colonne de douche, nickel brossé mat",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029620.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ferra-dus-kolonu-mat-fircali-nikel-bd44029620",
@@ -1482,7 +1482,7 @@ export const dusData = [
   {
     "id": 90,
     "name": "Ferra",
-    "fullName": "Ferra - Duş Kolonu Altın",
+    "fullName": "Ferra - Colonne de douche, or",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029321.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ferra-dus-kolonu-altin-bd44029321",
@@ -1499,7 +1499,7 @@ export const dusData = [
   {
     "id": 91,
     "name": "Ferra",
-    "fullName": "Ferra - Duş Kolonu Rose Gold",
+    "fullName": "Ferra - Colonne de douche, rose gold",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029222.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ferra-dus-kolonu-rose-gold-bd44029222",
@@ -1516,14 +1516,14 @@ export const dusData = [
   {
     "id": 92,
     "name": "Salvo Plus",
-    "fullName": "Salvo Plus - Duş Kolonu Siyah",
+    "fullName": "Salvo Plus - Colonne de douche, noir",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029509.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/salvo-plus-dus-kolonu-siyah-bd44029509",
     "specs": {
       "Référence": "BD44029509",
       "Série": "salvo Plus",
-      "Dimensions": "250x250 cm",
+      "Dimensions": "250x250 mm",
       "Couleur": "Noir",
       "Quantité par carton": "8",
       "Type": "Colonne de douche"
@@ -1533,14 +1533,14 @@ export const dusData = [
   {
     "id": 93,
     "name": "Salvo Plus",
-    "fullName": "Salvo Plus - Duş Kolonu Siyah Bakır",
+    "fullName": "Salvo Plus - Colonne de douche, noir et cuivre",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029510.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/salvo-plus-dus-kolonu-siyah-bakir-bd44029510",
     "specs": {
       "Référence": "BD44029510",
       "Série": "salvo Plus",
-      "Dimensions": "250x250 cm",
+      "Dimensions": "250x250 mm",
       "Couleur": "Noir cuivré",
       "Quantité par carton": "8",
       "Type": "Colonne de douche"
@@ -1550,14 +1550,14 @@ export const dusData = [
   {
     "id": 94,
     "name": "Salvo Plus",
-    "fullName": "Salvo Plus - Duş Kolonu Krom Bakır",
+    "fullName": "Salvo Plus - Colonne de douche, chrome et cuivre",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029512.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/salvo-plus-dus-kolonu-krom-bakir-bd44029512",
     "specs": {
       "Référence": "BD44029512",
       "Série": "salvo Plus",
-      "Dimensions": "250x250 cm",
+      "Dimensions": "250x250 mm",
       "Couleur": "Chrome cuivré",
       "Quantité par carton": "8",
       "Type": "Colonne de douche"
@@ -1567,7 +1567,7 @@ export const dusData = [
   {
     "id": 95,
     "name": "Pruva",
-    "fullName": "Pruva - Duş Kolonu Siyah",
+    "fullName": "Pruva - Colonne de douche, noir",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029513.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/pruva-dus-kolonu-siyah-bd44029513",
@@ -1584,7 +1584,7 @@ export const dusData = [
   {
     "id": 96,
     "name": "Pruva",
-    "fullName": "Pruva - Duş Kolonu Siyah Altın",
+    "fullName": "Pruva - Colonne de douche, noir et or",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029514.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/pruva-dus-kolonu-siyah-altin-bd44029514",
@@ -1601,7 +1601,7 @@ export const dusData = [
   {
     "id": 97,
     "name": "Pruva",
-    "fullName": "Pruva - Duş Kolonu Krom Altın",
+    "fullName": "Pruva - Colonne de douche, chrome et or",
     "category": "Colonnes de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bd44029516.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/pruva-dus-kolonu-krom-altin-bd44029516",
@@ -1618,14 +1618,14 @@ export const dusData = [
   {
     "id": 98,
     "name": "Ultraslim",
-    "fullName": "Ultraslim - Duş Başlığı Round",
+    "fullName": "Ultraslim - Pommeau de douche rond",
     "category": "Pommeaux de douche fixes",
     "image": `${ASSET_BASE}/ext/bienseramik/bd34027106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ultraslim-dus-basligi-round-bd34027106",
     "specs": {
       "Référence": "BD34027106",
       "Série": "Ultraslim",
-      "Dimensions": "300 cm",
+      "Dimensions": "300 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "1",
       "Type": "Pommeau de douche"
@@ -1635,14 +1635,14 @@ export const dusData = [
   {
     "id": 99,
     "name": "Ultraslim",
-    "fullName": "Ultraslim - Duş Başlığı Square",
+    "fullName": "Ultraslim - Pommeau de douche carré",
     "category": "Pommeaux de douche fixes",
     "image": `${ASSET_BASE}/ext/bienseramik/bd34027107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ultraslim-dus-basligi-square-bd34027107",
     "specs": {
       "Référence": "BD34027107",
       "Série": "Ultraslim",
-      "Dimensions": "300x300 cm",
+      "Dimensions": "300x300 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "1",
       "Type": "Pommeau de douche"
@@ -1652,14 +1652,14 @@ export const dusData = [
   {
     "id": 100,
     "name": "Ultraslim",
-    "fullName": "Ultraslim - Duş Başlığı Round",
+    "fullName": "Ultraslim - Pommeau de douche rond",
     "category": "Pommeaux de douche fixes",
     "image": `${ASSET_BASE}/ext/bienseramik/bd34027113.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ultraslim-dus-basligi-round-bd34027113",
     "specs": {
       "Référence": "BD34027113",
       "Série": "Ultraslim",
-      "Dimensions": "400 cm",
+      "Dimensions": "400 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "1",
       "Type": "Pommeau de douche"
@@ -1669,14 +1669,14 @@ export const dusData = [
   {
     "id": 101,
     "name": "Ultraslim",
-    "fullName": "Ultraslim - Duş Başlığı Square",
+    "fullName": "Ultraslim - Pommeau de douche carré",
     "category": "Pommeaux de douche fixes",
     "image": `${ASSET_BASE}/ext/bienseramik/bd34027114.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ultraslim-dus-basligi-square-bd34027114",
     "specs": {
       "Référence": "BD34027114",
       "Série": "Ultraslim",
-      "Dimensions": "400x400 cm",
+      "Dimensions": "400x400 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "1",
       "Type": "Pommeau de douche"
@@ -1686,14 +1686,14 @@ export const dusData = [
   {
     "id": 102,
     "name": "Leo",
-    "fullName": "Leo - Duş Başlığı Round",
+    "fullName": "Leo - Pommeau de douche rond",
     "category": "Pommeaux de douche fixes",
     "image": `${ASSET_BASE}/ext/bienseramik/bd34027117.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/leo-dus-basligi-round-bd34027117",
     "specs": {
       "Référence": "BD34027117",
       "Série": "Leo",
-      "Dimensions": "240 cm",
+      "Dimensions": "240 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "13",
       "Type": "Pommeau de douche"
@@ -1703,14 +1703,14 @@ export const dusData = [
   {
     "id": 103,
     "name": "Goya",
-    "fullName": "Goya - Duş Başlığı Square",
+    "fullName": "Goya - Pommeau de douche carré",
     "category": "Pommeaux de douche fixes",
     "image": `${ASSET_BASE}/ext/bienseramik/bd34027118.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/goya-dus-basligi-square-bd34027118",
     "specs": {
       "Référence": "BD34027118",
       "Série": "Goya",
-      "Dimensions": "240x240 cm",
+      "Dimensions": "240x240 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "13",
       "Type": "Pommeau de douche"
@@ -1720,14 +1720,14 @@ export const dusData = [
   {
     "id": 104,
     "name": "Pruva",
-    "fullName": "Pruva - Duş Başlığı Round",
+    "fullName": "Pruva - Pommeau de douche rond",
     "category": "Pommeaux de douche fixes",
     "image": `${ASSET_BASE}/ext/bienseramik/bd34027119.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/pruva-dus-basligi-round-bd34027119",
     "specs": {
       "Référence": "BD34027119",
       "Série": "Pruva",
-      "Dimensions": "250 cm",
+      "Dimensions": "250 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "13",
       "Type": "Pommeau de douche"
@@ -1737,14 +1737,14 @@ export const dusData = [
   {
     "id": 105,
     "name": "Salvo",
-    "fullName": "Salvo - Duş Başlığı Square",
+    "fullName": "Salvo - Pommeau de douche carré",
     "category": "Pommeaux de douche fixes",
     "image": `${ASSET_BASE}/ext/bienseramik/bd34027120.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/salvo-dus-basligi-square-bd34027120",
     "specs": {
       "Référence": "BD34027120",
       "Série": "Salvo",
-      "Dimensions": "250x250 cm",
+      "Dimensions": "250x250 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "13",
       "Type": "Pommeau de douche"
@@ -1754,14 +1754,14 @@ export const dusData = [
   {
     "id": 106,
     "name": "Ultraslim",
-    "fullName": "Ultraslim - Duş Başlığı Round",
+    "fullName": "Ultraslim - Pommeau de douche rond",
     "category": "Pommeaux de douche fixes",
     "image": `${ASSET_BASE}/ext/bienseramik/bd34027101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ultraslim-dus-basligi-round-bd34027101",
     "specs": {
       "Référence": "BD34027101",
       "Série": "Ultraslim",
-      "Dimensions": "240 cm",
+      "Dimensions": "240 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "10",
       "Type": "Pommeau de douche"
@@ -1771,14 +1771,14 @@ export const dusData = [
   {
     "id": 107,
     "name": "Ultraslim",
-    "fullName": "Ultraslim - Duş Başlığı Round",
+    "fullName": "Ultraslim - Pommeau de douche rond",
     "category": "Pommeaux de douche fixes",
     "image": `${ASSET_BASE}/ext/bienseramik/bd34027309.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ultraslim-dus-basligi-round-bd34027309",
     "specs": {
       "Référence": "BD34027309",
       "Série": "Ultraslim",
-      "Dimensions": "240 cm",
+      "Dimensions": "240 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "1",
       "Type": "Pommeau de douche"
@@ -1788,14 +1788,14 @@ export const dusData = [
   {
     "id": 108,
     "name": "Ultraslim",
-    "fullName": "Ultraslim - Duş Başlığı Square",
+    "fullName": "Ultraslim - Pommeau de douche carré",
     "category": "Pommeaux de douche fixes",
     "image": `${ASSET_BASE}/ext/bienseramik/bd34027102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ultraslim-dus-basligi-square-bd34027102",
     "specs": {
       "Référence": "BD34027102",
       "Série": "Ultraslim",
-      "Dimensions": "225x225 cm",
+      "Dimensions": "225x225 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "10",
       "Type": "Pommeau de douche"
@@ -1805,14 +1805,14 @@ export const dusData = [
   {
     "id": 109,
     "name": "Ultraslim",
-    "fullName": "Ultraslim - Duş Başlığı Square",
+    "fullName": "Ultraslim - Pommeau de douche carré",
     "category": "Pommeaux de douche fixes",
     "image": `${ASSET_BASE}/ext/bienseramik/bd34027310.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ultraslim-dus-basligi-square-bd34027310",
     "specs": {
       "Référence": "BD34027310",
       "Série": "Ultraslim",
-      "Dimensions": "225x225 cm",
+      "Dimensions": "225x225 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "1",
       "Type": "Pommeau de douche"
@@ -1822,14 +1822,14 @@ export const dusData = [
   {
     "id": 110,
     "name": "Ultraslim",
-    "fullName": "Ultraslim - Duş Başlığı Round",
+    "fullName": "Ultraslim - Pommeau de douche rond",
     "category": "Pommeaux de douche fixes",
     "image": `${ASSET_BASE}/ext/bienseramik/bd34027515.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ultraslim-dus-basligi-round-bd34027515",
     "specs": {
       "Référence": "BD34027515",
       "Série": "Ultraslim",
-      "Dimensions": "240 cm",
+      "Dimensions": "240 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "1",
       "Type": "Pommeau de douche"
@@ -1839,14 +1839,14 @@ export const dusData = [
   {
     "id": 111,
     "name": "Ultraslim",
-    "fullName": "Ultraslim - Duş Başlığı Square",
+    "fullName": "Ultraslim - Pommeau de douche carré",
     "category": "Pommeaux de douche fixes",
     "image": `${ASSET_BASE}/ext/bienseramik/bd34027516.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/ultraslim-dus-basligi-square-bd34027516",
     "specs": {
       "Référence": "BD34027516",
       "Série": "Ultraslim",
-      "Dimensions": "240 cm",
+      "Dimensions": "240 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "1",
       "Type": "Pommeau de douche"
@@ -1855,14 +1855,14 @@ export const dusData = [
   },
   {
     "id": 112,
-    "name": "Duş Başlığı",
-    "fullName": "Duş Başlığı - 3F",
+    "name": "Pommeau de douche",
+    "fullName": "Pommeau de douche - 3 jets",
     "category": "Pommeaux de douche fixes",
     "image": `${ASSET_BASE}/ext/bienseramik/bd34027105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/dus-basligi-3f-bd34027105",
     "specs": {
       "Référence": "BD34027105",
-      "Dimensions": "85 cm",
+      "Dimensions": "85 mm",
       "Couleur": "Chromé",
       "Quantité par carton": "50",
       "Type": "Pommeau de douche"
@@ -1871,8 +1871,8 @@ export const dusData = [
   },
   {
     "id": 113,
-    "name": "Duş Başlığı Borusu",
-    "fullName": "Duş Başlığı Borusu - Square Duvardan",
+    "name": "Bras de douche",
+    "fullName": "Bras de douche - Mural, carré",
     "category": "Bras de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt16028103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/dus-basligi-borusu-square-duvardan-bt16028103",
@@ -1881,14 +1881,14 @@ export const dusData = [
       "Couleur": "Chromé",
       "Longueur bec (mm)": "40",
       "Quantité par carton": "10",
-      "Type": "Duş Başlığı Borusu"
+      "Type": "Bras de douche"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/BT16028103-foy.rar"
   },
   {
     "id": 114,
-    "name": "Duş Başlığı Borusu",
-    "fullName": "Duş Başlığı Borusu - Duvardan",
+    "name": "Bras de douche",
+    "fullName": "Bras de douche - Mural",
     "category": "Bras de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt16028104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/dus-basligi-borusu-duvardan-bt16028104",
@@ -1897,14 +1897,14 @@ export const dusData = [
       "Couleur": "Chromé",
       "Longueur bec (mm)": "20",
       "Quantité par carton": "10",
-      "Type": "Duş Başlığı Borusu"
+      "Type": "Bras de douche"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/BT16028104-foy.rar"
   },
   {
     "id": 115,
-    "name": "Duş Başlığı Borusu",
-    "fullName": "Duş Başlığı Borusu - Duvardan",
+    "name": "Bras de douche",
+    "fullName": "Bras de douche - Mural",
     "category": "Bras de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt16028105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/dus-basligi-borusu-duvardan-bt16028105",
@@ -1913,14 +1913,14 @@ export const dusData = [
       "Couleur": "Chromé",
       "Longueur bec (mm)": "40",
       "Quantité par carton": "10",
-      "Type": "Duş Başlığı Borusu"
+      "Type": "Bras de douche"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/BT16028105-foy.rar"
   },
   {
     "id": 116,
-    "name": "Duş Başlığı Borusu",
-    "fullName": "Duş Başlığı Borusu - Altın Duvardan",
+    "name": "Bras de douche",
+    "fullName": "Bras de douche - Mural, or",
     "category": "Bras de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt16028328.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/dus-basligi-borusu-altin-duvardan-bt16028328",
@@ -1929,14 +1929,14 @@ export const dusData = [
       "Couleur": "Chromé",
       "Longueur bec (mm)": "40",
       "Quantité par carton": "2",
-      "Type": "Duş Başlığı Borusu"
+      "Type": "Bras de douche"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/BT16028328-foy.rar"
   },
   {
     "id": 117,
-    "name": "Duş Başlığı Borusu",
-    "fullName": "Duş Başlığı Borusu - Tavandan",
+    "name": "Bras de douche",
+    "fullName": "Bras de douche - Plafond",
     "category": "Bras de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt16028106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/dus-basligi-borusu-tavandan-bt16028106",
@@ -1945,14 +1945,14 @@ export const dusData = [
       "Couleur": "Chromé",
       "Longueur bec (mm)": "40",
       "Quantité par carton": "10",
-      "Type": "Duş Başlığı Borusu"
+      "Type": "Bras de douche"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/BT16028106-foy.rar"
   },
   {
     "id": 118,
-    "name": "Duş Başlığı Borusu",
-    "fullName": "Duş Başlığı Borusu - Tavandan Altın",
+    "name": "Bras de douche",
+    "fullName": "Bras de douche - Plafond, or",
     "category": "Bras de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt16028308.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/dus-basligi-borusu-tavandan-altin-bt16028308",
@@ -1961,14 +1961,14 @@ export const dusData = [
       "Couleur": "Chromé",
       "Longueur bec (mm)": "40",
       "Quantité par carton": "2",
-      "Type": "Duş Başlığı Borusu"
+      "Type": "Bras de douche"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/BT16028308-foy.rar"
   },
   {
     "id": 119,
-    "name": "Duş Başlığı Borusu",
-    "fullName": "Duş Başlığı Borusu - Tavandan",
+    "name": "Bras de douche",
+    "fullName": "Bras de douche - Plafond",
     "category": "Bras de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt16028136.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/dus-basligi-borusu-tavandan-bt16028136",
@@ -1977,14 +1977,14 @@ export const dusData = [
       "Couleur": "Chromé",
       "Longueur bec (mm)": "20",
       "Quantité par carton": "10",
-      "Type": "Duş Başlığı Borusu"
+      "Type": "Bras de douche"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/BT16028136-foy.rar"
   },
   {
     "id": 120,
-    "name": "Duş Başlığı Borusu",
-    "fullName": "Duş Başlığı Borusu - Duvardan",
+    "name": "Bras de douche",
+    "fullName": "Bras de douche - Mural",
     "category": "Bras de douche",
     "image": `${ASSET_BASE}/ext/bienseramik/bt16028107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/dus-sistemleri-urunleri/dus-basligi-borusu-duvardan-bt16028107",
@@ -1993,7 +1993,7 @@ export const dusData = [
       "Couleur": "Chromé",
       "Longueur bec (mm)": "13",
       "Quantité par carton": "10",
-      "Type": "Duş Başlığı Borusu"
+      "Type": "Bras de douche"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/BT16028107-foy.rar"
   }

@@ -5,7 +5,7 @@ export const aksesuarData = [
   {
     "id": 1,
     "name": "Leda",
-    "fullName": "Leda - Uzun Havluluk Krom",
+    "fullName": "Leda - Porte-serviettes barre, chrome",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0010101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/leda-uzun-havluluk-krom-a0010101",
@@ -20,7 +20,7 @@ export const aksesuarData = [
   {
     "id": 2,
     "name": "Leda",
-    "fullName": "Leda - Yuvarlak Havluluk Krom",
+    "fullName": "Leda - Porte-serviettes anneau, chrome",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0010102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/leda-yuvarlak-havluluk-krom-a0010102",
@@ -35,7 +35,7 @@ export const aksesuarData = [
   {
     "id": 3,
     "name": "Leda",
-    "fullName": "Leda - Sabunluk Krom",
+    "fullName": "Leda - Porte-savon, chrome",
     "category": "Porte-savons",
     "image": `${ASSET_BASE}/ext/bienseramik/a0010103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/leda-sabunluk-krom-a0010103",
@@ -50,7 +50,7 @@ export const aksesuarData = [
   {
     "id": 4,
     "name": "Leda",
-    "fullName": "Leda - Diş Fırçalık Krom",
+    "fullName": "Leda - Porte-brosses à dents, chrome",
     "category": "Porte-brosses à dents",
     "image": `${ASSET_BASE}/ext/bienseramik/a0010104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/leda-dis-fircalik-krom-a0010104",
@@ -58,14 +58,14 @@ export const aksesuarData = [
       "Référence": "A0010104",
       "Série": "Leda",
       "Couleur": "Chromé",
-      "Type": "Diş Fırçalık"
+      "Type": "Porte-brosses à dents"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0010104-foy.rar"
   },
   {
     "id": 5,
     "name": "Leda",
-    "fullName": "Leda - Kapaksız Kağıtlık Krom",
+    "fullName": "Leda - Dérouleur papier WC sans couvercle, chrome",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0010105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/leda-kapaksiz-kagitlik-krom-a0010105",
@@ -73,14 +73,14 @@ export const aksesuarData = [
       "Référence": "A0010105",
       "Série": "Leda",
       "Couleur": "Chromé",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0010105-foy.rar"
   },
   {
     "id": 6,
     "name": "Leda",
-    "fullName": "Leda - Kağıtlık Kapaklı Krom",
+    "fullName": "Leda - Dérouleur papier WC avec couvercle, chrome",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0010106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/leda-kagitlik-kapakli-krom-a0010106",
@@ -88,14 +88,14 @@ export const aksesuarData = [
       "Référence": "A0010106",
       "Série": "Leda",
       "Couleur": "Chromé",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0010106-foy.rar"
   },
   {
     "id": 7,
     "name": "Leda",
-    "fullName": "Leda - İkili V Askılık Krom",
+    "fullName": "Leda - Patère double en V, chrome",
     "category": "Crochets",
     "image": `${ASSET_BASE}/ext/bienseramik/a0010107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/leda-ikili-v-askilik-krom-a0010107",
@@ -103,14 +103,14 @@ export const aksesuarData = [
       "Référence": "A0010107",
       "Série": "Leda",
       "Couleur": "Chromé",
-      "Type": "Askılık"
+      "Type": "Patère"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0010107-foy.rar"
   },
   {
     "id": 8,
     "name": "Leda",
-    "fullName": "Leda - Yedeklikli Kapaklı Kağıtlık Krom",
+    "fullName": "Leda - Dérouleur papier WC avec couvercle et réserve, chrome",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0010108.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/leda-yedeklikli-kapakli-kagitlik-krom-a0010108",
@@ -118,14 +118,14 @@ export const aksesuarData = [
       "Référence": "A0010108",
       "Série": "Leda",
       "Couleur": "Chromé",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0010108-foy.rar"
   },
   {
     "id": 9,
     "name": "Aster",
-    "fullName": "Aster - Uzun Havluluk Krom",
+    "fullName": "Aster - Porte-serviettes barre, chrome",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-uzun-havluluk-krom-a0020101",
@@ -140,7 +140,7 @@ export const aksesuarData = [
   {
     "id": 10,
     "name": "Aster",
-    "fullName": "Aster - Uzun Havluluk İpeksi Mat Siyah",
+    "fullName": "Aster - Porte-serviettes barre, noir mat soyeux",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020701.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-uzun-havluluk-ipeksi-mat-siyah-a0020701",
@@ -155,7 +155,7 @@ export const aksesuarData = [
   {
     "id": 11,
     "name": "Aster",
-    "fullName": "Aster - Uzun Havluluk İpeksi Mat Beyaz",
+    "fullName": "Aster - Porte-serviettes barre, blanc mat soyeux",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020801.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-uzun-havluluk-ipeksi-mat-beyaz-a0020801",
@@ -170,7 +170,7 @@ export const aksesuarData = [
   {
     "id": 12,
     "name": "Aster",
-    "fullName": "Aster - Yuvarlak Havluluk Krom",
+    "fullName": "Aster - Porte-serviettes anneau, chrome",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-yuvarlak-havluluk-krom-a0020102",
@@ -185,7 +185,7 @@ export const aksesuarData = [
   {
     "id": 13,
     "name": "Aster",
-    "fullName": "Aster - Yuvarlak Havluluk İpeksi Mat Siyah",
+    "fullName": "Aster - Porte-serviettes anneau, noir mat soyeux",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020702.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-yuvarlak-havluluk-ipeksi-mat-siyah-a0020702",
@@ -200,7 +200,7 @@ export const aksesuarData = [
   {
     "id": 14,
     "name": "Aster",
-    "fullName": "Aster - Yuvarlak Havluluk İpeksi Mat Beyaz",
+    "fullName": "Aster - Porte-serviettes anneau, blanc mat soyeux",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020802.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-yuvarlak-havluluk-ipeksi-mat-beyaz-a0020802",
@@ -215,7 +215,7 @@ export const aksesuarData = [
   {
     "id": 15,
     "name": "Aster",
-    "fullName": "Aster - Sabunluk Krom",
+    "fullName": "Aster - Porte-savon, chrome",
     "category": "Porte-savons",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-sabunluk-krom-a0020103",
@@ -230,7 +230,7 @@ export const aksesuarData = [
   {
     "id": 16,
     "name": "Aster",
-    "fullName": "Aster - Sabunluk Krom İpeksi Mat Siyah",
+    "fullName": "Aster - Porte-savon, chrome et noir mat soyeux",
     "category": "Porte-savons",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020703.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-sabunluk-krom-ipeksi-mat-siyah-a0020703",
@@ -245,7 +245,7 @@ export const aksesuarData = [
   {
     "id": 17,
     "name": "Aster",
-    "fullName": "Aster - Sabunluk Krom İpeksi Mat Beyaz",
+    "fullName": "Aster - Porte-savon, chrome et blanc mat soyeux",
     "category": "Porte-savons",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020803.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-sabunluk-krom-ipeksi-mat-beyaz-a0020803",
@@ -260,7 +260,7 @@ export const aksesuarData = [
   {
     "id": 18,
     "name": "Aster",
-    "fullName": "Aster - Diş Fırçalık Krom",
+    "fullName": "Aster - Porte-brosses à dents, chrome",
     "category": "Porte-brosses à dents",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-dis-fircalik-krom-a0020104",
@@ -268,14 +268,14 @@ export const aksesuarData = [
       "Référence": "A0020104",
       "Série": "Aster",
       "Couleur": "Chromé",
-      "Type": "Diş Fırçalık"
+      "Type": "Porte-brosses à dents"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0020104-foy.rar"
   },
   {
     "id": 19,
     "name": "Aster",
-    "fullName": "Aster - Diş Fırçalık İpeksi Mat Siyah",
+    "fullName": "Aster - Porte-brosses à dents, noir mat soyeux",
     "category": "Porte-brosses à dents",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020704.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-dis-fircalik-ipeksi-mat-siyah-a0020704",
@@ -283,14 +283,14 @@ export const aksesuarData = [
       "Référence": "A0020704",
       "Série": "Aster",
       "Couleur": "Noir mat satiné",
-      "Type": "Diş Fırçalık"
+      "Type": "Porte-brosses à dents"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0020704-foy.rar"
   },
   {
     "id": 20,
     "name": "Aster",
-    "fullName": "Aster - Diş Fırçalık İpeksi Mat Beyaz",
+    "fullName": "Aster - Porte-brosses à dents, blanc mat soyeux",
     "category": "Porte-brosses à dents",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020804.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-dis-fircalik-ipeksi-mat-beyaz-a0020804",
@@ -298,14 +298,14 @@ export const aksesuarData = [
       "Référence": "A0020804",
       "Série": "Aster",
       "Couleur": "Blanc mat satiné",
-      "Type": "Diş Fırçalık"
+      "Type": "Porte-brosses à dents"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0020804-foy.rar"
   },
   {
     "id": 21,
     "name": "Aster",
-    "fullName": "Aster - Kapaksız Kağıtlık Krom",
+    "fullName": "Aster - Dérouleur papier WC sans couvercle, chrome",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-kapaksiz-kagitlik-krom-a0020105",
@@ -313,14 +313,14 @@ export const aksesuarData = [
       "Référence": "A0020105",
       "Série": "Aster",
       "Couleur": "Chromé",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0020105-foy.rar"
   },
   {
     "id": 22,
     "name": "Aster",
-    "fullName": "Aster - Kapaksız Kağıtlık İpeksi Mat Siyah",
+    "fullName": "Aster - Dérouleur papier WC sans couvercle, noir mat soyeux",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020705.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-kapaksiz-kagitlik-ipeksi-mat-siyah-a0020705",
@@ -328,14 +328,14 @@ export const aksesuarData = [
       "Référence": "A0020705",
       "Série": "Aster",
       "Couleur": "Noir mat satiné",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0020705-foy.rar"
   },
   {
     "id": 23,
     "name": "Aster",
-    "fullName": "Aster - Kapaksız Kağıtlık İpeksi Mat Beyaz",
+    "fullName": "Aster - Dérouleur papier WC sans couvercle, blanc mat soyeux",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020805.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-kapaksiz-kagitlik-ipeksi-mat-beyaz-a0020805",
@@ -343,14 +343,14 @@ export const aksesuarData = [
       "Référence": "A0020805",
       "Série": "Aster",
       "Couleur": "Blanc mat satiné",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0020805-foy.rar"
   },
   {
     "id": 24,
     "name": "Aster",
-    "fullName": "Aster - Kağıtlık Kapaklı Krom",
+    "fullName": "Aster - Dérouleur papier WC avec couvercle, chrome",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-kagitlik-kapakli-krom-a0020106",
@@ -358,14 +358,14 @@ export const aksesuarData = [
       "Référence": "A0020106",
       "Série": "Aster",
       "Couleur": "Chromé",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0020106-foy.rar"
   },
   {
     "id": 25,
     "name": "Aster",
-    "fullName": "Aster - Kağıtlık Kapaklı İpeksi Mat Siyah",
+    "fullName": "Aster - Dérouleur papier WC avec couvercle, noir mat soyeux",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020706.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-kagitlik-kapakli-ipeksi-mat-siyah-a0020706",
@@ -373,14 +373,14 @@ export const aksesuarData = [
       "Référence": "A0020706",
       "Série": "Aster",
       "Couleur": "Noir mat satiné",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0020706-foy.rar"
   },
   {
     "id": 26,
     "name": "Aster",
-    "fullName": "Aster - Kağıtlık Kapaklı İpeksi Mat Beyaz",
+    "fullName": "Aster - Dérouleur papier WC avec couvercle, blanc mat soyeux",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020806.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-kagitlik-kapakli-ipeksi-mat-beyaz-a0020806",
@@ -388,14 +388,14 @@ export const aksesuarData = [
       "Référence": "A0020806",
       "Série": "Aster",
       "Couleur": "Blanc mat satiné",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0020806-foy.rar"
   },
   {
     "id": 27,
     "name": "Aster",
-    "fullName": "Aster - İkili Askılık Krom",
+    "fullName": "Aster - Patère double, chrome",
     "category": "Crochets",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-ikili-askilik-krom-a0020107",
@@ -403,14 +403,14 @@ export const aksesuarData = [
       "Référence": "A0020107",
       "Série": "Aster",
       "Couleur": "Chromé",
-      "Type": "Askılık"
+      "Type": "Patère"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0020107-foy.rar"
   },
   {
     "id": 28,
     "name": "Aster",
-    "fullName": "Aster - İkili Askılık İpeksi Mat Siyah",
+    "fullName": "Aster - Patère double, noir mat soyeux",
     "category": "Crochets",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020707.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-ikili-askilik-ipeksi-mat-siyah-a0020707",
@@ -418,14 +418,14 @@ export const aksesuarData = [
       "Référence": "A0020707",
       "Série": "Aster",
       "Couleur": "Noir mat satiné",
-      "Type": "Askılık"
+      "Type": "Patère"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0020707-foy.rar"
   },
   {
     "id": 29,
     "name": "Aster",
-    "fullName": "Aster - İkili Askılık İpeksi Mat Beyaz",
+    "fullName": "Aster - Patère double, blanc mat soyeux",
     "category": "Crochets",
     "image": `${ASSET_BASE}/ext/bienseramik/a0020807.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/aster-ikili-askilik-ipeksi-mat-beyaz-a0020807",
@@ -433,14 +433,14 @@ export const aksesuarData = [
       "Référence": "A0020807",
       "Série": "Aster",
       "Couleur": "Blanc mat satiné",
-      "Type": "Askılık"
+      "Type": "Patère"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0020807-foy.rar"
   },
   {
     "id": 30,
     "name": "Norma",
-    "fullName": "Norma - Uzun Havluluk",
+    "fullName": "Norma - Porte-serviettes barre",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030201.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-uzun-havluluk-a0030201",
@@ -455,7 +455,7 @@ export const aksesuarData = [
   {
     "id": 31,
     "name": "Norma",
-    "fullName": "Norma - Uzun Havluluk PVD Altın",
+    "fullName": "Norma - Porte-serviettes barre, or PVD",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030302.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-uzun-havluluk-pvd-altin-a0030302",
@@ -470,7 +470,7 @@ export const aksesuarData = [
   {
     "id": 32,
     "name": "Norma",
-    "fullName": "Norma - Uzun Havluluk PVD Rose Gold",
+    "fullName": "Norma - Porte-serviettes barre, rose gold PVD",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030403.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-uzun-havluluk-pvd-rose-gold-a0030403",
@@ -485,7 +485,7 @@ export const aksesuarData = [
   {
     "id": 33,
     "name": "Norma",
-    "fullName": "Norma - Uzun Havluluk Mat Siyah",
+    "fullName": "Norma - Porte-serviettes barre, noir mat",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030504.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-uzun-havluluk-mat-siyah-a0030504",
@@ -500,7 +500,7 @@ export const aksesuarData = [
   {
     "id": 34,
     "name": "Norma",
-    "fullName": "Norma - Sabunluk",
+    "fullName": "Norma - Porte-savon",
     "category": "Porte-savons",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030205.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-sabunluk-a0030205",
@@ -515,7 +515,7 @@ export const aksesuarData = [
   {
     "id": 35,
     "name": "Norma",
-    "fullName": "Norma - Sabunluk PVD Altın",
+    "fullName": "Norma - Porte-savon, or PVD",
     "category": "Porte-savons",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030306.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-sabunluk-pvd-altin-a0030306",
@@ -530,7 +530,7 @@ export const aksesuarData = [
   {
     "id": 36,
     "name": "Norma",
-    "fullName": "Norma - Sabunluk PVD Rose Gold",
+    "fullName": "Norma - Porte-savon, rose gold PVD",
     "category": "Porte-savons",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030407.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-sabunluk-pvd-rose-gold-a0030407",
@@ -545,7 +545,7 @@ export const aksesuarData = [
   {
     "id": 37,
     "name": "Norma",
-    "fullName": "Norma - Sabunluk Mat Siyah",
+    "fullName": "Norma - Porte-savon, noir mat",
     "category": "Porte-savons",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030508.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-sabunluk-mat-siyah-a0030508",
@@ -560,7 +560,7 @@ export const aksesuarData = [
   {
     "id": 38,
     "name": "Norma",
-    "fullName": "Norma - Diş Fırçalık",
+    "fullName": "Norma - Porte-brosses à dents",
     "category": "Porte-brosses à dents",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030209.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-dis-fircalik-a0030209",
@@ -568,14 +568,14 @@ export const aksesuarData = [
       "Référence": "A0030209",
       "Série": "Norma",
       "Couleur": "Chromé",
-      "Type": "Diş Fırçalık"
+      "Type": "Porte-brosses à dents"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030209-foy.rar"
   },
   {
     "id": 39,
     "name": "Norma",
-    "fullName": "Norma - Diş Fırçalık PVD Altın",
+    "fullName": "Norma - Porte-brosses à dents, or PVD",
     "category": "Porte-brosses à dents",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030310.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-dis-fircalik-pvd-altin-a0030310",
@@ -583,14 +583,14 @@ export const aksesuarData = [
       "Référence": "A0030310",
       "Série": "Norma",
       "Couleur": "Or PVD",
-      "Type": "Diş Fırçalık"
+      "Type": "Porte-brosses à dents"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030310-foy.rar"
   },
   {
     "id": 40,
     "name": "Norma",
-    "fullName": "Norma - Diş Fırçalık PVD Rose Gold",
+    "fullName": "Norma - Porte-brosses à dents, rose gold PVD",
     "category": "Porte-brosses à dents",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030411.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-dis-fircalik-pvd-rose-gold-a0030411",
@@ -598,14 +598,14 @@ export const aksesuarData = [
       "Référence": "A0030411",
       "Série": "Norma",
       "Couleur": "Or rose PVD",
-      "Type": "Diş Fırçalık"
+      "Type": "Porte-brosses à dents"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030411-foy.rar"
   },
   {
     "id": 41,
     "name": "Norma",
-    "fullName": "Norma - Diş Fırçalık Mat Siyah",
+    "fullName": "Norma - Porte-brosses à dents, noir mat",
     "category": "Porte-brosses à dents",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030512.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-dis-fircalik-mat-siyah-a0030512",
@@ -613,14 +613,14 @@ export const aksesuarData = [
       "Référence": "A0030512",
       "Série": "Norma",
       "Couleur": "Noir mat",
-      "Type": "Diş Fırçalık"
+      "Type": "Porte-brosses à dents"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030512-foy.rar"
   },
   {
     "id": 42,
     "name": "Norma",
-    "fullName": "Norma - Kağıtlık",
+    "fullName": "Norma - Dérouleur papier WC",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030213.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-kagitlik-a0030213",
@@ -628,14 +628,14 @@ export const aksesuarData = [
       "Référence": "A0030213",
       "Série": "Norma",
       "Couleur": "Chromé",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030213-foy.rar"
   },
   {
     "id": 43,
     "name": "Norma",
-    "fullName": "Norma - Kağıtlık PVD Altın",
+    "fullName": "Norma - Dérouleur papier WC, or PVD",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030314.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-kagitlik-pvd-altin-a0030314",
@@ -643,14 +643,14 @@ export const aksesuarData = [
       "Référence": "A0030314",
       "Série": "Norma",
       "Couleur": "Or PVD",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030314-foy.rar"
   },
   {
     "id": 44,
     "name": "Norma",
-    "fullName": "Norma - Kağıtlık PVD Rose Gold",
+    "fullName": "Norma - Dérouleur papier WC, rose gold PVD",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030415.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-kagitlik-pvd-rose-gold-a0030415",
@@ -658,14 +658,14 @@ export const aksesuarData = [
       "Référence": "A0030415",
       "Série": "Norma",
       "Couleur": "Or rose PVD",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030415-foy.rar"
   },
   {
     "id": 45,
     "name": "Norma",
-    "fullName": "Norma - Kağıtlık Mat Siyah",
+    "fullName": "Norma - Dérouleur papier WC, noir mat",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030516.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-kagitlik-mat-siyah-a0030516",
@@ -673,14 +673,14 @@ export const aksesuarData = [
       "Référence": "A0030516",
       "Série": "Norma",
       "Couleur": "Noir mat",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030516-foy.rar"
   },
   {
     "id": 46,
     "name": "Norma",
-    "fullName": "Norma - Tekli Askılık",
+    "fullName": "Norma - Patère simple",
     "category": "Crochets",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030217.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-tekli-askilik-a0030217",
@@ -688,14 +688,14 @@ export const aksesuarData = [
       "Référence": "A0030217",
       "Série": "Norma",
       "Couleur": "Chromé",
-      "Type": "Askılık"
+      "Type": "Patère"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030217-foy.rar"
   },
   {
     "id": 47,
     "name": "Norma",
-    "fullName": "Norma - Tekli Askılık PVD Altın",
+    "fullName": "Norma - Patère simple, or PVD",
     "category": "Crochets",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030318.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-tekli-askilik-pvd-altin-a0030318",
@@ -703,14 +703,14 @@ export const aksesuarData = [
       "Référence": "A0030318",
       "Série": "Norma",
       "Couleur": "Or PVD",
-      "Type": "Askılık"
+      "Type": "Patère"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030318-foy.rar"
   },
   {
     "id": 48,
     "name": "Norma",
-    "fullName": "Norma - Tekli Askılık PVD Rose Gold",
+    "fullName": "Norma - Patère simple, rose gold PVD",
     "category": "Crochets",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030419.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-tekli-askilik-pvd-rose-gold-a0030419",
@@ -718,14 +718,14 @@ export const aksesuarData = [
       "Référence": "A0030419",
       "Série": "Norma",
       "Couleur": "Or rose PVD",
-      "Type": "Askılık"
+      "Type": "Patère"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030419-foy.rar"
   },
   {
     "id": 49,
     "name": "Norma",
-    "fullName": "Norma - Tekli Askılık Mat Siyah",
+    "fullName": "Norma - Patère simple, noir mat",
     "category": "Crochets",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030520.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-tekli-askilik-mat-siyah-a0030520",
@@ -733,14 +733,14 @@ export const aksesuarData = [
       "Référence": "A0030520",
       "Série": "Norma",
       "Couleur": "Noir mat",
-      "Type": "Askılık"
+      "Type": "Patère"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030520-foy.rar"
   },
   {
     "id": 50,
     "name": "Norma",
-    "fullName": "Norma - İkili Askılık",
+    "fullName": "Norma - Patère double",
     "category": "Crochets",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030221.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-ikili-askilik-a0030221",
@@ -748,14 +748,14 @@ export const aksesuarData = [
       "Référence": "A0030221",
       "Série": "Norma",
       "Couleur": "Chromé",
-      "Type": "Askılık"
+      "Type": "Patère"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030221-foy.rar"
   },
   {
     "id": 51,
     "name": "Norma",
-    "fullName": "Norma - İkili Askılık PVD Altın",
+    "fullName": "Norma - Patère double, or PVD",
     "category": "Crochets",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030322.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-ikili-askilik-pvd-altin-a0030322",
@@ -763,14 +763,14 @@ export const aksesuarData = [
       "Référence": "A0030322",
       "Série": "Norma",
       "Couleur": "Or PVD",
-      "Type": "Askılık"
+      "Type": "Patère"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030322-foy.rar"
   },
   {
     "id": 52,
     "name": "Norma",
-    "fullName": "Norma - İkili Askılık PVD Rose Gold",
+    "fullName": "Norma - Patère double, rose gold PVD",
     "category": "Crochets",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030423.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-ikili-askilik-pvd-rose-gold-a0030423",
@@ -778,14 +778,14 @@ export const aksesuarData = [
       "Référence": "A0030423",
       "Série": "Norma",
       "Couleur": "Or rose PVD",
-      "Type": "Askılık"
+      "Type": "Patère"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030423-foy.rar"
   },
   {
     "id": 53,
     "name": "Norma",
-    "fullName": "Norma - İkili Askılık Mat Siyah",
+    "fullName": "Norma - Patère double, noir mat",
     "category": "Crochets",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030524.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-ikili-askilik-mat-siyah-a0030524",
@@ -793,14 +793,14 @@ export const aksesuarData = [
       "Référence": "A0030524",
       "Série": "Norma",
       "Couleur": "Noir mat",
-      "Type": "Askılık"
+      "Type": "Patère"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030524-foy.rar"
   },
   {
     "id": 54,
     "name": "Norma",
-    "fullName": "Norma - Klozet Fırçası",
+    "fullName": "Norma - Brosse WC",
     "category": "Brosses WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030225.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-klozet-fircasi-a0030225",
@@ -808,14 +808,14 @@ export const aksesuarData = [
       "Référence": "A0030225",
       "Série": "Norma",
       "Couleur": "Chromé",
-      "Type": "Klozet Fırçası"
+      "Type": "Brosse WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030225-foy.rar"
   },
   {
     "id": 55,
     "name": "Norma",
-    "fullName": "Norma - Klozet Fırçası PVD Altın",
+    "fullName": "Norma - Brosse WC, or PVD",
     "category": "Brosses WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030326.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-klozet-fircasi-pvd-altin-a0030326",
@@ -823,14 +823,14 @@ export const aksesuarData = [
       "Référence": "A0030326",
       "Série": "Norma",
       "Couleur": "Or PVD",
-      "Type": "Klozet Fırçası"
+      "Type": "Brosse WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030326-foy.rar"
   },
   {
     "id": 56,
     "name": "Norma",
-    "fullName": "Norma - Klozet Fırçası PVD Rose Gold",
+    "fullName": "Norma - Brosse WC, rose gold PVD",
     "category": "Brosses WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030427.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-klozet-fircasi-pvd-rose-gold-a0030427",
@@ -838,14 +838,14 @@ export const aksesuarData = [
       "Référence": "A0030427",
       "Série": "Norma",
       "Couleur": "Or rose PVD",
-      "Type": "Klozet Fırçası"
+      "Type": "Brosse WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030427-foy.rar"
   },
   {
     "id": 57,
     "name": "Norma",
-    "fullName": "Norma - Klozet Fırçası Mat Siyah",
+    "fullName": "Norma - Brosse WC, noir mat",
     "category": "Brosses WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0030528.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/norma-klozet-fircasi-mat-siyah-a0030528",
@@ -853,14 +853,14 @@ export const aksesuarData = [
       "Référence": "A0030528",
       "Série": "Norma",
       "Couleur": "Noir mat",
-      "Type": "Klozet Fırçası"
+      "Type": "Brosse WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0030528-foy.rar"
   },
   {
     "id": 58,
     "name": "Pavo",
-    "fullName": "Pavo - Uzun Havluluk Krom",
+    "fullName": "Pavo - Porte-serviettes barre, chrome",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0040101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/pavo-uzun-havluluk-krom-a0040101",
@@ -875,7 +875,7 @@ export const aksesuarData = [
   {
     "id": 59,
     "name": "Pavo",
-    "fullName": "Pavo - Uzun Havluluk Mat Siyah",
+    "fullName": "Pavo - Porte-serviettes barre, noir mat",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0040502.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/pavo-uzun-havluluk-mat-siyah-a0040502",
@@ -890,7 +890,7 @@ export const aksesuarData = [
   {
     "id": 60,
     "name": "Pavo",
-    "fullName": "Pavo - Yuvarlak Havluluk Krom",
+    "fullName": "Pavo - Porte-serviettes anneau, chrome",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0040103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/pavo-yuvarlak-havluluk-krom-a0040103",
@@ -905,7 +905,7 @@ export const aksesuarData = [
   {
     "id": 61,
     "name": "Pavo",
-    "fullName": "Pavo - Yuvarlak Havluluk Mat Siyah",
+    "fullName": "Pavo - Porte-serviettes anneau, noir mat",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0040504.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/pavo-yuvarlak-havluluk-mat-siyah-a0040504",
@@ -920,7 +920,7 @@ export const aksesuarData = [
   {
     "id": 62,
     "name": "Pavo",
-    "fullName": "Pavo - Sabunluk Krom",
+    "fullName": "Pavo - Porte-savon, chrome",
     "category": "Porte-savons",
     "image": `${ASSET_BASE}/ext/bienseramik/a0040105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/pavo-sabunluk-krom-a0040105",
@@ -935,7 +935,7 @@ export const aksesuarData = [
   {
     "id": 63,
     "name": "Pavo",
-    "fullName": "Pavo - Sabunluk Mat Siyah",
+    "fullName": "Pavo - Porte-savon, noir mat",
     "category": "Porte-savons",
     "image": `${ASSET_BASE}/ext/bienseramik/a0040506.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/pavo-sabunluk-mat-siyah-a0040506",
@@ -950,7 +950,7 @@ export const aksesuarData = [
   {
     "id": 64,
     "name": "Pavo",
-    "fullName": "Pavo - Diş Fırçalık Krom",
+    "fullName": "Pavo - Porte-brosses à dents, chrome",
     "category": "Porte-brosses à dents",
     "image": `${ASSET_BASE}/ext/bienseramik/a0040107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/pavo-dis-fircalik-krom-a0040107",
@@ -958,14 +958,14 @@ export const aksesuarData = [
       "Référence": "A0040107",
       "Série": "Pavo",
       "Couleur": "Chromé",
-      "Type": "Diş Fırçalık"
+      "Type": "Porte-brosses à dents"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0040107-foy.rar"
   },
   {
     "id": 65,
     "name": "Pavo",
-    "fullName": "Pavo - Diş Fırçalık Mat Siyah",
+    "fullName": "Pavo - Porte-brosses à dents, noir mat",
     "category": "Porte-brosses à dents",
     "image": `${ASSET_BASE}/ext/bienseramik/a0040508.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/pavo-dis-fircalik-mat-siyah-a0040508",
@@ -973,14 +973,14 @@ export const aksesuarData = [
       "Référence": "A0040508",
       "Série": "Pavo",
       "Couleur": "Noir mat",
-      "Type": "Diş Fırçalık"
+      "Type": "Porte-brosses à dents"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0040508-foy.rar"
   },
   {
     "id": 66,
     "name": "Pavo",
-    "fullName": "Pavo - Kağıtlık Krom",
+    "fullName": "Pavo - Dérouleur papier WC, chrome",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0040109.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/pavo-kagitlik-krom-a0040109",
@@ -988,14 +988,14 @@ export const aksesuarData = [
       "Référence": "A0040109",
       "Série": "Pavo",
       "Couleur": "Chromé",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0040109-foy.rar"
   },
   {
     "id": 67,
     "name": "Pavo",
-    "fullName": "Pavo - Kağıtlık Mat Siyah",
+    "fullName": "Pavo - Dérouleur papier WC, noir mat",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0040510.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/pavo-kagitlik-mat-siyah-a0040510",
@@ -1003,14 +1003,14 @@ export const aksesuarData = [
       "Référence": "A0040510",
       "Série": "Pavo",
       "Couleur": "Noir mat",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0040510-foy.rar"
   },
   {
     "id": 68,
     "name": "Pavo",
-    "fullName": "Pavo - İkili Askılık Krom",
+    "fullName": "Pavo - Patère double, chrome",
     "category": "Crochets",
     "image": `${ASSET_BASE}/ext/bienseramik/a0040111.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/pavo-ikili-askilik-krom-a0040111",
@@ -1018,14 +1018,14 @@ export const aksesuarData = [
       "Référence": "A0040111",
       "Série": "Pavo",
       "Couleur": "Chromé",
-      "Type": "Askılık"
+      "Type": "Patère"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0040111-foy.rar"
   },
   {
     "id": 69,
     "name": "Pavo",
-    "fullName": "Pavo - İkili Askılık Mat Siyah",
+    "fullName": "Pavo - Patère double, noir mat",
     "category": "Crochets",
     "image": `${ASSET_BASE}/ext/bienseramik/a0040512.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/pavo-ikili-askilik-mat-siyah-a0040512",
@@ -1033,14 +1033,14 @@ export const aksesuarData = [
       "Référence": "A0040512",
       "Série": "Pavo",
       "Couleur": "Noir mat",
-      "Type": "Askılık"
+      "Type": "Patère"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0040512-foy.rar"
   },
   {
     "id": 70,
     "name": "Pavo",
-    "fullName": "Pavo - Klozet Fırçası Krom",
+    "fullName": "Pavo - Brosse WC, chrome",
     "category": "Brosses WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0040113.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/pavo-klozet-fircasi-krom-a0040113",
@@ -1048,14 +1048,14 @@ export const aksesuarData = [
       "Référence": "A0040113",
       "Série": "Pavo",
       "Couleur": "Chromé",
-      "Type": "Klozet Fırçası"
+      "Type": "Brosse WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0040113-foy.rar"
   },
   {
     "id": 71,
     "name": "Pavo",
-    "fullName": "Pavo - Klozet Fırçası Mat Siyah",
+    "fullName": "Pavo - Brosse WC, noir mat",
     "category": "Brosses WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0040514.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/pavo-klozet-fircasi-mat-siyah-a0040514",
@@ -1063,14 +1063,14 @@ export const aksesuarData = [
       "Référence": "A0040514",
       "Série": "Pavo",
       "Couleur": "Noir mat",
-      "Type": "Klozet Fırçası"
+      "Type": "Brosse WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0040514-foy.rar"
   },
   {
     "id": 72,
     "name": "Lyra",
-    "fullName": "Lyra - Tekli Köşe Oval Süngerlik Krom",
+    "fullName": "Lyra - Panier de douche d'angle ovale simple, chrome",
     "category": "Accessoires salle de bain",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050101.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-tekli-kose-oval-sungerlik-krom-a0050101",
@@ -1079,14 +1079,14 @@ export const aksesuarData = [
       "Série": "Lyra",
       "Dimensions": "18x18 cm",
       "Couleur": "Chromé",
-      "Type": "Süngerlik"
+      "Type": "Panier de douche"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050101-foy.rar"
   },
   {
     "id": 73,
     "name": "Lyra",
-    "fullName": "Lyra - İkili Köşe Oval Süngerlik Krom",
+    "fullName": "Lyra - Panier de douche d'angle ovale double, chrome",
     "category": "Accessoires salle de bain",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050102.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-ikili-kose-oval-sungerlik-krom-a0050102",
@@ -1095,14 +1095,14 @@ export const aksesuarData = [
       "Série": "Lyra",
       "Dimensions": "18x18 cm",
       "Couleur": "Chromé",
-      "Type": "Süngerlik"
+      "Type": "Panier de douche"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050102-foy.rar"
   },
   {
     "id": 74,
     "name": "Lyra",
-    "fullName": "Lyra - Üçlü Köşe Oval Süngerlik Krom",
+    "fullName": "Lyra - Panier de douche d'angle ovale triple, chrome",
     "category": "Accessoires salle de bain",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050103.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-uclu-kose-oval-sungerlik-krom-a0050103",
@@ -1111,14 +1111,14 @@ export const aksesuarData = [
       "Série": "Lyra",
       "Dimensions": "18x18 cm",
       "Couleur": "Chromé",
-      "Type": "Süngerlik"
+      "Type": "Panier de douche"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050103-foy.rar"
   },
   {
     "id": 75,
     "name": "Lyra",
-    "fullName": "Lyra - Tekli Dikdörtgen Süngerlik Krom",
+    "fullName": "Lyra - Panier de douche rectangulaire simple, chrome",
     "category": "Accessoires salle de bain",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050104.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-tekli-dikdortgen-sungerlik-krom-a0050104",
@@ -1126,14 +1126,14 @@ export const aksesuarData = [
       "Référence": "A0050104",
       "Série": "Lyra",
       "Couleur": "Chromé",
-      "Type": "Süngerlik"
+      "Type": "Panier de douche"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050104-foy.rar"
   },
   {
     "id": 76,
     "name": "Lyra",
-    "fullName": "Lyra - İkili Dikdörtgen Süngerlik Krom",
+    "fullName": "Lyra - Panier de douche rectangulaire double, chrome",
     "category": "Accessoires salle de bain",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050105.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-ikili-dikdortgen-sungerlik-krom-a0050105",
@@ -1141,14 +1141,14 @@ export const aksesuarData = [
       "Référence": "A0050105",
       "Série": "Lyra",
       "Couleur": "Chromé",
-      "Type": "Süngerlik"
+      "Type": "Panier de douche"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050105-foy.rar"
   },
   {
     "id": 77,
     "name": "Lyra",
-    "fullName": "Lyra - Destekli Raf Havluluk Krom",
+    "fullName": "Lyra - Étagère porte-serviettes, chrome",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050106.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-destekli-raf-havluluk-krom-a0050106",
@@ -1163,7 +1163,7 @@ export const aksesuarData = [
   {
     "id": 78,
     "name": "Lyra",
-    "fullName": "Lyra - U Destekli Raf Havluluk Krom",
+    "fullName": "Lyra - Étagère porte-serviettes à supports en U, chrome",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050107.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-u-destekli-raf-havluluk-krom-a0050107",
@@ -1178,7 +1178,7 @@ export const aksesuarData = [
   {
     "id": 79,
     "name": "Lyra",
-    "fullName": "Lyra - Düz Küvet Tutamağı Krom",
+    "fullName": "Lyra - Poignée de baignoire droite, chrome",
     "category": "Accessoires salle de bain",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050108.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-duz-kuvet-tutamagi-krom-a0050108",
@@ -1187,14 +1187,14 @@ export const aksesuarData = [
       "Série": "Lyra",
       "Dimensions": "30 cm",
       "Couleur": "Chromé",
-      "Type": "Küvet Tutamağı"
+      "Type": "Poignée de baignoire"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050108-foy.rar"
   },
   {
     "id": 80,
     "name": "Lyra",
-    "fullName": "Lyra - Düz Küvet Tutamağı Krom",
+    "fullName": "Lyra - Poignée de baignoire droite, chrome",
     "category": "Accessoires salle de bain",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050109.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-duz-kuvet-tutamagi-krom-a0050109",
@@ -1203,14 +1203,14 @@ export const aksesuarData = [
       "Série": "Lyra",
       "Dimensions": "50 cm",
       "Couleur": "Chromé",
-      "Type": "Küvet Tutamağı"
+      "Type": "Poignée de baignoire"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050109-foy.rar"
   },
   {
     "id": 81,
     "name": "Lyra",
-    "fullName": "Lyra - Açılı Küvet Tutamağı Krom",
+    "fullName": "Lyra - Poignée de baignoire coudée, chrome",
     "category": "Accessoires salle de bain",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050110.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-acili-kuvet-tutamagi-krom-a0050110",
@@ -1218,14 +1218,14 @@ export const aksesuarData = [
       "Référence": "A0050110",
       "Série": "Lyra",
       "Couleur": "Chromé",
-      "Type": "Küvet Tutamağı"
+      "Type": "Poignée de baignoire"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050110-foy.rar"
   },
   {
     "id": 82,
     "name": "Lyra",
-    "fullName": "Lyra - Açılı ve Süngerlikli Küvet Tutamağı Krom",
+    "fullName": "Lyra - Poignée de baignoire coudée avec porte-éponge, chrome",
     "category": "Accessoires salle de bain",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050111.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-acili-ve-sungerlikli-kuvet-tutamagi-krom-a0050111",
@@ -1233,14 +1233,14 @@ export const aksesuarData = [
       "Référence": "A0050111",
       "Série": "Lyra",
       "Couleur": "Chromé",
-      "Type": "Küvet Tutamağı"
+      "Type": "Poignée de baignoire"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050111-foy.rar"
   },
   {
     "id": 83,
     "name": "Lyra",
-    "fullName": "Lyra - Yedek Kağıtlık Krom",
+    "fullName": "Lyra - Porte-rouleau de réserve, chrome",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050112.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-yedek-kagitlik-krom-a0050112",
@@ -1248,14 +1248,14 @@ export const aksesuarData = [
       "Référence": "A0050112",
       "Série": "Lyra",
       "Couleur": "Chromé",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050112-foy.rar"
   },
   {
     "id": 84,
     "name": "Lyra",
-    "fullName": "Lyra - Sıvı Sabunluk Montajlı Krom",
+    "fullName": "Lyra - Distributeur de savon liquide mural, chrome",
     "category": "Porte-savons",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050113.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-sivi-sabunluk-montajli-krom-a0050113",
@@ -1270,7 +1270,7 @@ export const aksesuarData = [
   {
     "id": 85,
     "name": "Lyra",
-    "fullName": "Lyra - Tezgah Üstü Sıvı Sabunluk Krom",
+    "fullName": "Lyra - Distributeur de savon liquide à poser, chrome",
     "category": "Porte-savons",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050114.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-tezgah-ustu-sivi-sabunluk-krom-a0050114",
@@ -1285,7 +1285,7 @@ export const aksesuarData = [
   {
     "id": 86,
     "name": "Lyra",
-    "fullName": "Lyra - WC Klozet Seti Parlak Paslanmaz Çelik",
+    "fullName": "Lyra - Ensemble WC, inox brillant",
     "category": "Brosses WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050215.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-wc-klozet-seti-parlak-paslanmaz-celik-a0050215",
@@ -1293,14 +1293,14 @@ export const aksesuarData = [
       "Référence": "A0050215",
       "Série": "Lyra",
       "Couleur": "Acier inoxydable",
-      "Type": "Klozet Seti"
+      "Type": "Ensemble WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050215-foy.rar"
   },
   {
     "id": 87,
     "name": "Lyra",
-    "fullName": "Lyra - WC Klozet Seti Mat Siyah",
+    "fullName": "Lyra - Ensemble WC, noir mat",
     "category": "Brosses WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050516.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-wc-klozet-seti-mat-siyah-a0050516",
@@ -1308,14 +1308,14 @@ export const aksesuarData = [
       "Référence": "A0050516",
       "Série": "Lyra",
       "Couleur": "Noir mat",
-      "Type": "Klozet Seti"
+      "Type": "Ensemble WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050516-foy.rar"
   },
   {
     "id": 88,
     "name": "Lyra",
-    "fullName": "Lyra - 3 L Pedallı Çöp Kovası Parlak Paslanmaz Çelik",
+    "fullName": "Lyra - Poubelle à pédale 3 L, inox brillant",
     "category": "Poubelles",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050217.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-3-l-pedalli-cop-kovasi-parlak-paslanmaz-celik-a0050217",
@@ -1323,14 +1323,14 @@ export const aksesuarData = [
       "Référence": "A0050217",
       "Série": "Lyra",
       "Couleur": "Acier inoxydable",
-      "Type": "Çöp Kovası"
+      "Type": "Poubelle"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050217-foy.rar"
   },
   {
     "id": 89,
     "name": "Lyra",
-    "fullName": "Lyra - 5 L Pedallı Çöp Kovası Parlak Paslanmaz Çelik",
+    "fullName": "Lyra - Poubelle à pédale 5 L, inox brillant",
     "category": "Poubelles",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050218.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-5-l-pedalli-cop-kovasi-parlak-paslanmaz-celik-a0050218",
@@ -1338,14 +1338,14 @@ export const aksesuarData = [
       "Référence": "A0050218",
       "Série": "Lyra",
       "Couleur": "Acier inoxydable",
-      "Type": "Çöp Kovası"
+      "Type": "Poubelle"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050218-foy.rar"
   },
   {
     "id": 90,
     "name": "Lyra",
-    "fullName": "Lyra - 12 L Pedallı Çöp Kovası Parlak Paslanmaz Çelik",
+    "fullName": "Lyra - Poubelle à pédale 12 L, inox brillant",
     "category": "Poubelles",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050219.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-12-l-pedalli-cop-kovasi-parlak-paslanmaz-celik-a0050219",
@@ -1353,14 +1353,14 @@ export const aksesuarData = [
       "Référence": "A0050219",
       "Série": "Lyra",
       "Couleur": "Acier inoxydable",
-      "Type": "Çöp Kovası"
+      "Type": "Poubelle"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050219-foy.rar"
   },
   {
     "id": 91,
     "name": "Lyra",
-    "fullName": "Lyra - 3 L Çemberli Çöp Kovası Parlak Paslanmaz Çelik",
+    "fullName": "Lyra - Poubelle à cerclage 3 L, inox brillant",
     "category": "Poubelles",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050220.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-3-l-cemberli-cop-kovasi-parlak-paslanmaz-celik-a0050220",
@@ -1368,14 +1368,14 @@ export const aksesuarData = [
       "Référence": "A0050220",
       "Série": "Lyra",
       "Couleur": "Acier inoxydable",
-      "Type": "Çöp Kovası"
+      "Type": "Poubelle"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050220-foy.rar"
   },
   {
     "id": 92,
     "name": "Lyra",
-    "fullName": "Lyra - 5 L Çemberli Çöp Kovası Parlak Paslanmaz Çelik",
+    "fullName": "Lyra - Poubelle à cerclage 5 L, inox brillant",
     "category": "Poubelles",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050221.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-5-l-cemberli-cop-kovasi-parlak-paslanmaz-celik-a0050221",
@@ -1383,14 +1383,14 @@ export const aksesuarData = [
       "Référence": "A0050221",
       "Série": "Lyra",
       "Couleur": "Acier inoxydable",
-      "Type": "Çöp Kovası"
+      "Type": "Poubelle"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050221-foy.rar"
   },
   {
     "id": 93,
     "name": "Lyra",
-    "fullName": "Lyra - 12 L Çemberli Çöp Kovası Parlak Paslanmaz Çelik",
+    "fullName": "Lyra - Poubelle à cerclage 12 L, inox brillant",
     "category": "Poubelles",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050222.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-12-l-cemberli-cop-kovasi-parlak-paslanmaz-celik-a0050222",
@@ -1398,14 +1398,14 @@ export const aksesuarData = [
       "Référence": "A0050222",
       "Série": "Lyra",
       "Couleur": "Acier inoxydable",
-      "Type": "Çöp Kovası"
+      "Type": "Poubelle"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050222-foy.rar"
   },
   {
     "id": 94,
     "name": "Lyra",
-    "fullName": "Lyra - Klozet Fırçası Yerden Parlak Paslanmaz Çelik",
+    "fullName": "Lyra - Brosse WC à poser, inox brillant",
     "category": "Brosses WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050223.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-klozet-fircasi-yerden-parlak-paslanmaz-celik-a0050223",
@@ -1413,14 +1413,14 @@ export const aksesuarData = [
       "Référence": "A0050223",
       "Série": "Lyra",
       "Couleur": "Acier inoxydable",
-      "Type": "Klozet Fırçası"
+      "Type": "Brosse WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050223-foy.rar"
   },
   {
     "id": 95,
     "name": "Lyra",
-    "fullName": "Lyra - Klozet Fırçası Duvara Montajlı Parlak Paslanmaz Çelik",
+    "fullName": "Lyra - Brosse WC murale, inox brillant",
     "category": "Brosses WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050224.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-klozet-fircasi-duvara-montajli-parlak-paslanmaz-celik-a0050224",
@@ -1428,14 +1428,14 @@ export const aksesuarData = [
       "Référence": "A0050224",
       "Série": "Lyra",
       "Couleur": "Acier inoxydable",
-      "Type": "Klozet Fırçası"
+      "Type": "Brosse WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050224-foy.rar"
   },
   {
     "id": 96,
     "name": "Lyra",
-    "fullName": "Lyra - Jumbo WC Kağıtlık Mat Paslanmaz Çelik",
+    "fullName": "Lyra - Distributeur papier WC Jumbo, inox mat",
     "category": "Dérouleurs papier WC",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050625.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-jumbo-wc-kagitlik-mat-paslanmaz-celik-a0050625",
@@ -1443,14 +1443,14 @@ export const aksesuarData = [
       "Référence": "A0050625",
       "Série": "Lyra",
       "Couleur": "Acier inoxydable",
-      "Type": "Kağıtlık"
+      "Type": "Dérouleur papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050625-foy.rar"
   },
   {
     "id": 97,
     "name": "Lyra",
-    "fullName": "Lyra - WC Kağıt Verici Mat Paslanmaz Çelik",
+    "fullName": "Lyra - Distributeur de papier WC, inox mat",
     "category": "Accessoires salle de bain",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050627.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-wc-kagit-verici-mat-paslanmaz-celik-a0050627",
@@ -1458,14 +1458,14 @@ export const aksesuarData = [
       "Référence": "A0050627",
       "Série": "Lyra",
       "Couleur": "Acier inoxydable",
-      "Type": "Kağıt Verici"
+      "Type": "Distributeur de papier WC"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050627-foy.rar"
   },
   {
     "id": 98,
     "name": "Lyra",
-    "fullName": "Lyra - WC Kağıt Havluluk 400 Adet Mat Paslanmaz Çelik",
+    "fullName": "Lyra - Distributeur d'essuie-mains 400 feuilles, inox mat",
     "category": "Porte-serviettes",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050628.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-wc-kagit-havluluk-400-adet-mat-paslanmaz-celik-a0050628",
@@ -1473,14 +1473,14 @@ export const aksesuarData = [
       "Référence": "A0050628",
       "Série": "Lyra",
       "Couleur": "Acier inoxydable",
-      "Type": "Kağıt Havluluk"
+      "Type": "Distributeur d'essuie-mains"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050628-foy.rar"
   },
   {
     "id": 99,
     "name": "Lyra",
-    "fullName": "Lyra - Ankastre Sıvı Sabunluk Krom",
+    "fullName": "Lyra - Distributeur de savon liquide encastré, chrome",
     "category": "Porte-savons",
     "image": `${ASSET_BASE}/ext/bienseramik/a0050129.webp`,
     "href": "https://www.bienseramik.com.tr/banyolar/banyo-aksesuarlari/lyra-ankastre-sivi-sabunluk-krom-a0050129",
@@ -1488,7 +1488,7 @@ export const aksesuarData = [
       "Référence": "A0050129",
       "Série": "Lyra",
       "Couleur": "Chromé",
-      "Type": "Ankastre Sıvı Sabunluk"
+      "Type": "Distributeur de savon encastré"
     },
     "sheetUrl": "https://www.bienseramik.com.tr/uploads/A0050129-foy.rar"
   }

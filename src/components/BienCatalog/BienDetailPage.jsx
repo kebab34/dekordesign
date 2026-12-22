@@ -37,7 +37,7 @@ const BienDetailPage = ({ catalog }) => {
               <line x1="6" y1="6" x2="18" y2="18"/>
             </svg>
           </button>
-          <img src={product.image} alt={product.name} onClick={e => e.stopPropagation()} />
+          <img src={product.image} alt={product.fullName} onClick={e => e.stopPropagation()} />
         </div>
       )}
 
@@ -51,7 +51,7 @@ const BienDetailPage = ({ catalog }) => {
 
       <div className="bcd-main">
         <div className="bcd-image-wrap" onClick={() => setLightbox(true)}>
-          <img src={product.image} alt={product.name} className="bcd-image" />
+          <img src={product.image} alt={product.fullName} className="bcd-image" />
           <div className="bcd-zoom-hint">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <circle cx="11" cy="11" r="8"/>
