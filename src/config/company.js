@@ -10,11 +10,11 @@ export const company = {
   legalName: 'DEKOR ET DESIGN',
   legalForm: 'SAS à associé unique au capital de 1 000 €',
   siren: '929 726 941',
-  siret: '',              // 14 chiffres : SIREN + n° d'établissement (absent de l'extrait Kbis)
+  siret: '929 726 941 00016',
   rcs: 'RCS Montpellier 929 726 941',
   vatNumber: 'FR58929726941', // calculé à partir du SIREN (clé officielle) — à confirmer sur une facture
   president: 'SAMRA, SAS immatriculée au RCS de Montpellier sous le n° 925 017 402',
-  publicationDirector: '', // Personne physique : le représentant légal de SAMRA, présidente de la société
+  publicationDirector: 'Ramazan Ozturk',
   headOffice: {
     street: '535 Avenue André Ampère',
     postalCode: '34170',
