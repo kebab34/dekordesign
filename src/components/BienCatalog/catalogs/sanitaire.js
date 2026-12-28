@@ -7,7 +7,7 @@ const sanitaire = {
   basePath: '/sanitaire',
   seo: {
     title: 'Appareils Sanitaires — Baignoires, Vasques & WC',
-    description: "Gamme d'appareils sanitaires haut de gamme : baignoires, vasques, WC suspendus. Design contemporain pour votre salle de bain. DekorDesign Cannes.",
+    description: "Gamme d'appareils sanitaires haut de gamme : baignoires, vasques, WC suspendus. Design contemporain pour votre salle de bain. Dekor & Design Cannes.",
   },
   colorLabel: 'color',
   cardName: p => p.name,

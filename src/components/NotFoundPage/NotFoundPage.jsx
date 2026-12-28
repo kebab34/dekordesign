@@ -18,7 +18,7 @@ const NotFoundPage = ({ back }) => {
   return (
     <section className="nf-page">
       <Helmet>
-        <title>{`${t('notFound.title')} | DekorDesign`}</title>
+        <title>{`${t('notFound.title')} | Dekor & Design`}</title>
         <meta name="robots" content="noindex" />
       </Helmet>
       <span className="nf-code">404</span>

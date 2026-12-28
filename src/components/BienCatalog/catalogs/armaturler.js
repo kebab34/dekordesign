@@ -8,7 +8,7 @@ const armaturler = {
   basePath: '/armaturler',
   seo: {
     title: 'Robinetterie de Luxe — Or Brossé, Noir Mat, Chrome',
-    description: 'Robinetterie haut de gamme : mitigeurs, thermostatiques, colonnes de douche. Finitions or brossé, noir mat, chrome poli. DekorDesign Cannes.',
+    description: 'Robinetterie haut de gamme : mitigeurs, thermostatiques, colonnes de douche. Finitions or brossé, noir mat, chrome poli. Dekor & Design Cannes.',
   },
   colorLabel: 'colorFinish',
   cardName: fullNameSuffix,

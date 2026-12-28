@@ -5,7 +5,7 @@
 export const PAGE_SEO = {
   '/': {
     title: 'Carrelage & Aménagement Intérieur — Showroom Cannes',
-    description: 'DekorDesign, votre showroom à Cannes : carrelages, sanitaires, meubles de salle de bain, cuisines sur mesure, robinetterie, pergolas et menuiserie. 244 collections disponibles.',
+    description: 'Dekor & Design, votre showroom à Cannes : carrelages, sanitaires, meubles de salle de bain, cuisines sur mesure, robinetterie, pergolas et menuiserie. 244 collections disponibles.',
   },
   '/collections': {
     title: 'Collections Carrelages — 244 Collections',
@@ -24,8 +24,8 @@ export const PAGE_SEO = {
     description: "Nos guides pour bien choisir son carrelage, réussir sa salle de bain, sa terrasse ou sa piscine, et l'entretenir : conseils du showroom Dekor & Design à Cannes.",
   },
   '/contact': {
-    title: 'Contact — Showroom DekorDesign Cannes',
-    description: 'Contactez DekorDesign pour un devis, une visite showroom ou des renseignements. Notre équipe vous accompagne dans votre projet de rénovation à Cannes.',
+    title: 'Contact — Showroom Dekor & Design Cannes',
+    description: 'Contactez Dekor & Design pour un devis, une visite showroom ou des renseignements. Notre équipe vous accompagne dans votre projet de rénovation à Cannes.',
   },
   '/cuisines': {
     title: 'Cuisines sur Mesure — Atölye Mutfak & Soprano',
@@ -33,15 +33,15 @@ export const PAGE_SEO = {
   },
   '/cuisines-soprano': {
     title: 'Cuisines Soprano — Modernes & Classiques',
-    description: 'Cuisines Soprano : modèles modernes et classiques, nombreux coloris et finitions. Conception et devis sur mesure au showroom DekorDesign à Cannes.',
+    description: 'Cuisines Soprano : modèles modernes et classiques, nombreux coloris et finitions. Conception et devis sur mesure au showroom Dekor & Design à Cannes.',
   },
   '/meubles': {
     title: 'Meubles de Salle de Bain — Collections Kobos',
-    description: 'Collections Kobos : meubles de salle de bain élégants et fonctionnels. Vasques, miroirs, rangements sur mesure. Showroom DekorDesign Cannes.',
+    description: 'Collections Kobos : meubles de salle de bain élégants et fonctionnels. Vasques, miroirs, rangements sur mesure. Showroom Dekor & Design Cannes.',
   },
   '/accessoires': {
     title: 'Produits Complémentaires — Réservoirs & Accessoires',
-    description: 'Produits complémentaires salle de bain : réservoirs, plomberie et accessoires. Tout pour compléter votre installation sanitaire. DekorDesign Cannes.',
+    description: 'Produits complémentaires salle de bain : réservoirs, plomberie et accessoires. Tout pour compléter votre installation sanitaire. Dekor & Design Cannes.',
   },
   '/menuiserie': {
     title: 'Menuiserie PVC & Aluminium — Portes & Fenêtres Cannes',
@@ -49,7 +49,7 @@ export const PAGE_SEO = {
   },
   '/exterieur': {
     title: 'Pergolas & Protection Solaire — Genius Pergola Cannes',
-    description: 'Pergolas motorisées, stores ZIP et vitrages guillotine pour terrasses. Solutions sur mesure Genius Pergola. DekorDesign Cannes.',
+    description: 'Pergolas motorisées, stores ZIP et vitrages guillotine pour terrasses. Solutions sur mesure Genius Pergola. Dekor & Design Cannes.',
   },
   '/portes-pivot': {
     title: 'Portes Pivot Aluminium — Aderka Door Systems',
@@ -57,14 +57,14 @@ export const PAGE_SEO = {
   },
   '/realisations': {
     title: "Réalisations — Nos chantiers à Cannes et sur la Côte d'Azur",
-    description: "Salles de bain, cuisines, carrelage et menuiserie : découvrez des projets réalisés par DekorDesign à Cannes et sur la Côte d'Azur.",
+    description: "Salles de bain, cuisines, carrelage et menuiserie : découvrez des projets réalisés par Dekor & Design à Cannes et sur la Côte d'Azur.",
   },
   '/mentions-legales': {
     title: 'Mentions légales',
-    description: 'Mentions légales du site DekorDesign : éditeur, hébergement, propriété intellectuelle.',
+    description: 'Mentions légales du site Dekor & Design : éditeur, hébergement, propriété intellectuelle.',
   },
   '/confidentialite': {
     title: 'Confidentialité',
-    description: 'Politique de confidentialité de DekorDesign : données collectées, finalités, durée de conservation et vos droits (RGPD).',
+    description: 'Politique de confidentialité de Dekor & Design : données collectées, finalités, durée de conservation et vos droits (RGPD).',
   },
 };

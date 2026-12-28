@@ -2,14 +2,14 @@
 import { SITE_URL } from './company.js';
 import { tileUrl } from './assets.js';
 
-export const DEFAULT_TITLE = 'DekorDesign — Carrelage & Aménagement Intérieur Cannes';
-export const DEFAULT_DESCRIPTION = 'DekorDesign, votre showroom à Cannes : carrelages, sanitaires, meubles de salle de bain, cuisines sur mesure, robinetterie, pergolas et menuiserie. 244 collections disponibles.';
+export const DEFAULT_TITLE = 'Dekor & Design — Carrelage & Aménagement Intérieur Cannes';
+export const DEFAULT_DESCRIPTION = 'Dekor & Design, votre showroom à Cannes : carrelages, sanitaires, meubles de salle de bain, cuisines sur mesure, robinetterie, pergolas et menuiserie. 244 collections disponibles.';
 export const DEFAULT_IMAGE = `${SITE_URL}/logo-dekor.png`;
 // Image d'aperçu de partage : les réseaux sociaux exigent une adresse complète (les images
 // hébergées sur le site, ex. /images/menuiserie/…, sont référencées par un chemin relatif)
 export const shareImage = img => !img ? DEFAULT_IMAGE : img.startsWith('/') ? `${SITE_URL}${img}` : img;
 
-export const seoTitle = title => (title ? `${title} | DekorDesign` : DEFAULT_TITLE);
+export const seoTitle = title => (title ? `${title} | Dekor & Design` : DEFAULT_TITLE);
 
 // Coupe une description à la longueur affichée par Google, sans couper un mot
 export const truncate = (text = '', max = 155) => {
@@ -31,7 +31,7 @@ export const collectionSeo = (product, collData) => {
     description: `Carrelage ${product.name} : ${products.length ? products.length + ' références' : 'collection'}`
       + `${sizes.length ? ', formats ' + sizes.slice(0, 4).join(', ') : ''}`
       + `${product.categories.length ? ', pour ' + product.categories.join(', ').toLowerCase() : ''}`
-      + '. À découvrir au showroom DekorDesign à Cannes.',
+      + '. À découvrir au showroom Dekor & Design à Cannes.',
     canonical: `/collection/${encodeURIComponent(product.name)}`,
     image,
   };
@@ -59,7 +59,7 @@ export const bienProductSeo = (catalog, p) => ({
 
 export const cuisineSeo = p => ({
   title: `Cuisine ${p.name} — Atölye Mutfak`,
-  description: truncate(p.description || `Cuisine ${p.name}, style ${p.category}. Conception sur mesure au showroom DekorDesign à Cannes.`),
+  description: truncate(p.description || `Cuisine ${p.name}, style ${p.category}. Conception sur mesure au showroom Dekor & Design à Cannes.`),
   canonical: `/cuisines/${p.id}`,
   image: p.image,
 });
@@ -94,21 +94,21 @@ export const exterieurSeo = (p, catLabel) => ({
 
 export const aderkaSeriesSeo = (seriesSlug, seriesName, doors) => ({
   title: `Portes pivot Aderka ${seriesName}`,
-  description: `Portes pivot en aluminium Aderka — série ${seriesName} : ${doors.length} modèles sur mesure, à découvrir au showroom DekorDesign à Cannes.`,
+  description: `Portes pivot en aluminium Aderka — série ${seriesName} : ${doors.length} modèles sur mesure, à découvrir au showroom Dekor & Design à Cannes.`,
   canonical: `/portes-pivot/${seriesSlug}`,
   image: doors[0]?.image,
 });
 
 export const aderkaDoorSeo = (seriesSlug, door) => ({
   title: `Porte pivot ${door.name} — Aderka ${door.series}`,
-  description: `Porte pivot aluminium Aderka ${door.name}, série ${door.series}. Fabrication sur mesure, pose et devis par le showroom DekorDesign à Cannes.`,
+  description: `Porte pivot aluminium Aderka ${door.name}, série ${door.series}. Fabrication sur mesure, pose et devis par le showroom Dekor & Design à Cannes.`,
   canonical: `/portes-pivot/${seriesSlug}/${door.slug}`,
   image: door.image,
 });
 
 export const realisationSeo = r => ({
   title: `${r.title} — Réalisation`,
-  description: truncate(r.description || `${r.title}, réalisé par DekorDesign à ${r.city}.`),
+  description: truncate(r.description || `${r.title}, réalisé par Dekor & Design à ${r.city}.`),
   canonical: `/realisations/${r.slug}`,
   image: tileUrl(r.cover),
 });

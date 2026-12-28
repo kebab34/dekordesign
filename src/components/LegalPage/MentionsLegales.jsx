@@ -9,7 +9,7 @@ const Row = ({ label, value }) => (value ? <><dt>{label}</dt><dd>{value}</dd></>
 const MentionsLegales = () => (
   <LegalLayout
     title="Mentions légales"
-    seoDescription="Mentions légales du site DekorDesign : éditeur, hébergement, propriété intellectuelle."
+    seoDescription="Mentions légales du site Dekor & Design : éditeur, hébergement, propriété intellectuelle."
     canonical="/mentions-legales"
     updated="28 décembre 2026"
   >

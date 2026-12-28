@@ -8,7 +8,7 @@ const aksesuar = {
   basePath: '/bain-accessoires',
   seo: {
     title: 'Accessoires de Bain — Miroirs & Porte-Serviettes',
-    description: 'Accessoires de salle de bain design : miroirs, porte-serviettes, distributeurs. Collections complètes pour un espace harmonieux. DekorDesign Cannes.',
+    description: 'Accessoires de salle de bain design : miroirs, porte-serviettes, distributeurs. Collections complètes pour un espace harmonieux. Dekor & Design Cannes.',
   },
   colorLabel: 'colorFinish',
   cardName: fullNameSuffix,

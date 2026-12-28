@@ -8,7 +8,7 @@ const dus = {
   basePath: '/douche',
   seo: {
     title: 'Systèmes de Douche Premium — Colonnes & Parois',
-    description: 'Systèmes de douche premium : colonnes, parois en verre, receveurs extra-plats. Solutions douche complètes chez DekorDesign Cannes.',
+    description: 'Systèmes de douche premium : colonnes, parois en verre, receveurs extra-plats. Solutions douche complètes chez Dekor & Design Cannes.',
   },
   colorLabel: 'colorFinish',
   cardName: fullNameSuffix,

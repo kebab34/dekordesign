@@ -6,7 +6,7 @@ import { company, headOfficeAddress } from '../../config/company';
 const Confidentialite = () => (
   <LegalLayout
     title="Confidentialité"
-    seoDescription="Politique de confidentialité de DekorDesign : données collectées, finalités, durée de conservation et vos droits (RGPD)."
+    seoDescription="Politique de confidentialité de Dekor & Design : données collectées, finalités, durée de conservation et vos droits (RGPD)."
     canonical="/confidentialite"
     updated="28 décembre 2026"
   >
