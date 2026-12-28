@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import LegalLayout from './LegalLayout';
-import { company, fullAddress, SITE_URL } from '../../config/company';
+import { company, fullAddress, headOfficeAddress, SITE_URL } from '../../config/company';
 
 // Ligne « libellé / valeur » affichée uniquement si la valeur est renseignée
 const Row = ({ label, value }) => (value ? <><dt>{label}</dt><dd>{value}</dd></> : null);
@@ -11,7 +11,7 @@ const MentionsLegales = () => (
     title="Mentions légales"
     seoDescription="Mentions légales du site DekorDesign : éditeur, hébergement, propriété intellectuelle."
     canonical="/mentions-legales"
-    updated="27 octobre 2026"
+    updated="28 décembre 2026"
   >
     <div className="legal-section">
       <h2>Éditeur du site</h2>
@@ -19,10 +19,12 @@ const MentionsLegales = () => (
         <Row label="Nom commercial" value={company.brand} />
         <Row label="Raison sociale" value={company.legalName} />
         <Row label="Forme juridique" value={company.legalForm} />
-        <Row label="SIRET" value={company.siret} />
+        {company.siret ? <Row label="SIRET" value={company.siret} /> : <Row label="SIREN" value={company.siren} />}
         <Row label="RCS" value={company.rcs} />
         <Row label="N° TVA intracommunautaire" value={company.vatNumber} />
-        <Row label="Adresse" value={`${fullAddress}, ${company.address.country}`} />
+        <Row label="Siège social" value={`${headOfficeAddress}, ${company.address.country}`} />
+        <Row label="Showroom" value={`${fullAddress}, ${company.address.country}`} />
+        <Row label="Présidente" value={company.president} />
         <Row label="Téléphone" value={company.phone} />
         <Row label="E-mail" value={company.email} />
         <Row label="Directeur de la publication" value={company.publicationDirector} />

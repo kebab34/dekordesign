@@ -6,13 +6,20 @@ export const SITE_URL = 'https://www.dekordesign.fr';
 export const company = {
   brand: 'Dekor & Design',
 
-  // ── Identité légale (mentions légales) — À COMPLÉTER ──────────────────────
-  legalName: '',          // Raison sociale exacte, ex. « DEKOR DESIGN SAS »
-  legalForm: '',          // Forme juridique, ex. « SAS au capital de 10 000 € »
-  siret: '',              // 14 chiffres
-  rcs: '',                // ex. « RCS Cannes 123 456 789 »
-  vatNumber: '',          // ex. « FR12 123456789 »
-  publicationDirector: '', // Nom du directeur de la publication (souvent le gérant / président)
+  // ── Identité légale (mentions légales) — source : extrait Kbis ────────────
+  legalName: 'DEKOR ET DESIGN',
+  legalForm: 'SAS à associé unique au capital de 1 000 €',
+  siren: '929 726 941',
+  siret: '',              // 14 chiffres : SIREN + n° d'établissement (absent de l'extrait Kbis)
+  rcs: 'RCS Montpellier 929 726 941',
+  vatNumber: 'FR58929726941', // calculé à partir du SIREN (clé officielle) — à confirmer sur une facture
+  president: 'SAMRA, SAS immatriculée au RCS de Montpellier sous le n° 925 017 402',
+  publicationDirector: '', // Personne physique : le représentant légal de SAMRA, présidente de la société
+  headOffice: {
+    street: '535 Avenue André Ampère',
+    postalCode: '34170',
+    city: 'Castelnau-le-Lez',
+  },
 
   // ── Coordonnées ───────────────────────────────────────────────────────────
   email: 'contact@dekordesign.fr',
@@ -56,6 +63,7 @@ export const company = {
 };
 
 export const fullAddress = `${company.address.street}, ${company.address.postalCode} ${company.address.city}`;
+export const headOfficeAddress = `${company.headOffice.street}, ${company.headOffice.postalCode} ${company.headOffice.city}`;
 
 // Lien préremplissant le formulaire de contact avec le produit : demande de devis, ou de fiche technique (kind 'fiche')
 export const quoteUrl = (product, kind) =>

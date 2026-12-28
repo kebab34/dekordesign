@@ -1,19 +1,19 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import LegalLayout from './LegalLayout';
-import { company, fullAddress } from '../../config/company';
+import { company, headOfficeAddress } from '../../config/company';
 
 const Confidentialite = () => (
   <LegalLayout
     title="Confidentialité"
     seoDescription="Politique de confidentialité de DekorDesign : données collectées, finalités, durée de conservation et vos droits (RGPD)."
     canonical="/confidentialite"
-    updated="27 octobre 2026"
+    updated="28 décembre 2026"
   >
     <div className="legal-section">
       <h2>Responsable du traitement</h2>
       <p>
-        {company.legalName || company.brand}, {fullAddress}. Pour toute question relative à vos données :{' '}
+        {company.legalName || company.brand}, {headOfficeAddress}. Pour toute question relative à vos données :{' '}
         <a href={`mailto:${company.email}`}>{company.email}</a>.
       </p>
     </div>
