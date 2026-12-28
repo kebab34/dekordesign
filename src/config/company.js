@@ -49,8 +49,8 @@ export const company = {
 
   // ── Réseaux sociaux : laisser vide tant que le compte n'existe pas ────────
   social: {
-    instagram: '',        // ex. https://www.instagram.com/dekordesign
-    facebook: '',
+    instagram: 'https://www.instagram.com/dekoretdesign/',
+    facebook: 'https://www.facebook.com/profile.php?id=61596537695087',
     pinterest: '',
     linkedin: '',
   },

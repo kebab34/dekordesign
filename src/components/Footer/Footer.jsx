@@ -42,17 +42,15 @@ const Footer = () => {
           <a href={`mailto:${company.email}`} className="footer-text footer-link">{company.email}</a>
           <a href={`tel:${company.phoneHref}`} className="footer-text footer-link">{company.phone}</a>
           <p className="footer-text">{fullAddress}</p>
-        </div>
-        {socials.length > 0 && (
-          <div className="footer-column">
-            <h2 className="footer-title">{t('footer.followUs')}</h2>
+          {/* Réseaux sous les coordonnées : une 5e colonne passerait seule à la ligne */}
+          {socials.length > 0 && (
             <div className="social-links">
               {socials.map(([key, url]) => (
                 <a key={key} href={url} target="_blank" rel="noopener noreferrer" className="social-link">{SOCIAL_LABELS[key]}</a>
               ))}
             </div>
-          </div>
-        )}
+          )}
+        </div>
       </div>
       <div className="footer-bottom">
         <p className="footer-copy">{t('footer.rights', { year: new Date().getFullYear() })}</p>
